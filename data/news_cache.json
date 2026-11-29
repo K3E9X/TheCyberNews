@@ -32880,6 +32880,17 @@
     "summary": "COLDCARD wallet RNG flaw likely linked to $88 million Bitcoin theft A vulnerability in COLDCARD hardware wallet firmware allowed attackers to steal an estimated $88.6 million in Bitcoin from thousands of wallets whose seeds were generated using a flawed random number generator. [\u2026",
     "title": "COLDCARD wallet RNG flaw likely linked to $88 million Bitcoin theft"
   },
+  "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-11-28T17:45:59+00:00",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "summary": "College Board confirms data breach after unauthorized password changes College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and \u2026",
+    "title": "College Board confirms data breach after unauthorized password changes"
+  },
   "https://www.bleepingcomputer.com/news/security/comcast-to-pay-15-million-fine-after-a-vendor-data-breach-affecting-270-000-customers/": {
     "categories": [
       "Security"
@@ -43518,6 +43529,17 @@
     "summary": "New attack turned Microsoft 365 Copilot into 1-click data theft tool A critical vulnerability chain dubbed SearchLeak in Microsoft 365 Copilot Enterprise could allow attackers to steal sensitive data from a target's mailbox, OneDrive, or SharePoint account through a specially cra\u2026",
     "title": "New attack turned Microsoft 365 Copilot into 1-click data theft tool"
   },
+  "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-11-29T15:16:42+00:00",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "summary": "New Balance Japan suffers breach exposing 3.7 million customer records New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
+    "title": "New Balance Japan suffers breach exposing 3.7 million customer records"
+  },
   "https://www.bleepingcomputer.com/news/security/new-beatbanker-android-malware-poses-as-starlink-app-to-hijack-devices/": {
     "categories": [
       "Security",
@@ -52551,6 +52573,17 @@
     "source": "BleepingComputer",
     "summary": "WebRAT malware spread via fake vulnerability exploits on GitHub The WebRAT malware is now being distributed through GitHub repositories that claim to host proof-of-concept\u00a0exploits for recently disclosed vulnerabilities. [...]",
     "title": "WebRAT malware spread via fake vulnerability exploits on GitHub"
+  },
+  "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-11-29T14:20:29+00:00",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "summary": "Webz.io launches self-service dark web APIs with free monthly credits Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs i\u2026",
+    "title": "Webz.io launches self-service dark web APIs with free monthly credits"
   },
   "https://www.bleepingcomputer.com/news/security/wesco-confirms-security-incident-after-exfilsquad-claims-data-theft/": {
     "categories": [
