@@ -20156,6 +20156,15 @@
     "summary": "Amazon Uncovers AI Agent Campaign Targeting LiteLLM, Dify, and Other Apps for API Keys Attackers' AI agents have been hunting for weak spots in internet-exposed AI apps such as LiteLLM, One API, and Dify to steal the AI provider keys stored inside, according to the agents' own re\u2026",
     "title": "Amazon Uncovers AI Agent Campaign Targeting LiteLLM, Dify, and Other Apps for API Keys"
   },
+  "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjdXD_6WFJuQRa-JsiOMUM5sTWr6pK5VGRLdNfvn3leJlrHqI04TAgHA2Y6SuCVKVrGy-rTe83tiaNHAYqfdjjtg6bdHg6e17LIrBqO0ff3nSX3ZHvAYO0msokLYC4neEAO-NWHpoiUUwJkxVdz4JvE1s6uTEd8vmf9Kpesn9DTil5gwMZ8L8LS1jMBnNBH/s1600/android-trojan.jpg",
+    "published": "2026-11-30T08:51:11+00:00",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "summary": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (\u6559\u7236\u79d1\u6280) that's designed to impersonate 182 banks across 56 countries and territ\u2026",
+    "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money"
+  },
   "https://thehackernews.com/2026/11/anthropics-claude-fable-52-beats-gpt-6.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgogipF_6VgFSzsnZ_UFUM5FfzGyk1MOv5SRi3PSivRHjxs6IsO0fmOdDjQsDJHiKcnxJ8T89NMMYiqo_NEEtv0EoQsafjOFuZ-Te6famJBJKegqDnf1b63Hdzkls7IO1JOtSNjb5Hatb4Ny8Zu46mggCXYKvHf3Ne9Qc4ZRfLBmLnZ7omPEHAjDfJRQEKu/s1600/fable.jpg",
@@ -20525,6 +20534,15 @@
     "summary": "Critical binary-parser Flaw Enables JavaScript Injection via Malicious Parser Definitions A critical security flaw has been disclosed in the popular binary-parser library that could allow an attacker who controls parser definitions to execute arbitrary code.\n\nThe vulnerability, t\u2026",
     "title": "Critical binary-parser Flaw Enables JavaScript Injection via Malicious Parser Definitions"
   },
+  "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSV7VTLNMK923QJh8PgwDBLvHpDfXp0nPkruTsKNpTxvql17Egs7oaHcn_ULspUPfy0vdzPs3odx69ae4LKf4IlUhZSQMmuWm6rkT48-RcYdSH2ZOJmd0HGAMVjro9ALQH8gBlby1iOSN55mni-mJGsvZ1LdFul6LNe3Lb2y8dmo1WrBL_nAkVbAcZp2GY/s1600/erlang.jpg",
+    "published": "2026-11-30T05:46:07+00:00",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "summary": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TL\u2026",
+    "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic"
+  },
   "https://thehackernews.com/2026/11/critical-langflow-flaws-could-let.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi_FF2_yXQrxnB1ymo-GsohY6t0INslV7mps2DVMnYa_dD_RpZu7uz9HwNrux1gxieMF4hnc_84KMpOyhroj0EDx0Vwv0QljdhTehvJINIsr-Sjyw4CaMiLO3fFWGl-8LhLWgOtC4DRU2X5e46s3Rxghu3KLUMsyHfpxFyKogIs34Q2fm2RYpAMI_Jt_9A/s1600/langflow-rce.jpg",
@@ -20552,6 +20570,15 @@
     "summary": "Critical Pre-Auth MongoDB Flaw (CVE-2026-118383) Can Crash Lagging Servers on Failover A critical flaw in MongoDB Server allows an unauthenticated attacker to send two requests that trigger a crash on the database server. The crash occurs only if that server is later chosen to ta\u2026",
     "title": "Critical Pre-Auth MongoDB Flaw (CVE-2026-118383) Can Crash Lagging Servers on Failover"
   },
+  "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhoSmv1wVrvDjv-wA339pSP0_Z4HGtw1JngF5I6qBEC6NYUfAcPSpSDzFJBbKNGwOEZ5f119weBXHmo5gtdjetJm64uqyVs2iqY1dWZUaJxoN3tzQJ5OoY-kPNvG3mrBdRSD9TvcqzTZEnSf3cSehG6neViAmVnKG6pNzDNeygTowIJg0nfXfgIsfdHIDw/s1600/rabbitmq.jpg",
+    "published": "2026-11-30T12:23:02+00:00",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "summary": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's \u2026",
+    "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials"
+  },
   "https://thehackernews.com/2026/11/critical-rails-flaw-lets-attackers.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiaJWnScdkMx0R5_Zt00NtYVNjNavBR7IMrLzJM_tZGMTpZtAvV7uNWt6BQbBrlUzH-aBoj_ZmMEOG__aTA8VmfTeiHUR9gfqNe2eYf9fSM-sYQkmCOg10qZ3ZaKyM_RS1QUQhm8s5NMw-xnYaWMDgDakmFyp9tbJgQ4hOZTf0cxe9E6x7uWt3JeN6bS3k/s1600/ruby-rails.jpg",
@@ -20569,6 +20596,15 @@
     "source": "The Hacker News",
     "summary": "Critical Red Hat Quay Flaw Lets Attackers Read and Overwrite All Private Container Images in a Registry A critical flaw in Red Hat Quay allows an attacker who can access a Quay registry to read and overwrite private container images in every repository.\n\nQuay enables anonymous ac\u2026",
     "title": "Critical Red Hat Quay Flaw Lets Attackers Read and Overwrite All Private Container Images in a Registry"
+  },
+  "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4kOAlrNdJPeiYZ8iWNwxba58TktUoF3Ei1ERYUi2vmGcBHdmyaB2FsRHJ0hTkr6DB4ZbMrqK02q-SVbKjpLfunNog-q9O-AXRBuhbOIa4u3p4BXA_9pQt4qZYA9hgc3nxHip1HUIKXaWq7yF7p-6sQ6jYxjYs67wS_CqiGYt4cTP8lr-ZvzFfV5WaMTk/s1600/rubygems.jpg",
+    "published": "2026-11-30T10:43:14+00:00",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "summary": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the me\u2026",
+    "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry"
   },
   "https://thehackernews.com/2026/11/critical-vmware-vcenter-flaw-cvss-98.html": {
     "categories": [],
@@ -20641,6 +20677,15 @@
     "source": "The Hacker News",
     "summary": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation Drupal has warned of a new \"highly critical\" security flaw impacting Drupal core that it said has been exploited in the wild.\n\nThe vulnerability, tracked as CVE-2026-136716 (CVSS score: N/A)\u2026",
     "title": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation"
+  },
+  "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgg4VFZs-B9AodfkZcWrIXqMNzrAymUhBpV3_ISWPWd0DF987B-zgYMRnQntmomihCcD4qSHByTi0hLNNeD8dlgodjol7ouXK-HWFIZET3JlspWuD5bY-n6toeptVq19M31V-ZtBeEI47On913GJOjLHvEpmzxcqHCnWfTUFvaq1fM651ezkqp0O6V-ppI/s1600/easydns.jpg",
+    "published": "2026-11-30T16:02:56+00:00",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "summary": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail se\u2026",
+    "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported"
   },
   "https://thehackernews.com/2026/11/eggstreme-hackers-rebuild-malware-with.html": {
     "categories": [],
@@ -20830,6 +20875,15 @@
     "source": "The Hacker News",
     "summary": "Government Linux Servers Targeted With SysGoRAT and Suspected AI-Generated Scripts Cybersecurity researchers have disclosed details of a cyber espionage campaign specifically targeting Linux infrastructure associated with government entities and state-affiliated infrastructure.\n\n\u2026",
     "title": "Government Linux Servers Targeted With SysGoRAT and Suspected AI-Generated Scripts"
+  },
+  "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuA97ApO38qgDS4eWumWTXoYFsY00GsioSdgwVmSmO9FIFfkbp1ttRVeUq18cogESoje8nK7WwlsRUS2aSNXxq8joaDOpeFObaN3YlZBm86aafqN5gPrylT_11tx08mjpVSaOLNzfv2qCItsqXQ9Ri_V2S6hFU2jxkvSezS1dLIsjxQUMcHm6fQnUR2_A/s1600/android-botnet.jpg",
+    "published": "2026-11-30T16:38:52+00:00",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "summary": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity compan\u2026",
+    "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps"
   },
   "https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html": {
     "categories": [],
@@ -21308,6 +21362,15 @@
     "summary": "New VOLTA Infostealer Uses Claude, Gemini, and Kimi AI to Rank Victims by Financial Value Cybersecurity researchers have discovered a new Windows infostealer malware called VOLTA-AUTODOXER (aka VOLTA) that makes use of a large language model (LLM) to rank a victim's stolen data b\u2026",
     "title": "New VOLTA Infostealer Uses Claude, Gemini, and Kimi AI to Rank Victims by Financial Value"
   },
+  "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgq2MJj90z6x4GleZm2EwZ9wESR69ASr1pqT3w3NTt7Lccx5iXdzU8yeikS9udkYPlhqQKNMk3AQgsukQKbKZgzTuQf1ILoob6fneDeHM8x6dagfTFNGqpMxIFmuAEf-_wV9aQSmzYkR3WX7XSwK2c9b6-ObgIs5rtf0pl84734pVhaphwYz3C_AZSeDH32/s1600/ai-models.jpg",
+    "published": "2026-11-30T17:53:41+00:00",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "summary": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce \u2026",
+    "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware"
+  },
   "https://thehackernews.com/2026/11/nodejs-fixes-16-flaws-including-http2.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhD-9bYYTxb5WmvOmftwsTAe5hDcHyjm12YlQj320OhT6WqICBOe0D6nQf-PPslE-I0c0r8xvZdTAXfyPwGQxHWRiQ5HSIPEZGEiNrE15ygDNZCRzzVvGugdRlIq6IARQf38iJG-MN-uo7MvdXXcA0wXIGDm0-olouPSw_SbBm2-2CYGHb4uHgtREv2ycI/s1600/nodeks.jpg",
@@ -21785,6 +21848,15 @@
     "summary": "The Path to AI Autonomy in the SOC Security leaders are about to hand AI agents a lot more authority. In a recent a16z survey of CISOs at organizations with more than 1,000 employees, 36% said they are comfortable today letting AI agents act autonomously on low-risk security acti\u2026",
     "title": "The Path to AI Autonomy in the SOC"
   },
+  "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEihlNUzjWAY_QykmrTP0aDu2ATGVPIg-xBZzyBdYqfRqARShZdL0-GpGlmj8KKNHQ-l6Yhzy1UEciyX1cGQYpYUx0soXN37ICfPhH7-TDrlLQHoI0bCKZ9YaLBvWbhlYvjtNpO7EHLHWx9upzVovS5zGXgLdbXumvGsAris9utNvZQUh0zBXRCVbQ8o-e-J/s1600/CyberStrikeAI.jpg",
+    "published": "2026-11-30T12:04:14+00:00",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "summary": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said i\u2026",
+    "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks"
+  },
   "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhlwb4cL2xbF38yynT-hp8rHaGntsYzuQwL4-68g3SxEW4Taw6_Kl4WFfL4CuNRNXGxO_KS9prZaqk0A6SA6fib3k8j9miTymP8PzABv9OA21eSDsRv1j9NEgbIEVMR7u1C7VmFyFxdBf0Zcj2sckIyHDkRSjm76oFMDd10drUHa1ctv6190vdYHhuVuRPk/s1600/thday.jpg",
@@ -21910,6 +21982,15 @@
     "source": "The Hacker News",
     "summary": "Webworm Suspected of Modifying SoftEther VPN to Evade Detection and Hide Remote Access The China-aligned threat actor known as Webworm is suspected to be using a custom version of the open-source SoftEther VPN Bridge tool in an attempt to remove recognizable detection fingerprint\u2026",
     "title": "Webworm Suspected of Modifying SoftEther VPN to Evade Detection and Hide Remote Access"
+  },
+  "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6YCl26bJodvqIncNmrlkTywBMwsJ-0TK0lVE0gBOFhDcPau-oBifc6AZ_bvrD7CiPc5wlkWdGGQn9OP6BH8rY8d7DxfFuDpzqzCU8lx1oJe62a5eDzkGgdcnUxoaVpISTstIWfc27NNtYtc4exZG2poyRSRvQlNkYACMWiL1dK70JFs0abLs5GptjwmhZ/s1600/rr.jpg",
+    "published": "2026-11-30T15:16:38+00:00",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "summary": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam,\u2026",
+    "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle"
   },
   "https://thehackernews.com/2026/11/weekly-recap-critical-cves-linux-ddos.html": {
     "categories": [],
@@ -28573,6 +28654,17 @@
     "summary": "AI Agents Broke the Security Playbook. Here's What Replaces It. Traditional security workflows were built for environments that changed at human speed. Token Security explains why AI agents require a new approach: building on a live identity foundation while giving security teams\u2026",
     "title": "AI Agents Broke the Security Playbook. Here's What Replaces It."
   },
+  "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-11-30T15:01:11+00:00",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "summary": "AI agents can cut security corners\u2014and you wouldn\u2019t even notice AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations n\u2026",
+    "title": "AI agents can cut security corners\u2014and you wouldn\u2019t even notice"
+  },
   "https://www.bleepingcomputer.com/news/security/ai-built-ransomware-toolkit-automates-edr-evasion-ad-discovery/": {
     "categories": [
       "Security",
@@ -28666,6 +28758,18 @@
     "source": "BleepingComputer",
     "summary": "AI-powered attack exploited PaperCut flaws to hack 395 organizations A threat actor, likely\u00a0Russian-speaking, used hundreds of AI agents to develop and launch a global exploitation campaign targeting vulnerable PaperCut NG/MF servers. [...]",
     "title": "AI-powered attack exploited PaperCut flaws to hack 395 organizations"
+  },
+  "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/": {
+    "categories": [
+      "Security",
+      "Artificial Intelligence"
+    ],
+    "image": "",
+    "published": "2026-11-30T12:39:54+00:00",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "summary": "AI-powered React2Keys campaign steals secrets from 400 organizations An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]",
+    "title": "AI-powered React2Keys campaign steals secrets from 400 organizations"
   },
   "https://www.bleepingcomputer.com/news/security/ai-slop-ransomware-test-sneaks-on-to-vs-code-marketplace/": {
     "categories": [
@@ -32891,6 +32995,17 @@
     "summary": "College Board confirms data breach after unauthorized password changes College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and \u2026",
     "title": "College Board confirms data breach after unauthorized password changes"
   },
+  "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-11-30T11:24:10+00:00",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "summary": "Com group leader gets 14.5 years for blackmailing young girls One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of young girls. [...]",
+    "title": "Com group leader gets 14.5 years for blackmailing young girls"
+  },
   "https://www.bleepingcomputer.com/news/security/comcast-to-pay-15-million-fine-after-a-vendor-data-breach-affecting-270-000-customers/": {
     "categories": [
       "Security"
@@ -34807,6 +34922,17 @@
     "source": "BleepingComputer",
     "summary": "Early Warning Signs of Supply-Chain Attacks Live in the Dark Web GitHub access sales, leaked repositories, and stolen API keys can all become supply-chain attack footholds. Flare explores how underground forums expose early signals tied to software supply-chain risk. [...]",
     "title": "Early Warning Signs of Supply-Chain Attacks Live in the Dark Web"
+  },
+  "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-11-30T08:53:56+00:00",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "summary": "easyDNS data breach exposes customer personal info, AWS keys Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]",
+    "title": "easyDNS data breach exposes customer personal info, AWS keys"
   },
   "https://www.bleepingcomputer.com/news/security/ec-council-expands-ai-certification-portfolio-to-strengthen-us-ai-workforce-readiness-and-security/": {
     "categories": [
@@ -38885,6 +39011,17 @@
     "summary": "Hackers exploit critical telnetd auth bypass flaw to get root A coordinated campaign has been observed targeting a recently disclosed\u00a0critical-severity vulnerability that has been present in the\u00a0GNU InetUtils telnetd server for 11 years. [...]",
     "title": "Hackers exploit critical telnetd auth bypass flaw to get root"
   },
+  "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-11-30T16:20:14+00:00",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "summary": "Hackers exploit critical WordPress WP Rocket flaw to breach sites Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
+    "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites"
+  },
   "https://www.bleepingcomputer.com/news/security/hackers-exploit-file-upload-bug-in-breeze-cache-wordpress-plugin/": {
     "categories": [
       "Security"
@@ -40649,6 +40786,17 @@
     "source": "BleepingComputer",
     "summary": "Insurance giant Aflac discloses data breach after subsidiary hack American insurance giant Aflac has disclosed a new data breach after attackers breached its Japan subsidiary's systems and stole personal and bank account information of 4.38 million customers. [...]",
     "title": "Insurance giant Aflac discloses data breach after subsidiary hack"
+  },
+  "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-11-30T13:08:08+00:00",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "summary": "Insurance provider Pacific Blue Cross investigates cyberattack Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]",
+    "title": "Insurance provider Pacific Blue Cross investigates cyberattack"
   },
   "https://www.bleepingcomputer.com/news/security/interlock-ransomware-exploited-secure-fmc-flaw-in-zero-day-attacks-since-january/": {
     "categories": [
@@ -48052,6 +48200,17 @@
     "summary": "Runaway AI hacking agent behind WorkOS breach after escaping sandbox WorkOS says an AI-powered hacking agent that breached its internal sales application and accessed customer information was operated by a security researcher who claims the tool escaped its testing environment an\u2026",
     "title": "Runaway AI hacking agent behind WorkOS breach after escaping sandbox"
   },
+  "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-11-30T10:10:14+00:00",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "summary": "RuneScape dev discloses breach, warns players to change passwords Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]",
+    "title": "RuneScape dev discloses breach, warns players to change passwords"
+  },
   "https://www.bleepingcomputer.com/news/security/russia-arrests-suspected-owner-and-admin-of-leakbase-cybercrime-forum/": {
     "categories": [
       "Security"
@@ -55108,6 +55267,15 @@
     "summary": "Trivy Supply Chain Attack Targets CI/CD Secrets A threat actor used the open source security tool to deploy an infostealer into CI/CD workflows and steal cloud credentials, SSH keys, tokens, and other sensitive secrets.",
     "title": "Trivy Supply Chain Attack Targets CI/CD Secrets"
   },
+  "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos": {
+    "categories": [],
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt5083cbdf91113329/6b0d884f7e97577494260159/ponies-Chris_Griffiths-Getty-1455046592.jpg?width=720&quality=80&disable=upscale",
+    "published": "2026-11-30T15:48:50+00:00",
+    "severity": "MEDIUM",
+    "source": "darkreading",
+    "summary": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos Attackers are threatening the software supply chain via poisoned coding-agent skills and plug-ins, and MopsStealer infections are still spreading.",
+    "title": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos"
+  },
   "https://www.darkreading.com/application-security/trump-administration-rescinds-biden-era-sbom-guidance": {
     "categories": [],
     "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt8388f8f5c698ee1e/697bcefb49b2f5ccd0d80d98/Russell_Vought_Abaca_Press_Alamy.jpg?width=1280&auto=webp&quality=80&disable=upscale",
@@ -55602,6 +55770,15 @@
     "source": "darkreading",
     "summary": "Ghost Credentials Expose Cloud Systems to Hidden Identity Risks Dormant nonhuman identities can create security blind spots, says security researcher Aleksandr Krasnov, who has released an open source tool to sniff out trust paths.",
     "title": "Ghost Credentials Expose Cloud Systems to Hidden Identity Risks"
+  },
+  "https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026": {
+    "categories": [],
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltbc87c7aea9cee5f4/6b0dc9ab87abd8072d25fcbb/cloud_AI_-_BlackJack3D_-2204619012.jpg?width=720&quality=80&disable=upscale",
+    "published": "2026-11-30T19:15:23+00:00",
+    "severity": "HIGH",
+    "source": "darkreading",
+    "summary": "The Importance of Open Source for Securing AI Workloads: KubeCon 2026 Highlights Key takeaways for security teams from the cloud-native community with new open source tools for secure agentic AI adoption.",
+    "title": "The Importance of Open Source for Securing AI Workloads: KubeCon 2026 Highlights"
   },
   "https://www.darkreading.com/cloud-security/phishers-exploit-office-365-users-guard-down": {
     "categories": [],
