@@ -22118,6 +22118,15 @@
     "summary": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack.\n\nIn co\u2026",
     "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets"
   },
+  "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjz053Z0j1HYC3U-JjMjpcBPw3dwvu6Rxw5xCzBEP4dwm9gXC2z0POpJ3amAYFi7vByABF6d-JdnNHu7mHjZOHx_UPvqxQEoKva9ncXlynDcCwQu1HHyhxXQvS5uejhDMiy3ZpPM5Q_QLZAKWsnCzzj6q2Lb_Bz1AATxCjXIM9JFsktjwgW2NdIu81qX5T4/s1600/teamcity.jpg",
+    "published": "2026-12-03T06:44:42+00:00",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "summary": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents.\n\u2026",
+    "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication"
+  },
   "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPzdvVOdLgMkzNrI24pZZ6afE1wDuq7x4HyWxygGBJtS4GcL6Bb3z1RtvDdrFyfRRLbCUh4SveQeZ6Q8bF06-AS9PrKpLRZtaOe0d3E5xuqkuVhu6dEzxMwHSOkDD4C3L8MjBbqzTqaERg5AFdh7ZZYRZowJGMEvxVuQvG5OQibyW3W0I-ROJ5CCU1btc/s1600/docker-api.jpg",
@@ -22127,6 +22136,15 @@
     "summary": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's\u2026",
     "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys"
   },
+  "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1iusDuMvh9OPAizLdihsKTcccH2Y1CS59PSoXp33yRV1HclTVq3WCf4QYgYKId7K3lYTTuEY_EkTbcMjSaiy7tpOcx2jeZctwMQUKHUEQnO-lCW8aGJoVlDK7LE3Vn175Z3WbueHb5iUnXztuWE8F31337KBqA-w61SYkDVSglUz5tMoTtp2qvzvrUo4/s1600/sansorg.png",
+    "published": "2026-12-02T11:30:00+00:00",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "summary": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are \u2026",
+    "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI"
+  },
   "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhayhBPUoGoNXbnUtL3rWKAyN3DzPoNzA3cPWdGNJjmUsvq5i6il1wlM93UM3NxcsKav5XwRx3ci1nPHRonAs8dN2q05dgclyd9TCL_DHrEmdEeAkPZiMmuI2JdpcH7DOhHwXkwe97yIHmeB0U7Q4Df7QZEiBpEEVDSYkU9if6N2GaTNabSXWLr3bLsMl8/s1600/uefi.png",
@@ -22135,6 +22153,15 @@
     "source": "The Hacker News",
     "summary": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and \u2026",
     "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot"
+  },
+  "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOuINx8DBAPgljEtajAfTd2sqi4pPs1zNoWjkL8KvUMekZfVPmv7xexDerY8tkjlbjgWg__jCmbKmFa3EIp5_LeZRQaM-g8xYku5SGVlU4HDV9hVxw3oxcD_tBQAZ3B-OiQamyCTygz1w2EH6MG2qobe6hP_Kru6Wbyey6CseYoZd1UGfSE0SJIUljVUE/s1600/android-patch.jpg",
+    "published": "2026-12-02T15:30:43+00:00",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "summary": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them.\n\nThey\u2026",
+    "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction"
   },
   "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html": {
     "categories": [],
@@ -22181,6 +22208,42 @@
     "summary": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress.\n\nThe vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CV\u2026",
     "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution"
   },
+  "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiVgFewmIkUcw91U7CoOOvwFsNyWbK51sNGSsXeroJAGOG56CQuC3x2wzM-PVMFmSwQOrL-Cy9aOp-oITblLjWtKnVzW1IPBWDvRy-5eX9k6MsfILIwv6bY0VnJ8As0NdosPa26UWTmmGABpTp8gxlLeJJ2MT3DCoUw76IkVQvo44y-A-1sC4NJ_yyHSPfd/s1600/hpe.jpg",
+    "published": "2026-12-02T14:57:04+00:00",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "summary": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an \u2026",
+    "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access"
+  },
+  "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi04wGsOJTMIwKTOmQH5by1t0x9TzcdnaQ6X6eYV332OTXq7HI5GbANSatMxd73imbuFQsIFFY0epLe4_3ePSzAYbTM6WoAHWrgBJs5kAMuHWua3M-HcD_N21k5KcC2xB_wAwP15R9WV4KEGasR5SYKxOyUPmhcqBpuEAexCTg4FyngLQSXov-ajiwVufKk/s1600/iran-hackers.png",
+    "published": "2026-12-03T05:44:47+00:00",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "summary": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems A pro-Iranian group has been linked to a \"sustained campaign\" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater, and energy organizations in the U.S. and th\u2026",
+    "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems"
+  },
+  "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhhMTC6GoMGs9f2H8jgdBIP_vj6GiPGhlzg5xVRasYDoxiVXEAooE3BR7IxndN50ZH4G6dZ-o1_ihKBJPNcGSgLikD4NdqFRMTLF4zLXfAR3FSs9rbSIYaobeGv9TEmjy-dGKll2D8OueZoGcaEcWpm4ZZnCeOeZSFjBkUR1SlLr2TgCVeaFpDoMSuOD60D/s1600/ms-ai.jpg",
+    "published": "2026-12-02T06:22:12+00:00",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "summary": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security t\u2026",
+    "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes"
+  },
+  "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgIy3g4zppZ3WIYfHDNKS02uZ2poooY4pYG7z4FRq3GuPJTgwJor7OaS7M25JocxJElM_tx3PXstNtdF_q9toRWkooSr8nGnAAEbPitu7IBvG138-LO6ZzrU_0G3Qv3oeO_p9vCN_FduAfHkWM7WEXt2sLdwbC3Owb-7GOKD46flamu6v7lyd4steeE2b7e/s1600/4SHELL.jpg",
+    "published": "2026-12-02T13:30:23+00:00",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "summary": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execu\u2026",
+    "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation"
+  },
   "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6Zb0DTLjMqP_w2mJaVQ732mWYaIZ0WN16FKqe7LoDMfD65s9NyErrDVSv_aY-Jo_r4S8hSc05MVWdGHFSrtBv4MtODuGS6NnxpYU7WE_3sFwg2yndMGC0PrnbpxaBX_BDDJI93bg5rW1yk2L24q_hg4pRlSthDJm1C3ci5DDN9gufsgJ81UhlDriz1KF3/s1600/spyware.jpg",
@@ -22189,6 +22252,24 @@
     "source": "The Hacker News",
     "summary": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus.\n\nAccording to a joint inves\u2026",
     "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners"
+  },
+  "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgJl3rM_bHtJyzcomS0uisFxCWh3NUs1IekcNq9hxNJWXaWj7Ci2dneo8zYcXBxDolyEloNdHFrE2AvqPj4V0ipQBbiiw6y71CxuYh5hr8P-nr8-sN7uKQ3SyqQEh8NTbiJ2jCaKb4YmLy7Um9OBK_Xv3tnk6Q4beCab_MCT2zXh0nXEigMfg_67n8yeq3/s1600/android-debug.jpg",
+    "published": "2026-12-02T09:26:17+00:00",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "summary": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server.\n\u2026",
+    "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens"
+  },
+  "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDZJVNwZN3up4JMVl8DkpLz0hYj_iebr6J4am14ryyyWWiFLihY2M_2QpHygQ3XMao68MPO-wzjIzyZlua1e88JG1UQJHNoezfJ1sT1atx9sNTK2NDneCXbRZ3c1gvG4FiizP8BTRDb5OTwtjCt1iwKZpchGIRRQVSemypxBPISWZkn5Hrg0I2Dt2iAUo/s1600/nsa.jpg",
+    "published": "2026-12-03T07:03:36+00:00",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "summary": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography immediately.\u2026",
+    "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries"
   },
   "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html": {
     "categories": [],
@@ -23809,6 +23890,18 @@
     "source": "BleepingComputer",
     "summary": "Google Search AI hallucinations push Google to hire \"AI Answers Quality\" engineers AI, including AI Overviews on Google Search, can hallucinate and often make up stuff or offer contradicting answers when asked in two different ways. [...]",
     "title": "Google Search AI hallucinations push Google to hire \"AI Answers Quality\" engineers"
+  },
+  "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/": {
+    "categories": [
+      "Google",
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-02T08:54:02+00:00",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "summary": "Google upgrades Android security and scam protection features Google has announced new Android security and privacy improvements to protect users against online scams, suspicious calls, and social engineering attacks. [...]",
+    "title": "Google upgrades Android security and scam protection features"
   },
   "https://www.bleepingcomputer.com/news/google/google-will-finally-allow-you-to-change-your-gmailcom-address/": {
     "categories": [
@@ -26003,6 +26096,17 @@
     "source": "BleepingComputer",
     "summary": "Microsoft: Recent Windows updates break RemoteApp connections Microsoft has confirmed that recent Windows updates trigger RemoteApp connection failures on Windows 11 24H2/25H2 and Windows Server 2025 devices in Azure Virtual Desktop environments. [...]",
     "title": "Microsoft: Recent Windows updates break RemoteApp connections"
+  },
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/": {
+    "categories": [
+      "Microsoft"
+    ],
+    "image": "",
+    "published": "2026-12-03T07:25:58+00:00",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "summary": "Microsoft: Recent Windows updates cause boot issues on some PCs Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers. [...]",
+    "title": "Microsoft: Recent Windows updates cause boot issues on some PCs"
   },
   "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-desktop-loading-issues/": {
     "categories": [
@@ -28784,6 +28888,17 @@
     "summary": "AI Agents Are Creating a Shared Responsibility Gap AI agents operate across multiple platforms, creating security gaps when no single vendor can see or control their actions. Token Security examines the shared responsibility problem and explains how organizations can better manag\u2026",
     "title": "AI Agents Are Creating a Shared Responsibility Gap"
   },
+  "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-02T17:18:56+00:00",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "summary": "AI Agents Are Turning the Open Web Into a Checkpoint Web AI agents and automated traffic are changing the open web, with platforms increasingly requiring proof of identity to protect their services. Token Security examines the emergence of the \"checkpoint web\" and why AI agents n\u2026",
+    "title": "AI Agents Are Turning the Open Web Into a Checkpoint Web"
+  },
   "https://www.bleepingcomputer.com/news/security/ai-agents-broke-the-security-playbook-heres-what-replaces-it/": {
     "categories": [
       "Security"
@@ -28874,6 +28989,18 @@
     "source": "BleepingComputer",
     "summary": "AI Is Rewriting Compliance Controls and CISOs Must Take Notice AI agents are now executing regulated actions, reshaping how compliance controls actually work. Token Security explains why CISOs must rethink identity, access, and auditability as AI becomes a digital employee. [...]",
     "title": "AI Is Rewriting Compliance Controls and CISOs Must Take Notice"
+  },
+  "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/": {
+    "categories": [
+      "Security",
+      "Artificial Intelligence"
+    ],
+    "image": "",
+    "published": "2026-12-02T19:30:57+00:00",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "summary": "AI pentest tool used to breach ISP\u2019s Linux servers, steal customer data Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]",
+    "title": "AI pentest tool used to breach ISP\u2019s Linux servers, steal customer data"
   },
   "https://www.bleepingcomputer.com/news/security/ai-platforms-can-be-abused-for-stealthy-malware-communication/": {
     "categories": [
@@ -29912,6 +30039,18 @@
     "source": "BleepingComputer",
     "summary": "Autonomous AI agents tried to hack US, Canadian government websites Autonomous AI agents using aggressive strategies attempted to hack U.S. and Canadian government websites to find school and divorce statistics. [...]",
     "title": "Autonomous AI agents tried to hack US, Canadian government websites"
+  },
+  "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/": {
+    "categories": [
+      "Security",
+      "Artificial Intelligence"
+    ],
+    "image": "",
+    "published": "2026-12-02T21:06:22+00:00",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "summary": "Autonomous AI attack targeted Perplexity to steal cloud credentials Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]",
+    "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials"
   },
   "https://www.bleepingcomputer.com/news/security/avada-builder-wordpress-plugin-flaws-allow-site-credential-theft/": {
     "categories": [
@@ -36579,6 +36718,18 @@
     "summary": "FBI warns of virtual kidnapping scams using altered social media photos The FBI warns of criminals altering images shared on social media and using them as fake proof of life photos in virtual kidnapping ransom scams. [...]",
     "title": "FBI warns of virtual kidnapping scams using altered social media photos"
   },
+  "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/": {
+    "categories": [
+      "Security",
+      "CryptoCurrency"
+    ],
+    "image": "",
+    "published": "2026-12-02T10:16:28+00:00",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "summary": "FBI warns of scammers impersonating European venture capitalists The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists. [...]",
+    "title": "FBI warns of scammers impersonating European venture capitalists"
+  },
   "https://www.bleepingcomputer.com/news/security/fbis-cjis-v61-what-security-teams-need-to-know/": {
     "categories": [
       "Security"
@@ -37034,6 +37185,17 @@
     "source": "BleepingComputer",
     "summary": "Fortinet FortiWeb flaw with public PoC exploited to create admin users A Fortinet FortiWeb path traversal vulnerability is being actively exploited to create new administrative users on exposed devices without requiring authentication [...]",
     "title": "Fortinet FortiWeb flaw with public PoC exploited to create admin users"
+  },
+  "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-02T19:28:48+00:00",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "summary": "Foxconn confirms security breach after hackers demand $15 million Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom. [...]",
+    "title": "Foxconn confirms security breach after hackers demand $15 million"
   },
   "https://www.bleepingcomputer.com/news/security/framework-tally-disclose-metabase-data-theft-attacks/": {
     "categories": [
@@ -40474,6 +40636,17 @@
     "source": "BleepingComputer",
     "summary": "HPE patches eight max severity RCE and auth bypass AOS flaws Hewlett Packard Enterprise (HPE) released security updates to patch 72 vulnerabilities in the Aruba Operating System (ArubaOS), including eight maximum-severity authentication bypass and code execution issues. [...]",
     "title": "HPE patches eight max severity RCE and auth bypass AOS flaws"
+  },
+  "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-02T11:31:04+00:00",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "summary": "HPE warns of hardcoded credentials in Networking COP platform Hewlett Packard Enterprise (HPE) released security updates to patch 21 vulnerabilities in its Networking Central On-Premises (COP) management platform, including two maximum-severity hardcoded credentials flaws. [...]",
+    "title": "HPE warns of hardcoded credentials in Networking COP platform"
   },
   "https://www.bleepingcomputer.com/news/security/hpe-warns-of-critical-aos-cx-flaw-allowing-admin-password-resets/": {
     "categories": [
@@ -45247,6 +45420,18 @@
     "summary": "New Torg Grabber infostealer malware targets 728 crypto wallets A new info-stealing malware called Torg Grabber is stealing sensitive data from 850 browser extensions, more than 700 of them for cryptocurrency wallets. [...]",
     "title": "New Torg Grabber infostealer malware targets 728 crypto wallets"
   },
+  "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/": {
+    "categories": [
+      "Security",
+      "Mobile"
+    ],
+    "image": "",
+    "published": "2026-12-02T20:57:23+00:00",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "summary": "New TZRat Android malware silently livestreams victims\u2019 screens A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar. [...]",
+    "title": "New TZRat Android malware silently livestreams victims\u2019 screens"
+  },
   "https://www.bleepingcomputer.com/news/security/new-u-boot-flaws-could-enable-stealthy-firmware-attacks/": {
     "categories": [
       "Security"
@@ -46355,6 +46540,17 @@
     "summary": "Order-tracking app Shop abused to push callback phishing attacks Threat actors are increasingly abusing Shop, the order-tracking app from Shopify, by adding fake purchase receipts in users' order histories to trick them into providing sensitive data or installing remote access so\u2026",
     "title": "Order-tracking app Shop abused to push callback phishing attacks"
   },
+  "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-02T22:32:39+00:00",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "summary": "Osaic Wealth data breach impacts personal info of 3.3 million people Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]",
+    "title": "Osaic Wealth data breach impacts personal info of 3.3 million people"
+  },
   "https://www.bleepingcomputer.com/news/security/over-1-000-gitlab-servers-vulnerable-to-code-execution-attacks/": {
     "categories": [
       "Security"
@@ -46829,6 +47025,17 @@
     "source": "BleepingComputer",
     "summary": "PayPal discloses data breach that exposed user info for 6 months PayPal is notifying customers of a data breach after a software error in a loan application exposed their sensitive personal information, including Social Security numbers, for nearly 6 months last year. [...]",
     "title": "PayPal discloses data breach that exposed user info for 6 months"
+  },
+  "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-02T16:06:23+00:00",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "summary": "pCloud confirms hackers accessed encrypted password vaults pCloud Pass has notified users that encrypted copies of their vault data were exposed during the recently disclosed cyberattack. [...]",
+    "title": "pCloud confirms hackers accessed encrypted password vaults"
   },
   "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/": {
     "categories": [
@@ -53109,6 +53316,17 @@
     "summary": "WhatsApp API flaw let researchers scrape 3.5 billion accounts Researchers compiled a list of 3.5 billion WhatsApp mobile phone numbers and associated personal information by abusing a contact-discovery API that lacked rate limiting. [...]",
     "title": "WhatsApp API flaw let researchers scrape 3.5 billion accounts"
   },
+  "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-02T13:05:42+00:00",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "summary": "WhatsApp blocks logins on iPhones running older iOS versions WhatsApp is\u00a0logging out all users on outdated iPhones to protect them from malware attacks that could compromise their devices [...]",
+    "title": "WhatsApp blocks logins on iPhones running older iOS versions"
+  },
   "https://www.bleepingcomputer.com/news/security/whatsapp-device-linking-abused-in-account-hijacking-attacks/": {
     "categories": [
       "Security"
@@ -57030,6 +57248,15 @@
     "summary": "Why the CISO-CFO Relationship Is a Key to Cybersecurity Success Organizations where CISOs and CFOs align on cybersecurity strategy to protect assets, manage risk, and enable business growth are better prepared to face today's threat landscape.",
     "title": "Why the CISO-CFO Relationship Is a Key to Cybersecurity Success"
   },
+  "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats": {
+    "categories": [],
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltda0bd4d289b9aab1/6b1088925ba44d3eafda3174/vieo_dotshock_shutterstock.jpg?width=720&quality=80&disable=upscale",
+    "published": "2026-12-02T21:57:23+00:00",
+    "severity": "MEDIUM",
+    "source": "darkreading",
+    "summary": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats Gamers who took the bait were directed to download information-stealing malware disguised as cheats and tools for popular games.",
+    "title": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats"
+  },
   "https://www.darkreading.com/cyber-risk/illicit-crypto-economy-surges-nation-states": {
     "categories": [],
     "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt56f8accac68a5f0e/696134b50805eda83c563980/russia-nkorea-iran-flags-Zbitnev-shutterstock.jpg?width=1280&auto=webp&quality=80&disable=upscale",
@@ -58066,6 +58293,15 @@
     "source": "darkreading",
     "summary": "Anthropic Users Hit by Infostealer Attacks, Session Thefts A threat actor used a variety of infostealers to collect session information and access Claude accounts belonging to an unknown number of users.",
     "title": "Anthropic Users Hit by Infostealer Attacks, Session Thefts"
+  },
+  "https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa": {
+    "categories": [],
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt0d146829bb4d70c6/6b0f447313600ce4074d3dcb/south-africa-currency-security-lock-Tetiana_Chernykova-shutterstock.jpg?width=720&quality=80&disable=upscale",
+    "published": "2026-12-02T07:00:00+00:00",
+    "severity": "LOW",
+    "source": "darkreading",
+    "summary": "API Security Weaknesses Trigger Massive Welfare Fraud in South Africa Fraudsters used an insecure application process to claim nearly half of all accounts for young adults on one Social Security program.",
+    "title": "API Security Weaknesses Trigger Massive Welfare Fraud in South Africa"
   },
   "https://www.darkreading.com/cyberattacks-data-breaches/apple-zero-day-vulnerability-weaponized-targeted-attacks": {
     "categories": [],
@@ -64635,6 +64871,15 @@
     "summary": "Apple Patches More Zero-Days Used in 'Sophisticated' Attack Two Apple zero-day vulnerabilities discovered this month have overlap with another mysterious zero-day flaw Google patched last week.",
     "title": "Apple Patches More Zero-Days Used in 'Sophisticated' Attack"
   },
+  "https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands": {
+    "categories": [],
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blte1b65168e9679e0a/6af379bdf986ff173e0a7def/Lock_with_target-Alena_Butusava-GettyImages-2263307877.jpg?width=720&quality=80&disable=upscale",
+    "published": "2026-12-02T14:46:10+00:00",
+    "severity": "MEDIUM",
+    "source": "darkreading",
+    "summary": "Artex Flaw Turns Websites into Platforms for Attacker Commands A prompt-injection vulnerability in the AI penetration testing tool enables the execution of shell commands through malicious instructions on a website.",
+    "title": "Artex Flaw Turns Websites into Platforms for Attacker Commands"
+  },
   "https://www.darkreading.com/vulnerabilities-threats/atm-crypto-software-bugs-jackpot-bust": {
     "categories": [],
     "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blte0e54c7d31cab23e/6a5000c3376bd6f180079dbb/ATM-AM29-Getty.jpg?width=720&quality=80&disable=upscale",
@@ -65007,6 +65252,15 @@
     "source": "darkreading",
     "summary": "Fake PoCs, Misunderstood Risks Cause Cisco SD-WAN Chaos The excitement around Cisco's latest SD-WAN bugs has inspired some light fraud, misunderstandings, and overlooked risks.",
     "title": "Fake PoCs, Misunderstood Risks Cause Cisco SD-WAN Chaos"
+  },
+  "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp": {
+    "categories": [],
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltb282b3e31f84b53b/6b107641ec3e3063651ec91f/sound_wave-piranka-GettyImages-1287065728.jpg?width=720&quality=80&disable=upscale",
+    "published": "2026-12-02T20:53:15+00:00",
+    "severity": "HIGH",
+    "source": "darkreading",
+    "summary": "Fast But Noisy CyberStrikeAI-Assisted Attack Hits ISP AI agents hit subscriber data in seven minutes, but that same speed and adaptation also left a bigger footprint for defenders to catch.",
+    "title": "Fast But Noisy CyberStrikeAI-Assisted Attack Hits ISP"
   },
   "https://www.darkreading.com/vulnerabilities-threats/five-threats-that-defined-security-2025": {
     "categories": [],
