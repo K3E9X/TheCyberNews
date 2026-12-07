@@ -22109,6 +22109,15 @@
     "summary": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a ke\u2026",
     "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware"
   },
+  "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgewxcrVW-hJrpw0hkl5c2F27rB6feo2_iN77ObcXHTCZQakmzUwsh6BZ4pc4s6Myt9AnAHtgPISIFLdK_QJ-wczfGZh-zcA9543OX1x8d1sqCTZiu_HOJwKtqUCcO_vxP4jS4JRGEJQ-OUCZXssE3k2YBIDldrh4lE72B1XJB5sp1fl720uZIrI_XKTR6W/s1600/apereo.png",
+    "published": "2026-12-07T17:50:04+00:00",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "summary": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the la\u2026",
+    "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets"
+  },
   "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhLK_HY32yFzqhiGmMeKoXuozXiOaPNrOX0V3mKLZYGr4TCFJbY570jXejqSsVByALf0cLeUs3ihER-ZpBLlSNBCrJRCFbTpOlWWH_ZdOuGZlagJCwjmRu4VExHFB-cGMTGTctcHG0D9Vz_YlVZ_YZ627r5nVR6_Xavf129GUfeQ3F8Utbil1qEPr1ce7g/s1600/alibaba-prompt.jpg",
@@ -22126,6 +22135,15 @@
     "source": "The Hacker News",
     "summary": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes g\u2026",
     "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical"
+  },
+  "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEOYtA9hgpCmluUuNpVZ1BvJGwDA-6RvMxtB9yUlKuFOVFkESHPVODpLSzMc0fGdKn8jO_xLj9s2xEesqlboju6QJoEohooEYPa-XUMLxYKCc11cAcF7NI19mtmIgjvGvwZiKT632uTbWMoDAOS14dYWjyMR_f20yawooClO456GvIuxYFSKZphr3pfIiH/s1600/apache-submarine.png",
+    "published": "2026-12-07T05:42:14+00:00",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "summary": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions.\n\nThe vulnerability, track\u2026",
+    "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned"
   },
   "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html": {
     "categories": [],
@@ -22370,6 +22388,15 @@
     "summary": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execu\u2026",
     "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation"
   },
+  "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_Eq9Ew2YqiEzlAQzBjw3HO7SngSnxPAorkq_1QmyCzeZ3hMCAQ-OLRPRfkEBQ2nInb_IBXk58jNLTlW5Pf9r0APVnU2YOMQQcAf9RfGzntBrvf0aNw7fzsH1gSQxgpe41-bjtN1dcrSCugj9iFVICrl5PiGpsgYW0LH7kEyTjIisL9fPxy5IwrsLUjiE/s1600/ms-0day.jpg",
+    "published": "2026-12-07T06:16:21+00:00",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "summary": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday.\n\nA specially cr\u2026",
+    "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available"
+  },
   "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6Zb0DTLjMqP_w2mJaVQ732mWYaIZ0WN16FKqe7LoDMfD65s9NyErrDVSv_aY-Jo_r4S8hSc05MVWdGHFSrtBv4MtODuGS6NnxpYU7WE_3sFwg2yndMGC0PrnbpxaBX_BDDJI93bg5rW1yk2L24q_hg4pRlSthDJm1C3ci5DDN9gufsgJ81UhlDriz1KF3/s1600/spyware.jpg",
@@ -22415,6 +22442,42 @@
     "summary": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent mo\u2026",
     "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing"
   },
+  "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghuJ3_xcf3JYVrqvVeZqgForrAV6X3qySPWBEL3Co1WYf1WlVqkqjddhLZGiao2QJxMgHVtKyoRpckZfXDGB2Yo3j8u0PXmJ5eKQ71CnGbmW7L0UA5E_wq6o06ByIbAHkU0ikGZIJSCWsSnTQ8O8xUNxR7DJw6_uTJ0DXtp1Mm4MfoGC-b9e5sW_EJbhBm/s1600/badnews.png",
+    "published": "2026-12-07T08:28:10+00:00",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "summary": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation \u2026",
+    "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor"
+  },
+  "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCIbQrnxPMbVpUCRJtTx5XC1DQX3pbfh22jXqOiLVomD-1nvl6fwVjv_pxjnHzR635ZDS0LxFa947XyvW67cce8MelPRdpzOAqYYuP23VGgCM6pATplgD0s815FDZoUFEGjbaGHxDkZ_I5_kS-P6BYpohyBhFgyOYdOXDX4dkKGFb2fsx0pKEgYj_6w0jj/s1600/nso-group.jpg",
+    "published": "2026-12-07T11:39:40+00:00",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "summary": "Poland\u2019s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country \u2026",
+    "title": "Poland\u2019s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware"
+  },
+  "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnxxdw3ZtRqpIRCrSVNM6Gq89hr9N6HlKne8Us2UtrXW3tdLr3QvloJ6LRWFztfSa8P-asVjvVnGHUcjASK9QVridSGldTi5i6zITIEG0IzRU3kmUmSAdzFXauqi_RYWN1zpxko2cMb7o2302fbSHeJp7SCV_mpDZqo2nU3gqBzSwakvHcR_ya2_zgzdKN/s1600/teamviewer.png",
+    "published": "2026-12-07T12:56:26+00:00",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "summary": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network.\n\nThe vuln\u2026",
+    "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution"
+  },
+  "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh0PyV8CzHCdsTgltTbFWUYy01XEdrjljyPdYeJQG8BVv2ZnEBkn85mWzNSj3eOiq0drLMAa7mn_saamUunocuEqTAhtDZJf8T1MTDHz2XRno3WZDXUk4n7QiMU3fKb8Sseuimm9sPIEw0nT1Qpidicy0zBCjuNb0Z90PESxgXpal7WLoqehyajexZsQps/s1600/core.jpg",
+    "published": "2026-12-07T13:44:30+00:00",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "summary": "The Detection Gap AI-driven Attackers Are Exploiting\u2014And How to Close It Attackers using AI only have to change one thing to beat a single-stage detection.\n\nAn AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attacker\u2026",
+    "title": "The Detection Gap AI-driven Attackers Are Exploiting\u2014And How to Close It"
+  },
   "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-ovHwdm6pycOsuXaXYHEIedr7ffICfD8k_EhlFZ8kCLsBcGk8LMIrDzyRvSnU5av_lNNrBVqRmkUK41sc2qKEWT0MhvhZOjcyMcof6bQmEXU1fpBeacWYvJFtiKEje1YRWoDdtEpJxZJa6_PozfDkvKBOHyfz70zoNpKJ34qpcvRsaEfspt1l3UtDXjU/s1600/state.png",
@@ -22450,6 +22513,15 @@
     "source": "The Hacker News",
     "summary": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yest\u2026",
     "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login"
+  },
+  "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh242AdwWgCyamvgzeWG8k3Zhyphenhyphen7HU2BurN41I7C9TJiPyMLqlZFIo86vy-zNkYl_pFmctSaVnYrTKRmDCFFabXIIzcT3ViYU08YIrn_kySpatDIw9vF5bTwtXx48ziLoOsi-YOAN53p3EXGxNAZB7M26mlyvucQ3ye_3DpXhUniLh2UfeQ-owQ4w91DaazP/s1600/cyberrecap.jpg",
+    "published": "2026-12-07T16:12:42+00:00",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "summary": "\u26a1 Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper\u2026",
+    "title": "\u26a1 Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More"
   },
   "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html": {
     "categories": [],
@@ -29982,6 +30054,18 @@
     "summary": "Arkanix Stealer pops up as short-lived AI info-stealer experiment An information-stealing malware operation named\u00a0Arkanix Stealer, promoted on multiple dark web forums towards the end\u00a0of 2025, was likely developed as an AI-assisted experiment. [...]",
     "title": "Arkanix Stealer pops up as short-lived AI info-stealer experiment"
   },
+  "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/": {
+    "categories": [
+      "Security",
+      "Software"
+    ],
+    "image": "",
+    "published": "2026-12-06T21:27:55+00:00",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "summary": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
+    "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers"
+  },
   "https://www.bleepingcomputer.com/news/security/artifactory-flaws-chained-in-attacks-deploying-backdoor-malware/": {
     "categories": [
       "Security"
@@ -32687,6 +32771,18 @@
     "summary": "CISA warns of max severity Ubiquiti flaws exploited in attacks The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning of hackers actively exploiting\u00a0flaws in\u00a0Ubiquity UniFi OS and\u00a0Lantronix serial-to-ethernet\u00a0servers. [...]",
     "title": "CISA warns of max severity Ubiquiti flaws exploited in attacks"
   },
+  "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/": {
+    "categories": [
+      "Security",
+      "Microsoft"
+    ],
+    "image": "",
+    "published": "2026-12-07T09:34:17+00:00",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "summary": "CISA warns of Microsoft Azure vulnerability exploited in attacks The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API c\u2026",
+    "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks"
+  },
   "https://www.bleepingcomputer.com/news/security/cisa-warns-of-sharepoint-wso2-adobe-commerce-flaws-exploited-in-attacks/": {
     "categories": [
       "Security"
@@ -35232,6 +35328,17 @@
     "summary": "DoorDash email spoofing vulnerability sparks messy disclosure dispute A vulnerability in DoorDash's systems could allow anyone to send \"official\"\u00a0DoorDash-themed emails right from company's authorized servers,\u00a0paving a near-perfect phishing channel. DoorDash has now patched the i\u2026",
     "title": "DoorDash email spoofing vulnerability sparks messy disclosure dispute"
   },
+  "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-07T14:51:42+00:00",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "summary": "DoorDash hack allegedly exposed 274 million email addresses Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. [...]",
+    "title": "DoorDash hack allegedly exposed 274 million email addresses"
+  },
   "https://www.bleepingcomputer.com/news/security/doordash-hit-by-new-data-breach-in-october-exposing-user-information/": {
     "categories": [
       "Security"
@@ -36879,6 +36986,17 @@
     "source": "BleepingComputer",
     "summary": "FBI tells ShinyHunters members to turn themselves in after recent arrest The FBI is warning members of the ShinyHunters extortion group to turn themselves in after Dutch police arrested a man the bureau described as one of the group's alleged leaders. [...]",
     "title": "FBI tells ShinyHunters members to turn themselves in after recent arrest"
+  },
+  "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-06T17:23:14+00:00",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "summary": "FBI urges automated defenses against AI-powered cyberattacks The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counte\u2026",
+    "title": "FBI urges automated defenses against AI-powered cyberattacks"
   },
   "https://www.bleepingcomputer.com/news/security/fbi-warns-about-kimsuky-hackers-using-qr-codes-to-phish-us-orgs/": {
     "categories": [
@@ -38898,6 +39016,17 @@
     "summary": "Grafana warns of max severity admin spoofing vulnerability Grafana Labs is warning of a maximum severity vulnerability (CVE-2025-41115) in its Enterprise product that can be exploited to treat new users as administrators or for privilege escalation. [...]",
     "title": "Grafana warns of max severity admin spoofing vulnerability"
   },
+  "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-07T15:00:10+00:00",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "summary": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the cybercrime ecosystem surrounding the game's launch a\u2026",
+    "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem"
+  },
   "https://www.bleepingcomputer.com/news/security/greynoise-launches-free-scanner-to-check-if-youre-part-of-a-botnet/": {
     "categories": [
       "Security"
@@ -40462,6 +40591,17 @@
     "source": "BleepingComputer",
     "summary": "Harvard University discloses data breach affecting alumni, donors Harvard University disclosed over the weekend that its Alumni Affairs and Development systems were compromised in a voice phishing attack, exposing the personal information of students, alumni, donors, staff, and f\u2026",
     "title": "Harvard University discloses data breach affecting alumni, donors"
+  },
+  "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-07T18:25:28+00:00",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "summary": "HashiCorp GitHub breach exposes keys used to publish software Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]",
+    "title": "HashiCorp GitHub breach exposes keys used to publish software"
   },
   "https://www.bleepingcomputer.com/news/security/have-i-been-pwned-soundcloud-data-breach-impacts-298-million-accounts/": {
     "categories": [
@@ -42428,6 +42568,28 @@
     "summary": "LexisNexis shuts down services after suspicious activity on servers LexisNexis took its Diligence, Metabase API, and Newsdesk services offline as part of its response to unusual activity on servers hosted and managed by an unnamed third-party vendor. [...]",
     "title": "LexisNexis shuts down services after suspicious activity on servers"
   },
+  "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-07T20:30:40+00:00",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "summary": "LG Energy Solution cyberattack disrupts global production LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]",
+    "title": "LG Energy Solution cyberattack disrupts global production"
+  },
+  "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-06T21:01:30+00:00",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "summary": "Liberty Mutual investigates data breach after hackers email customers Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal informa\u2026",
+    "title": "Liberty Mutual investigates data breach after hackers email customers"
+  },
   "https://www.bleepingcomputer.com/news/security/lidl-discloses-online-shop-breach-after-service-provider-hack/": {
     "categories": [
       "Security"
@@ -43795,6 +43957,18 @@
     "source": "BleepingComputer",
     "summary": "Microsoft to block Entra ID script injection attacks starting October Microsoft has reminded customers that the Entra ID authentication system will get better protection against external script injection attacks starting next month. [...]",
     "title": "Microsoft to block Entra ID script injection attacks starting October"
+  },
+  "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/": {
+    "categories": [
+      "Security",
+      "Microsoft"
+    ],
+    "image": "",
+    "published": "2026-12-07T08:30:41+00:00",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "summary": "Microsoft warns of Exchange Server zero-day exploited in attacks On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
+    "title": "Microsoft warns of Exchange Server zero-day exploited in attacks"
   },
   "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-new-defender-zero-days-exploited-in-attacks/": {
     "categories": [
@@ -46395,6 +46569,17 @@
     "summary": "'NoVoice' Android malware on Google Play infected 2.3 million devices A new Android malware named NoVoice was found on Google Play, hidden in more than 50 apps that were downloaded at least 2.3 million times. [...]",
     "title": "'NoVoice' Android malware on Google Play infected 2.3 million devices"
   },
+  "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-07T11:18:27+00:00",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "summary": "NRG Energy discloses data breach exposing customer information Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]",
+    "title": "NRG Energy discloses data breach exposing customer information"
+  },
   "https://www.bleepingcomputer.com/news/security/nvidia-confirms-geforce-now-data-breach-affecting-armenian-users/": {
     "categories": [
       "Security",
@@ -48168,6 +48353,17 @@
     "source": "BleepingComputer",
     "summary": "Princeton University discloses data breach affecting donors, alumni A Princeton University database was compromised in a cyberattack on November 10, exposing the personal information of alumni, donors, faculty members, and students. [...]",
     "title": "Princeton University discloses data breach affecting donors, alumni"
+  },
+  "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-06T18:36:49+00:00",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "summary": "Principal Financial Group hit by cyberattack, takes systems offline Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing\u00a0service disruptions for customers over the past several days. [...]",
+    "title": "Principal Financial Group hit by cyberattack, takes systems offline"
   },
   "https://www.bleepingcomputer.com/news/security/proactive-strategies-for-cyber-resilience-with-wazuh/": {
     "categories": [
@@ -50791,6 +50987,17 @@
     "source": "BleepingComputer",
     "summary": "TeamPCP hackers advertise Mistral AI code repos for sale The TeamPCP hacker group is threatening to leak source code from the Mistral AI project unless a buyer is found for the data. [...]",
     "title": "TeamPCP hackers advertise Mistral AI code repos for sale"
+  },
+  "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-07T12:21:42+00:00",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "summary": "TeamViewer urges customers to patch max severity RCE chain Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]",
+    "title": "TeamViewer urges customers to patch max severity RCE chain"
   },
   "https://www.bleepingcomputer.com/news/security/teamviewer-urges-users-to-patch-severe-flaws-as-soon-as-possible/": {
     "categories": [
@@ -60767,6 +60974,15 @@
     "summary": "Survey Finds High-Profile Executives Feel Untouchable as Digital Exposure Turns Into Physical Risk 360 Privacy finds more than 8 in 10 security and wealth professionals say cybersecurity and physical security can no longer be separated.",
     "title": "Survey Finds High-Profile Executives Feel Untouchable as Digital Exposure Turns Into Physical Risk"
   },
+  "https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk": {
+    "categories": [],
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt2bb1939614cbdbbf/6b16fedfd23647a381eb0d7c/magnifying_glass_-_spawns_-_Getty-2251056437.jpg?width=720&quality=80&disable=upscale",
+    "published": "2026-12-07T18:20:28+00:00",
+    "severity": "LOW",
+    "source": "darkreading",
+    "summary": "Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk Most of today's access reviews focus on compliance rather than effectiveness. This is what you should do instead.",
+    "title": "Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk"
+  },
   "https://www.darkreading.com/cybersecurity-operations/afripol-focuses-regional-cyber-challenges-deepening-cooperation": {
     "categories": [],
     "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltb4c65d47c0d24849/6941c932211d3e71d9e91c27/white-rhinos-in-africa-Jurgens_Potgieter-shutterstock.jpg?width=1280&auto=webp&quality=80&disable=upscale",
@@ -65374,6 +65590,15 @@
     "source": "darkreading",
     "summary": "Fresh ATM Crypto Software Bugs: Jackpot or Bust? Organizations, and possibly ATMs, are at risk of compromise, thanks to holes in a Microsoft BitLocker security wrapper.",
     "title": "Fresh ATM Crypto Software Bugs: Jackpot or Bust?"
+  },
+  "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day": {
+    "categories": [],
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt93702e2124ff952d/6a2b02be878b01264829203a/vulnerability-gorodenkoff-Getty-817486068.jpg?width=720&quality=80&disable=upscale",
+    "published": "2026-12-07T15:55:18+00:00",
+    "severity": "CRITICAL",
+    "source": "darkreading",
+    "summary": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw An unpatched vulnerability in on-premises versions of Exchange Server SE allows unauthenticated attackers to hijack users' Outlook Web Access sessions.",
+    "title": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw"
   },
   "https://www.darkreading.com/vulnerabilities-threats/attackers-exploit-n-able-patch-bypass-flaw": {
     "categories": [],
