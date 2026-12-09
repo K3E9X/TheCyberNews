@@ -22091,6 +22091,15 @@
     "summary": "Zyxel GS1900 Patch Fails to Block Zero-Day Exploit Allowing Root Command Execution Zyxel GS1900 network switches that received the vendor's earlier fix for an actively exploited flaw are still open to the exploit attackers used, researchers at Binarly found.\n\nThe exploit lets any\u2026",
     "title": "Zyxel GS1900 Patch Fails to Block Zero-Day Exploit Allowing Root Command Execution"
   },
+  "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJAhYLzBQVYDWFr8f2uJpzJcTiruzZ3BmpluViBYqkJESxSsMtOVTPiJURZ9YIMVctlztWFsd_RkoSJrmsnrkZHjuG4H7BBBKCfXyFSrC31fl_nqkNxhadRQK2Ss082peYqDiQ_7t4yDTOQhutZZ69gX7SwdCksTPjlPssqVIW4txMDEHChYDx8H-WLabN/s1600/ubuntu-bug.jpg",
+    "published": "2026-12-09T14:54:01+00:00",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "summary": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed\u2026",
+    "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian"
+  },
   "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgxLKM9-RBAw7RYlUKnqoAlUaE02cVNjJabcPY42hCqjk52o4DPwc5mCqOgvyJUkFRCbU338fN0ZQBWxjI-gpALU2RhTsmcLzU2lsEA1ylkD-6chVr5glbX4tWzRq-uay6xPXNXv1_BTKxDQ7fHmOIBHFEWP75UW1AOKMyOeNGiGZ_My_U1D5zvfWSc4QU/s1600/anyrun-1.jpg",
@@ -22144,6 +22153,15 @@
     "source": "The Hacker News",
     "summary": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the a\u2026",
     "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data"
+  },
+  "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg7px50tsNerWBUgmLDiw8AP4DtPWXFoeoYqtSe50GO7I7pmrlV5vC5NXyf63OLq4aXX1O9jjzV5hcTw-ID6L7xAfJRijOQAQfEscd0NUL8ZSaeu_Gl3CLS36kMQz21ju8ewE8DBy0-AyCiOjyTNyToPfiWX4AjtsIwEnnBZcHmQY3nh5EOhYnK3bvlG3U/s1600/claude-ai.png",
+    "published": "2026-12-09T04:52:38+00:00",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "summary": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break c\u2026",
+    "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography"
   },
   "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html": {
     "categories": [],
@@ -22226,6 +22244,15 @@
     "summary": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant \u2026",
     "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets"
   },
+  "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgde0a8wYbVxv2usSkFMfZE7UvStXoedDnMZBZ-p_8V4gC3Cme_W2LagGhGgZ0Z5LfHpGRoHxh9Su7lW98tfGRslbnhY7sIuPj3lAIegBFbj5t7jX4UU62oIDoarLVb1fiPEDzqcwwj_AKYs_otF48qU-lqVb9wMS7_SqWdtJops0gWAH1eeDcQ_ADh-ypT/s1600/nemesiis.jpg",
+    "published": "2026-12-09T11:26:24+00:00",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "summary": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure.\n\nThe vulnerability in qu\u2026",
+    "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure"
+  },
   "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEix8Ig7r0TqBGEuWxq9zvl9R_J_6uk11m1PtHoA8dUTyszn_U7G7rrWmvfdeKln900CYbjGFh_oJ4KFr_YObq87Ype9_9uA0SMA-FRJO31xec54M6nrzdK901ZFRlE6y6751ohY3J5wfxz2oEmPVGP2ckobpP0Sh5mRlbfAUyrpJaPHvXgzqkmYoP9MpQY/s1600/plc2shell.jpg",
@@ -22243,6 +22270,15 @@
     "source": "The Hacker News",
     "summary": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents.\n\u2026",
     "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication"
+  },
+  "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjn5ezXkE3BtnQMgVOVj-DvfeH-3aZKDOuCbd9xz_IovEnIeyHNxeORRAErVL8qt2B-XBe_VBVzNSeCG5ykoYYreAO5x__ji_f3zyhEru6OQHgMdkl6ABTeGE4Icc5fB_tqGkqx33n2qfCCAQyCXHL5sKxVIuepNvw8OQHGO5TIFzIlpaNTc3BfyAA5iRk/s1600/NemesIIS.gif",
+    "published": "2026-12-09T06:42:54+00:00",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "summary": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Servic\u2026",
+    "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request"
   },
   "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html": {
     "categories": [],
@@ -22379,6 +22415,15 @@
     "summary": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser\u2026",
     "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures"
   },
+  "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZshEfPyxHN4-MxlQJ7qpYTO-GL9oKzciSCLRCP88-inlqO_3pNsi3FhRpSg763k7dFA9SFN94yzaSxv9pGeDTS8WlNWl-j1BY2NFHZ0rT5zRiQ3hxOsRCBCJ-rVKOUVYGKwSKM7lBH4Y8xLjxlFdWjJnCThEipPj34KjWZ0rAsWF2YCRAiWHtSIuIueY/s1600/wp-admin.png",
+    "published": "2026-12-09T11:07:42+00:00",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "summary": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to\u2026",
+    "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts"
+  },
   "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDD6BdNH7e2q5jexDQ9WE-T-hPAQsYtBrNnGBKgXv1ycsAAiVN-z_nnAZBbB-nMR5ZUKg5eBqjjWFZVNdh9EGuXwZ4Ejte0DXrW4eaVNoCjZlV49XWsu51RIvWi7HtviL7amVWF4kLk8ZfxZmH0g3HoZ0d3E0lgGwHLgCrmxHGFpY31BnSvxQo3C0bImTF/s1600/ACRONIS-CPANEL.jpg",
@@ -22424,6 +22469,15 @@
     "summary": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an \u2026",
     "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access"
   },
+  "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgfYc46F-e1WEqEtwKRM3OmA2dc31uYPlXOHG_Czmd7zOpVOyw-V2V6AQe0LfPtBEOoyJRH6purzNIsyWlH000HgPsp-aaNcf5NYonLC9WWEbdix_bmj3SLQBiYo8BViGkrPMQhIBV-88GH4Pv9v5qDXxjvQ64RetuDGyG682wJ37oRJZHpFkC0-itEDCg/s1600/iis2bleed.jpg",
+    "published": "2026-12-09T07:04:21+00:00",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "summary": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network.\n\nResearchers at the security companies HWG \u2026",
+    "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers"
+  },
   "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi04wGsOJTMIwKTOmQH5by1t0x9TzcdnaQ6X6eYV332OTXq7HI5GbANSatMxd73imbuFQsIFFY0epLe4_3ePSzAYbTM6WoAHWrgBJs5kAMuHWua3M-HcD_N21k5KcC2xB_wAwP15R9WV4KEGasR5SYKxOyUPmhcqBpuEAexCTg4FyngLQSXov-ajiwVufKk/s1600/iran-hackers.png",
@@ -22432,6 +22486,15 @@
     "source": "The Hacker News",
     "summary": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems A pro-Iranian group has been linked to a \"sustained campaign\" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater, and energy organizations in the U.S. and th\u2026",
     "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems"
+  },
+  "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrzRDd4h2XW65FRjkmO-5MfEJB8QYqAB-7EOSh1WaTJRqeq9D5dn_HGkwtRRyDDXdYseMUh7OhYE6keEZtNzgQzX9Cf8s-bqjTeXx-l3HkPyaAi3pL7X_T9HqzCcqt8tjymSaSRgqg-LTe7k4yMsBU3KDMyVay2Hq1bfW13WMB8LTNxVI7KwkWkrkBvGA/s1600/ivanti-sap.jpg",
+    "published": "2026-12-09T06:22:09+00:00",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "summary": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that ne\u2026",
+    "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login"
   },
   "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html": {
     "categories": [],
@@ -22450,6 +22513,15 @@
     "source": "The Hacker News",
     "summary": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security t\u2026",
     "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes"
+  },
+  "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDgnPA150XjOZ2TGVM99DQHShyphenhyphenYiH6qD-7ohzBQNUFNhjy-Sv6Amne9f6CYBcDpkXNTKBsYKKqWGK05E1Far6zsRkd2xT9UCaYxkUDPPMVgxyymnaXjuzp0mTPRtfHjZ65jq0laVkvxtqODsp0KvVsuvJTJecEO2oqlSbMUhepTo4GmcjMuT1GvhBUKhYG/s1600/ms-code.png",
+    "published": "2026-12-09T06:22:36+00:00",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "summary": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release.\n\nOf the\u2026",
+    "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them"
   },
   "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html": {
     "categories": [],
@@ -22477,6 +22549,15 @@
     "source": "The Hacker News",
     "summary": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus.\n\nAccording to a joint inves\u2026",
     "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners"
+  },
+  "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhUG_xek8cCnr0nRLa3qwv5EKQmanyB_EOG4_RJjR_3pI_E41GcX2bvJT7pa-kXmVKoKzqqNFJMSJwFKQnOWGVjecff5PEM9B155SILVVCYoYClQSY9EIWrQCOogLExIIIUDKzo88jeFyQopzxdp_8y7WrcHqK2Kd9uOzojphhLZ4Mkqg5zO7SCaxuQ_nVN/s1600/rockwell.jpg",
+    "published": "2026-12-09T14:27:04+00:00",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "summary": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable log\u2026",
+    "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs"
   },
   "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html": {
     "categories": [],
@@ -22532,6 +22613,24 @@
     "summary": "Poland\u2019s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country \u2026",
     "title": "Poland\u2019s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware"
   },
+  "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjEIDqDM_F-ixzp2nhqoBKHKpT8rg5ZQKWtKlPoswDRnKRHj-TX4RC8sWSjQwSSowonNJ6M_G8hqFAxLxjrA2tQXC8-SJjEM7whzfT5GJSYGganDy7yX_KB6rg4GA6ccn1YFq1G2V-06rebTE3_aZZ0ky64GzP0aTXsW7z44nzTFER5xNGfTEDlMS0eZ8Y/s1600/gvisor.jpg",
+    "published": "2026-12-09T12:40:00+00:00",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "summary": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at t\u2026",
+    "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root"
+  },
+  "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjmoXesenWihUnB8-2Psb66QUlnuKoaTj6aSZcdRZ7EmioPPSGqW5drJl3JLRbM1jU5j1y1AfS71DZA4xwlcHP84fD7xatyL5U0E_VO1UMF4hR5wV_kvxwxKhQFGdAwfl5ngcuKfGw5PjizO6DU5bHkr8kpGjjfAocTw70EUhJ1Pt5sLccIXOWODvVPwpru/s1600/raven.jpg",
+    "published": "2026-12-09T17:28:54+00:00",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "summary": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus.\n\nThe activity,\u2026",
+    "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign"
+  },
   "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnxxdw3ZtRqpIRCrSVNM6Gq89hr9N6HlKne8Us2UtrXW3tdLr3QvloJ6LRWFztfSa8P-asVjvVnGHUcjASK9QVridSGldTi5i6zITIEG0IzRU3kmUmSAdzFXauqi_RYWN1zpxko2cMb7o2302fbSHeJp7SCV_mpDZqo2nU3gqBzSwakvHcR_ya2_zgzdKN/s1600/teamviewer.png",
@@ -22558,6 +22657,15 @@
     "source": "The Hacker News",
     "summary": "The State of Cybersecurity in the Age of AI Insights and innovations from the companies shaping what comes next\n\nFeaturing:\n\nCybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attac\u2026",
     "title": "The State of Cybersecurity in the Age of AI"
+  },
+  "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhQRxRqvETkLk5RdYeVQAySzpiv4gKKNQPGYgtTZ4A4Yg1QfksbeISaCIlIQjMLTNsUtVDGEqpcTbcX3C_rmD9eEIilp0n7wPgozlKKbODmOXVJsx-IgzXVSsnqXUymOLxogv1ZkxMiR-twTBoi-wURRIGsSZk3br1L5kkMRJS9plVmVyV6T1OXHBVfuUg/s1600/breach.png",
+    "published": "2026-12-09T11:30:00+00:00",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "summary": "The Top 5 Predictions for AI Penetration Testing in 2027 For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true\u2026",
+    "title": "The Top 5 Predictions for AI Penetration Testing in 2027"
   },
   "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html": {
     "categories": [],
@@ -25474,6 +25582,17 @@
     "summary": "Microsoft fixes Microsoft 365 bug blocking access to Office apps Earlier this week, Microsoft resolved a known issue that was preventing some Microsoft 365 customers from accessing Office applications. [...]",
     "title": "Microsoft fixes Microsoft 365 bug blocking access to Office apps"
   },
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/": {
+    "categories": [
+      "Microsoft"
+    ],
+    "image": "",
+    "published": "2026-12-09T09:44:22+00:00",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "summary": "Microsoft fixes boot issues caused by recent Windows updates Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]",
+    "title": "Microsoft fixes boot issues caused by recent Windows updates"
+  },
   "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-broken-copy-and-paste-for-excel-2016-users/": {
     "categories": [
       "Microsoft"
@@ -26811,6 +26930,17 @@
     "source": "BleepingComputer",
     "summary": "Microsoft says September updates fix mouse settings reset issues Microsoft has fixed a known issue that wiped mouse settings on some Windows 11 systems after installing the KB5120998 August 2026 preview update. [...]",
     "title": "Microsoft says September updates fix mouse settings reset issues"
+  },
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/": {
+    "categories": [
+      "Microsoft"
+    ],
+    "image": "",
+    "published": "2026-12-09T11:56:28+00:00",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "summary": "Microsoft resolves SQL Server issues caused by Windows updates Microsoft has fixed a known issue that triggers\u00a0SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]",
+    "title": "Microsoft resolves SQL Server issues caused by Windows updates"
   },
   "https://www.bleepingcomputer.com/news/microsoft/microsoft-rolls-out-classic-outlook-theme-for-new-outlook-users/": {
     "categories": [
@@ -29203,6 +29333,17 @@
     "summary": "After the Break-In: What Attackers Do Once They're Already Inside Attackers rarely stop after gaining initial access. Huntress analyzes a real-world intrusion to show how threat actors establish persistence, disable defenses, and reshape compromised systems, and why defenders mus\u2026",
     "title": "After the Break-In: What Attackers Do Once They're Already Inside"
   },
+  "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-08T21:55:55+00:00",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "summary": "AGCO cyberattack disrupts manufacturing, delays customer orders AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders. [...]",
+    "title": "AGCO cyberattack disrupts manufacturing, delays customer orders"
+  },
   "https://www.bleepingcomputer.com/news/security/agentic-ai-has-an-identity-problem-and-attackers-know-it/": {
     "categories": [
       "Security"
@@ -29290,6 +29431,18 @@
     "source": "BleepingComputer",
     "summary": "AI agents can cut security corners\u2014and you wouldn\u2019t even notice AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations n\u2026",
     "title": "AI agents can cut security corners\u2014and you wouldn\u2019t even notice"
+  },
+  "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/": {
+    "categories": [
+      "Security",
+      "Artificial Intelligence"
+    ],
+    "image": "",
+    "published": "2026-12-08T22:26:09+00:00",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "summary": "AI-assisted hackers stole auth secrets in Apereo CAS attacks A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]",
+    "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks"
   },
   "https://www.bleepingcomputer.com/news/security/ai-built-ransomware-toolkit-automates-edr-evasion-ad-discovery/": {
     "categories": [
@@ -29817,6 +29970,18 @@
     "source": "BleepingComputer",
     "summary": "AnonyMousKIT PhaaS uses voice AI agents to phish iPhone passcodes A newly uncovered phishing-as-a-service (PhaaS) platform called AnonyMousKIT automates the retrieval of codes used to unlock stolen Apple devices and disable the Activation Lock feature. [...]",
     "title": "AnonyMousKIT PhaaS uses voice AI agents to phish iPhone passcodes"
+  },
+  "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/": {
+    "categories": [
+      "Security",
+      "Artificial Intelligence"
+    ],
+    "image": "",
+    "published": "2026-12-08T22:56:57+00:00",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "summary": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness\u2026",
+    "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness"
   },
   "https://www.bleepingcomputer.com/news/security/anthropic-claims-of-claude-ai-automated-cyberattacks-met-with-doubt/": {
     "categories": [
@@ -30589,6 +30754,18 @@
     "source": "BleepingComputer",
     "summary": "BambooToken malware controls Windows and Linux systems via MQTT A previously unknown malware framework called BambooToken, active since at least 2023, is now using the Message Queuing Telemetry Transport (MQTT) protocol to communicate with Windows and Linux systems. [...]",
     "title": "BambooToken malware controls Windows and Linux systems via MQTT"
+  },
+  "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/": {
+    "categories": [
+      "Security",
+      "Cloud"
+    ],
+    "image": "",
+    "published": "2026-12-09T20:57:15+00:00",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "summary": "Bare metal host Latitude.sh breach led to customer server hacks Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
+    "title": "Bare metal host Latitude.sh breach led to customer server hacks"
   },
   "https://www.bleepingcomputer.com/news/security/barracuda-links-cloud-breach-to-artex-ai-powered-cyberattack/": {
     "categories": [
@@ -33481,6 +33658,18 @@
     "summary": "ClickFix attack uses fake Windows Update screen to push malware New ClickFix attack variants have been observed where threat actors trick users with a realistic-looking Windows Update animation in a full-screen browser page and hide the malicious code inside images. [...]",
     "title": "ClickFix attack uses fake Windows Update screen to push malware"
   },
+  "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/": {
+    "categories": [
+      "Security",
+      "Artificial Intelligence"
+    ],
+    "image": "",
+    "published": "2026-12-09T20:11:08+00:00",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "summary": "ClickFix attacks install OpenCode AI agent to steal victim\u2019s data A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
+    "title": "ClickFix attacks install OpenCode AI agent to steal victim\u2019s data"
+  },
   "https://www.bleepingcomputer.com/news/security/clickfix-has-never-been-bigger-and-ai-tools-are-its-most-convincing-lure-yet/": {
     "categories": [
       "Security"
@@ -35854,6 +36043,17 @@
     "source": "BleepingComputer",
     "summary": "Email security needs more seatbelts: Why click rate is the wrong metric Click rate misses the real email security risk: what attackers can do after they access a mailbox. Material Security explains why containment and post-compromise impact matter more than phishing metrics. [...\u2026",
     "title": "Email security needs more seatbelts: Why click rate is the wrong metric"
+  },
+  "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-09T11:00:00+00:00",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "summary": "Emperador ransomware uses new SystemKiller tool to disable security A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
+    "title": "Emperador ransomware uses new SystemKiller tool to disable security"
   },
   "https://www.bleepingcomputer.com/news/security/empire-cybercrime-market-owner-pleads-guilty-to-drug-conspiracy/": {
     "categories": [
@@ -42060,6 +42260,17 @@
     "summary": "Ivanti warns of critical Endpoint Manager code execution flaw American IT software company Ivanti warned customers today to patch a newly disclosed vulnerability in its Endpoint Manager (EPM) solution that could allow attackers to execute code remotely. [...]",
     "title": "Ivanti warns of critical Endpoint Manager code execution flaw"
   },
+  "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-09T10:50:25+00:00",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "summary": "Ivanti warns of max-severity ITSM remote code execution flaw \u200bIvanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]",
+    "title": "Ivanti warns of max-severity ITSM remote code execution flaw"
+  },
   "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-new-epmm-flaw-exploited-in-zero-day-attacks/": {
     "categories": [
       "Security"
@@ -44673,6 +44884,17 @@
     "source": "BleepingComputer",
     "summary": "Nefilim and Hive ransomware affiliate gets 70 months in prison A Ukrainian national was sentenced to 70 months in prison for his role in ransomware attacks targeting hospitals, government entities, and high-revenue businesses worldwide between 2018 and 2021. [...]",
     "title": "Nefilim and Hive ransomware affiliate gets 70 months in prison"
+  },
+  "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-09T09:00:37+00:00",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "summary": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate a\u2026",
+    "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks"
   },
   "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/": {
     "categories": [
@@ -49778,6 +50000,17 @@
     "summary": "SAP patches ICM2SHELL and PROXYGATE maximum severity flaws SAP patched 35 vulnerabilities in its November 2026 security updates, including four maximum-severity issues affecting its NetWeaver, Web Dispatcher, and Gateway software. [...]",
     "title": "SAP patches ICM2SHELL and PROXYGATE maximum severity flaws"
   },
+  "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-09T08:25:38+00:00",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "summary": "SAP patches max severity flaws in Commerce Cloud, API Gateway SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...]",
+    "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway"
+  },
   "https://www.bleepingcomputer.com/news/security/sap-warns-of-critical-flaws-in-netweaver-and-commerce-cloud/": {
     "categories": [
       "Security"
@@ -54071,6 +54304,17 @@
     "summary": "What Recent AI-Powered Attacks Mean for Your Identity Security AI is making credential theft faster and easier to scale, giving attackers more opportunities to abuse valid identities. Specops explains why identity security must go beyond successful authentication by verifying tha\u2026",
     "title": "What Recent AI-Powered Attacks Mean for Your Identity Security"
   },
+  "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-09T15:01:11+00:00",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "summary": "What Social Engineering Attacks in 2026 Taught Us About Identity Security Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how\u2026",
+    "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security"
+  },
   "https://www.bleepingcomputer.com/news/security/what-zero-day-response-should-be-in-the-post-mythos-era/": {
     "categories": [
       "Security"
@@ -54533,6 +54777,17 @@
     "source": "BleepingComputer",
     "summary": "Windows BitLocker zero-day gives access to protected drives, PoC released A cybersecurity researcher has published proof-of-concept (PoC) exploits for two unpatched Microsoft Windows vulnerabilities named YellowKey and GreenPlasma, which are a BitLocker bypass and a privilege-esc\u2026",
     "title": "Windows BitLocker zero-day gives access to protected drives, PoC released"
+  },
+  "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-09T15:52:58+00:00",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "summary": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) \u2026",
+    "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE"
   },
   "https://www.bleepingcomputer.com/news/security/windows-legacyhive-zero-day-flaw-gets-free-unofficial-patches/": {
     "categories": [
@@ -59677,6 +59932,15 @@
     "summary": "'Djinn' Stealer Targets Cloud, AI Credentials The infostealer was delivered via CVE-2026-48558, a critical authentication bypass vulnerability in SimpleHelp, targeting credentials linking development and admin environments to wider enterprise systems.",
     "title": "'Djinn' Stealer Targets Cloud, AI Credentials"
   },
+  "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images": {
+    "categories": [],
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltef09da4381758fc0/6b1959446aff0b4affc02b37/rogue_AO_bot_Chris_Light_Alamy.png?width=720&quality=80&disable=upscale",
+    "published": "2026-12-09T16:58:35+00:00",
+    "severity": "LOW",
+    "source": "darkreading",
+    "summary": "'Dolos' AI Attack Hides Malicious Instructions Inside Images The steganographic threat vector represents the next, obfuscated phase of prompt-injection-style attacks that can derail AI agents.",
+    "title": "'Dolos' AI Attack Hides Malicious Instructions Inside Images"
+  },
   "https://www.darkreading.com/cyberattacks-data-breaches/dprk-fake-job-scams-self-propagate-contagious-interview": {
     "categories": [],
     "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt3fce2e5014a4ecec/694ad7a0ec1580176ac05f87/DPRK_Square_Ian_Cowe_Alamy.jpg?width=1280&auto=webp&quality=80&disable=upscale",
@@ -59773,6 +60037,15 @@
     "source": "darkreading",
     "summary": "FortiBleed Attackers Turn Firewalls Into Credential Stealers as Heists Persist The threat actors engineered a Golang-based sniffer to target 430,000 FortiGate firewalls and identify 110 million credentials in the ongoing global campaign.",
     "title": "FortiBleed Attackers Turn Firewalls Into Credential Stealers as Heists Persist"
+  },
+  "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack": {
+    "categories": [],
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltba2ee27213c7f2cc/6b19b8ccf517c33a2d11fa83/robot_peeking_through_blinds-Moor_Studio-GettyImages-1746666469.jpg?width=720&quality=80&disable=upscale",
+    "published": "2026-12-09T21:14:07+00:00",
+    "severity": "LOW",
+    "source": "darkreading",
+    "summary": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack with an AI-assisted component.",
+    "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack"
   },
   "https://www.darkreading.com/cyberattacks-data-breaches/foxconn-attack-manufacturing-cyber-crisis": {
     "categories": [],
@@ -60665,6 +60938,15 @@
     "source": "darkreading",
     "summary": "South Africa Seeks Help After Cyberattack Targets Air Traffic Control As aviation infrastructure suffers more cyberattacks, air traffic systems are the latest target, with a ransomware toolkit installed on at least one operational network.",
     "title": "South Africa Seeks Help After Cyberattack Targets Air Traffic Control"
+  },
+  "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches": {
+    "categories": [],
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf9a31e03506d8e24/682cf11744afb6bd8a3b90a5/asia-night-lights-kmls-shutterstock.jpg?width=720&quality=80&disable=upscale",
+    "published": "2026-12-09T02:00:00+00:00",
+    "severity": "MEDIUM",
+    "source": "darkreading",
+    "summary": "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches Threat actors hit three Asian financial centers within days, prompting regulators to urge banks and consumers to shore up security.",
+    "title": "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches"
   },
   "https://www.darkreading.com/cyberattacks-data-breaches/state-bank-india-customer-pii-data-leak": {
     "categories": [],
@@ -66377,6 +66659,15 @@
     "summary": "Kimsuky Debuts HTTPTroy Backdoor Against South Korea Users The well-known North Korean threat group continues to improve the obfuscation and anti-analysis features of its attack toolchain.",
     "title": "Kimsuky Debuts HTTPTroy Backdoor Against South Korea Users"
   },
+  "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork": {
+    "categories": [],
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt17f350586c47015e/6b08dd2ca1bdf122378f3672/Sandbox_escape-Paha_L-Getty.jpg?width=720&quality=80&disable=upscale",
+    "published": "2026-12-09T15:41:45+00:00",
+    "severity": "LOW",
+    "source": "darkreading",
+    "summary": "Linux Bug Enables Sandbox Escape in Claude Cowork Your AI agent can be just as useful to an attacker as it is to you, allowing them to quietly run code on your machine while you're not looking.",
+    "title": "Linux Bug Enables Sandbox Escape in Claude Cowork"
+  },
   "https://www.darkreading.com/vulnerabilities-threats/major-brazilian-signature-app-rce-fraud": {
     "categories": [],
     "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltd3d76d438281428b/6afb51c99f6beb04c5e535c4/Brazil_CNH-RafaPress-Getty.jpg?width=720&quality=80&disable=upscale",
@@ -66439,6 +66730,15 @@
     "source": "darkreading",
     "summary": "MFA Won't Save You From OAuth Consent Abuse MFA is essential, but it cannot replace OAuth governance, least-privilege scopes, consent monitoring, and rapid revocation.",
     "title": "MFA Won't Save You From OAuth Consent Abuse"
+  },
+  "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes": {
+    "categories": [],
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt09633e78c3468188/6b18793b03909e1724e67e09/bugs_TSViPhoto_shutterstock.jpg?width=720&quality=80&disable=upscale",
+    "published": "2026-12-08T22:35:06+00:00",
+    "severity": "CRITICAL",
+    "source": "darkreading",
+    "summary": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes December's release included patches for two zero-days under active exploitation and a critical .NET flaw dubbed &quot;NemesIIS.&quot;",
+    "title": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes"
   },
   "https://www.darkreading.com/vulnerabilities-threats/microsoft-exchange-zero-day-no-patch": {
     "categories": [],
