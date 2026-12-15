@@ -22208,6 +22208,15 @@
     "summary": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned \u2026",
     "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway"
   },
+  "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOwleYB8KqA8vihIJLp3Rw6yGumsqyuq3xXobTUC0b6hcfCBNfkmO2eXHCpRSI9mMo1y206a7KsZqzLmYOfURc8gUss-15b3zUnTlena3T-DGBXN7VucOBC-ws6DcQJrtRpFssKC3iFXJ9Yk7BHnS9xQwZf7Ip1Toya_Y2jmbl-rdTATuHPTOqlsKLT18D/s1600/claude-codex.jpg",
+    "published": "2026-12-14T07:57:25+00:00",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "summary": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding\u2026",
+    "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex"
+  },
   "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj84pzoVbv2RLVcdKCLdjtdjBdaI6u0z3D_yZx6T1VP2M5hd6gubgZdAmD6vwOudPbN5uM-sTwVanqkogA7uJZYYZhXmUBCcTmQemuEzymUdY1VD7aI5KGiRIfkXH_q3jgizOezqEVoDJedI2z7Ilc7TKiFbCmrtczPqwALkwx70FEj2h11blTEIgtDyP_u/s1600/ivanti-hackers.jpg",
@@ -22342,6 +22351,15 @@
     "source": "The Hacker News",
     "summary": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's\u2026",
     "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys"
+  },
+  "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgw746_jxrU3OTbYNuxrqemhYbOjMzxtbmKby75sPivuICLfn147kfgPafLDZ37SitSqnZx1_01BvmbMTwjDdaOgWgz4HP8fNP-KHeE9VDpp0uKy-kdQiv8QMm92hxQMuS1rDN8uHLQtjTkqzesokCTsdOgBby2Buci4CheSQt4qp8CaTBE2HuD6ov6Kdje/s1600/etherscan.jpg",
+    "published": "2026-12-14T10:03:00+00:00",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "summary": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Inte\u2026",
+    "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers"
   },
   "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html": {
     "categories": [],
@@ -22604,6 +22622,15 @@
     "summary": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network.\n\nResearchers at the security companies HWG \u2026",
     "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers"
   },
+  "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEirhomM3jS3rkSuKPXtQ5Ekv_sxJw5yj6x4ncXkcxTr79Yy4Lz2eNEawJq6aWQ4MuqIheymC2fJUVOwEFzkBiZI405_9gyoXEm_eQI8XrfMDkKEviMjukcEGHcHJT56Aw867Q2J-gTCdGlqwGNcg3dCaiIPd7SnudUA9lMu02peLm5ZnruWNAG7TrsvFDmp/s1600/sim-binding.jpg",
+    "published": "2026-12-14T09:28:23+00:00",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "summary": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027 The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting January 1, 2027.\n\n\"Effectiv\u2026",
+    "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027"
+  },
   "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgpo42tsZt0MMTFKzUF27Uy1hMHsEg2AcZO3FqiwnoOIrLsfiZp37W4eOOkCnZaru9ZHDAThfhIKUYEWrmXLffZUr6bTuzRDdAQp7clMElq65aYRcz3dz3pbvL-GnzPEZ2qrJKI-MQctbpYXRdgRmrQqQPBhd1v74mUu6iwScTm2AyEP8mmUayYStJHgo/s1600/pentera.jpg",
@@ -22649,6 +22676,24 @@
     "summary": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service re\u2026",
     "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw"
   },
+  "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiyjufa4WH-gwZG87Nx0CJ_YmG5Bl46lkaI5zcJjhbr-0KbGKT38S4h4cHPw1YYPS3Koi9QUpLWViVaVhr_dhS5_v-UPTQYrpBe6-urLNhip6pY2PMNXpPtgfrb7e7TkY3cOuK6wYl6GMTOUjR1IjKe04m_UEvfxITL5SSIyQ6Ptcep1Ux44Y69PoOb6LU/s1600/mailbird.jpg",
+    "published": "2026-12-14T10:59:08+00:00",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "summary": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend.\n\u2026",
+    "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows"
+  },
+  "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPHNN-yaPi2Su1tbICIkeq-ommC1Gx_Uz1PVNmZYOGfx9Nrj4T1_rsxZM-klq1WFgSifWSkhSWvwGQnq3GOBGLW1bO-_yVQDothWn8QtiTdeCjqLgFEXpxBryv6jnizQ6KpWSwJNq8joN4ycnfDDTCSfPKdd5AdDaV6Dd3HyENN30xX_1xWnnz-gThMu04/s1600/gmail-spoof.jpg",
+    "published": "2026-12-14T17:01:55+00:00",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "summary": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in an active malicious campaign that abused Microsoft 365 to bypass email\u2026",
+    "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication"
+  },
   "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhhMTC6GoMGs9f2H8jgdBIP_vj6GiPGhlzg5xVRasYDoxiVXEAooE3BR7IxndN50ZH4G6dZ-o1_ihKBJPNcGSgLikD4NdqFRMTLF4zLXfAR3FSs9rbSIYaobeGv9TEmjy-dGKll2D8OueZoGcaEcWpm4ZZnCeOeZSFjBkUR1SlLr2TgCVeaFpDoMSuOD60D/s1600/ms-ai.jpg",
@@ -22684,6 +22729,15 @@
     "source": "The Hacker News",
     "summary": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild.\n\nThe vulnerability, CVE-2026\u2026",
     "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability"
+  },
+  "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifT3d-Y-lmy7dMavB86fbHuzU1fc318P_v6MsNciI1ExHBZLUSNyvL2YOF4DP6NXDzCYxT73hqij37enWzKnUkRV-6B39M1VVtgxbEvX1Yn8gD7PjaP39X4LH_S3xffHL2dLKeugB4Gl1TCoIBi1d1kb9RCifzn9VUH1AU3p18Ym4yKC_OD9Ckb9onF06j/s1600/mitel-script.jpg",
+    "published": "2026-12-14T07:48:35+00:00",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "summary": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business So\u2026",
+    "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches"
   },
   "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html": {
     "categories": [],
@@ -22757,6 +22811,15 @@
     "summary": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography immediately.\u2026",
     "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries"
   },
+  "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUQzeLXjj09vZGu-27pFPB8Epa2JaIeplYofMSTlQqVFEmmkC7h_KjMmqOIrl6rLF-qw-TEwKL__K-0eJJX79r3OyaiStqP3yecVlIeYbWDrhTVbcuWBt6VwFoTETmDhFF4jk1_tvKysEal9pSlKwjVhYnQjJMbStzV-BkyBvZSe_EJp1sd40ydiVmN8vi/s1600/zzz.jpg",
+    "published": "2026-12-14T13:16:08+00:00",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "summary": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS syst\u2026",
+    "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS"
+  },
   "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPGC5J3robxK_XGzjjg2Kmwcd2ZqzrYhoHpQkoRNe2xgvoECDk4_tj7z4Fvz0EdCWsWP_M8B7bea-e6Bw9QPk64SUwYU6ROjeTB-16fW5yyvgkiBki51w6g1i6Jz2iUE2r9QGvXKjyka9sWrgX3WMPuqpBYq1zMk9XPMGNL0ivjWLgyE4-24Zrwy93gc8/s1600/open-ai.jpg",
@@ -22793,6 +22856,15 @@
     "summary": "Poland\u2019s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country \u2026",
     "title": "Poland\u2019s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware"
   },
+  "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiy_UtJkTQoPHdqy_QF2QOaxd3BLlDIL1kEphyphenhyphenBVQUbbV_4STdFN_ThIwL47nQtkWGdYcP3mk7XIMizIJQcfiRsPu_7TUFeiY2DhSVHBNBuJZGro5zh3cbsCD7mUoISUCaJ25K2DZUQLMOUyhvtcop6XxVhg1k-Q1Z6YaHrQPrWOpQ7iV7oocgMEMBQL6Uq/s1600/akira-ransomware.jpg",
+    "published": "2026-12-14T16:52:05+00:00",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "summary": "Police Seize Over 300 Servers and Domains, \u20ac3 Million in Akira Ransomware Takedown An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally \u2026",
+    "title": "Police Seize Over 300 Servers and Domains, \u20ac3 Million in Akira Ransomware Takedown"
+  },
   "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhN9cRaTx6vh_JP_bITu2uULVkXBLwy4Xb7a3ako_88v6p3hXJdGyFaI7o2WO8PmmIqjscywldQtvceCcNC8y24M1CWPDSXGA9K-1zZpWWCshN-FYm-fw59LSOSLoW6CJvVbjNsKjcCe9y1yBg57PtPFkueYQVdfwqtjaFIy2WPbkCYDoRXxQqcrAkhQ7I/s1600/pythin-json.jpg",
@@ -22802,6 +22874,15 @@
     "summary": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits \u2026",
     "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws"
   },
+  "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhkvNFKEm3jNommpAtd-LGHp60A-ZRAYYlgOHphF7h_L3PHaItWwN0x8XvybQWGewOVW0fi6qZtGkOgtOuzqsLspk8jspZfjBxfskNPJUET4dG95Y4SqAJ7IdFpRoJ4RpWvROWqNk90XfdYAt7fIAroU6sRwALdOQy3PXcCmiNsyPO_MdSQ0oSId0KkFOhr/s1600/recap-monday.jpg",
+    "published": "2026-12-14T15:37:39+00:00",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "summary": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much.\n\nAttackers used a plugin\u2019s own notice board to spread malicious code. A \u2026",
+    "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More"
+  },
   "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjEIDqDM_F-ixzp2nhqoBKHKpT8rg5ZQKWtKlPoswDRnKRHj-TX4RC8sWSjQwSSowonNJ6M_G8hqFAxLxjrA2tQXC8-SJjEM7whzfT5GJSYGganDy7yX_KB6rg4GA6ccn1YFq1G2V-06rebTE3_aZZ0ky64GzP0aTXsW7z44nzTFER5xNGfTEDlMS0eZ8Y/s1600/gvisor.jpg",
@@ -22810,6 +22891,15 @@
     "source": "The Hacker News",
     "summary": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at t\u2026",
     "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root"
+  },
+  "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgS7yDrgXqeIu1V0SougaXbCEu7-4F2Qo0QGXsQNiUETWg-uBrfQoaGGdhHYBi6UMwTmryk6w-IyUIm3G31LWMSJrE-oWSFF4uzNAecFL_6ismQlrMNLm3qmJkgJET_8xzVJyKg68xhLySfhApCKcWGJvdJd4XqY6-aC1KawAri1JJhGfW5as3_KKZOqI8/s1600/iphone-hacking.jpg",
+    "published": "2026-12-14T13:16:33+00:00",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "summary": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Secu\u2026",
+    "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks"
   },
   "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html": {
     "categories": [],
@@ -22954,6 +23044,15 @@
     "source": "The Hacker News",
     "summary": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions\u2026",
     "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread"
+  },
+  "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiguFMsoD-KSk8Xr41SntD7YxvawSE1mQeJNb9VlMbRH_uJvYgt7LJr3SzpRpJ5Xu-rXFRYyMayWw47k-4KGATCiFvgHktPqqYciwyEci7YN8YvuLYbsDQpe2RiC7YwPPaaStZbvJzCK_KnAu488jI4i5vXJCc0L2ro_4ugaZFuWvxfPb1CcRYYY0Nh-SY/s1600/keeper-sec.jpg",
+    "published": "2026-12-14T11:40:03+00:00",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "summary": "Your CI/CD Pipeline Has Production Access. Who Controls It? CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access should be governed like any \u2026",
+    "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?"
   },
   "https://www.bleepingcomputer.com/news/apple/apple-backports-coregraphics-zero-day-patches-to-older-iphones/": {
     "categories": [
@@ -26875,6 +26974,17 @@
     "summary": "Microsoft: Recent Windows updates break VPN access for WSL users Microsoft says that recent Windows 11 security updates are causing VPN networking failures for enterprise users running Windows Subsystem for Linux. [...]",
     "title": "Microsoft: Recent Windows updates break VPN access for WSL users"
   },
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/": {
+    "categories": [
+      "Microsoft"
+    ],
+    "image": "",
+    "published": "2026-12-14T08:44:29+00:00",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "summary": "Microsoft releases emergency fix for Windows Bluetooth issues Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update. [...]",
+    "title": "Microsoft releases emergency fix for Windows Bluetooth issues"
+  },
   "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-net-patches-for-critical-brotli-flaw/": {
     "categories": [
       "Microsoft",
@@ -27332,6 +27442,17 @@
     "source": "BleepingComputer",
     "summary": "Microsoft says bug in classic Outlook hides the mouse pointer Microsoft is investigating a known issue that causes the mouse pointer to disappear in the classic Outlook desktop email client for some users. [...]",
     "title": "Microsoft says bug in classic Outlook hides the mouse pointer"
+  },
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/": {
+    "categories": [
+      "Microsoft"
+    ],
+    "image": "",
+    "published": "2026-12-14T11:46:23+00:00",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "summary": "Microsoft says December security updates may fail on some PCs Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October. [...]",
+    "title": "Microsoft says December security updates may fail on some PCs"
   },
   "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-kb5120998-windows-update-resets-desktop-settings/": {
     "categories": [
@@ -28238,6 +28359,17 @@
     "source": "BleepingComputer",
     "summary": "Microsoft: Windows Server 2016 reaches end of support in January Microsoft says Windows Server 2016 will stop receiving security updates after it reaches the end of support in January 2027. [...]",
     "title": "Microsoft: Windows Server 2016 reaches end of support in January"
+  },
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/": {
+    "categories": [
+      "Microsoft"
+    ],
+    "image": "",
+    "published": "2026-12-14T12:53:26+00:00",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "summary": "Microsoft: Windows Server 2016 reaches end of support next month Microsoft has reminded admins that Windows Server 2016 will stop receiving security updates next month, when it reaches end of support. [...]",
+    "title": "Microsoft: Windows Server 2016 reaches end of support next month"
   },
   "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2022-reached-end-of-mainstream-support/": {
     "categories": [
@@ -29943,6 +30075,17 @@
     "summary": "Akira hackers disable EDR with Safe Mode, steal data but fail to encrypt An Akira ransomware affiliate disabled the endpoint detection and response (EDR) solution on a compromised system by restarting the machine into Safe Mode with Networking. [...]",
     "title": "Akira hackers disable EDR with Safe Mode, steal data but fail to encrypt"
   },
+  "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-14T16:36:17+00:00",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "summary": "Akira ransomware disrupted in global takedown of 300 servers, domains An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the sei\u2026",
+    "title": "Akira ransomware disrupted in global takedown of 300 servers, domains"
+  },
   "https://www.bleepingcomputer.com/news/security/alabama-man-pleads-guilty-to-hacking-extorting-hundreds-of-women/": {
     "categories": [
       "Security"
@@ -30979,6 +31122,17 @@
     "source": "BleepingComputer",
     "summary": "Backdoored Telnyx PyPI package pushes malware hidden in WAV audio TeamPCP hackers compromised the Telnyx package on the Python Package Index today, uploading malicious versions that deliver credential-stealing malware hidden inside a WAV file. [...]",
     "title": "Backdoored Telnyx PyPI package pushes malware hidden in WAV audio"
+  },
+  "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-14T15:01:11+00:00",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "summary": "Backup is now a security control: Building the 2027 MSP stack Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrating prevention, det\u2026",
+    "title": "Backup is now a security control: Building the 2027 MSP stack"
   },
   "https://www.bleepingcomputer.com/news/security/bad-actor-hijacks-apex-legends-characters-in-live-matches/": {
     "categories": [
@@ -34951,6 +35105,17 @@
     "summary": "Critical Nginx UI auth bypass flaw now actively exploited in the wild A critical vulnerability in Nginx UI with Model Context Protocol (MCP) support is now being exploited in the wild for full server takeover without authentication. [...]",
     "title": "Critical Nginx UI auth bypass flaw now actively exploited in the wild"
   },
+  "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-14T19:32:22+00:00",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "summary": "Critical Python fastcore flaw unpatched 5 months after disclosure A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]",
+    "title": "Critical Python fastcore flaw unpatched 5 months after disclosure"
+  },
   "https://www.bleepingcomputer.com/news/security/critical-react2shell-flaw-exploited-in-ransomware-attacks/": {
     "categories": [
       "Security"
@@ -35743,6 +35908,17 @@
     "source": "BleepingComputer",
     "summary": "Deepfake Voice Attacks are Outpacing Defenses: What Security Leaders Should Know Three seconds of audio is all it takes to clone a voice for fraud. Adaptive Security shows how deepfake calls trick employees into sending real money\u2014and why most defenses don't catch them. [...]",
     "title": "Deepfake Voice Attacks are Outpacing Defenses: What Security Leaders Should Know"
+  },
+  "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-14T10:40:07+00:00",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "summary": "Deloitte discloses data breach affecting employee payroll info Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. [...]",
+    "title": "Deloitte discloses data breach affecting employee payroll info"
   },
   "https://www.bleepingcomputer.com/news/security/delta-probes-wi-fi-deauth-attack-on-flight-carrying-def-con-attendees/": {
     "categories": [
@@ -41090,6 +41266,17 @@
     "summary": "Hackers poison arrayref Rust crate to push infostealer malware Hackers compromised the maintainer account behind the widely used Rust crate arrayref to introduce malware that executed on developers' systems during compilation. [...]",
     "title": "Hackers poison arrayref Rust crate to push infostealer malware"
   },
+  "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-14T21:56:54+00:00",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "summary": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
+    "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites"
+  },
   "https://www.bleepingcomputer.com/news/security/hackers-pull-off-133-million-french-bank-heist-via-service-provider/": {
     "categories": [
       "Security",
@@ -44391,6 +44578,17 @@
     "summary": "Microsoft 365 accounts targeted in wave of OAuth phishing attacks Multiple threat actors are compromising Microsoft 365 accounts in phishing attacks that leverage the\u00a0OAuth device code authorization mechanism. [...]",
     "title": "Microsoft 365 accounts targeted in wave of OAuth phishing attacks"
   },
+  "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-14T14:04:56+00:00",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "summary": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
+    "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails"
+  },
   "https://www.bleepingcomputer.com/news/security/microsoft-azure-flaw-exploited-to-steal-customers-api-credentials/": {
     "categories": [
       "Security"
@@ -47569,6 +47767,17 @@
     "source": "BleepingComputer",
     "summary": "Official SAP npm packages compromised to steal credentials Multiple official SAP npm packages were compromised in what is believed to be a TeamPCP supply-chain attack to steal credentials and authentication tokens from developers' systems. [...]",
     "title": "Official SAP npm packages compromised to steal credentials"
+  },
+  "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-14T20:59:49+00:00",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "summary": "Official Windows Mailbird installer compromised to push malware An official installer\u00a0and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]",
+    "title": "Official Windows Mailbird installer compromised to push malware"
   },
   "https://www.bleepingcomputer.com/news/security/okta-sso-accounts-targeted-in-vishing-based-data-theft-attacks/": {
     "categories": [
@@ -61458,6 +61667,15 @@
     "summary": "Shai-Hulud Attack Nips Cyber-Firm CrowdSec's GitHub Data Threat actors stole 170 private repositories using an OAuth token stolen from a former employee's computer through the TanStack npm supply chain attack.",
     "title": "Shai-Hulud Attack Nips Cyber-Firm CrowdSec's GitHub Data"
   },
+  "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents": {
+    "categories": [],
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt14f65fa6bf048101/6b1fdf0923e0eaa4f2047740/AI_agents_(1800)_Kiattisak_Lamchan_Alamy.png?width=720&quality=80&disable=upscale",
+    "published": "2026-12-14T15:33:19+00:00",
+    "severity": "LOW",
+    "source": "darkreading",
+    "summary": "Shai-Hulud Returns, This Time Targeting AI Agents A variant of the supply chain worm has surfaced that targets AI coding agent configuration files, with more than 400 repositories across 50 GitHub accounts affected so far.",
+    "title": "Shai-Hulud Returns, This Time Targeting AI Agents"
+  },
   "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-variant-cloud-ecosystem": {
     "categories": [],
     "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltb8849a8f2a92bc4c/692d94ec1d42742fc26a7316/sandworms_FlixPix_Alamy.png?width=1280&auto=webp&quality=80&disable=upscale",
@@ -61556,6 +61774,15 @@
     "summary": "Storm-0249 Abuses EDR Processes in Stealthy Attacks The initial access broker has been weaponizing endpoint detection and response (EDR) platforms and Windows utilities in recent high-precision attacks.",
     "title": "Storm-0249 Abuses EDR Processes in Stealthy Attacks"
   },
+  "https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans": {
+    "categories": [],
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt7feb2db9688fe0df/6b204acc1727868b8c63c540/Hacking_Chinese_flag_background-Bill_Hinton_Photography-GettyImages-591881449.jpg?width=720&quality=80&disable=upscale",
+    "published": "2026-12-14T20:49:59+00:00",
+    "severity": "MEDIUM",
+    "source": "darkreading",
+    "summary": "StormBamboo Uses Nepali Disaster to Phish Tibetans The China-linked group exploited the deadly Nepal-Tibet floods in spear-phishing emails, deploying a malware chain that delivers the Sliver C2 implant to Tibetan targets.",
+    "title": "StormBamboo Uses Nepali Disaster to Phish Tibetans"
+  },
   "https://www.darkreading.com/cyberattacks-data-breaches/surge-bomgar-rmm-exploitation-demonstrates-supply-chain-risk": {
     "categories": [],
     "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt45973c33b8514dc7/69e6020c564106783a09ab08/sharks_swimming_around_computer_artpartner-images.com_Alamy.png?width=1280&auto=webp&quality=80&disable=upscale",
@@ -61652,6 +61879,15 @@
     "source": "darkreading",
     "summary": "UNC6384 Targets European Diplomatic Entities With Windows Exploit The spear-phishing campaign uses fake European Commission and NATO-themed lures to trick diplomatic personnel into clicking malicious links.",
     "title": "UNC6384 Targets European Diplomatic Entities With Windows Exploit"
+  },
+  "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks": {
+    "categories": [],
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt00c2d6587369919f/6b2062c60b77f1064672b37a/digitalkey_vectorfusionart_shutterstock.jpg?width=720&quality=80&disable=upscale",
+    "published": "2026-12-14T22:32:08+00:00",
+    "severity": "HIGH",
+    "source": "darkreading",
+    "summary": "US Government Agencies Hit by AI-Driven NemesIIS Attacks The campaign, powered by the Artex penetration-testing framework, is one of several that have targeted the critical Microsoft vulnerability in recent days.",
+    "title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks"
   },
   "https://www.darkreading.com/cyberattacks-data-breaches/us-strike-force-southeast-asian-scam-centers": {
     "categories": [],
