@@ -22100,6 +22100,15 @@
     "summary": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers.\n\nThe \u2026",
     "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes"
   },
+  "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRgiJ31s_mFRow_oefACK3zkL8DMPMtD9kkcgQnfRGXzIoE-B7Xls8CzWefpbnQdOkMjvJwfLBO7nJgqk_QgoJeZF_1cenZswlpuStQPq5YdDl2vi_FdWCZAbuO6CbKVATzbW3j5w_v3oahc1WSG0twk00J4jvgfyKkxxpdMhmMfskEJwIesiaaQq4fH4/s1600/1PASS.jpg",
+    "published": "2026-12-18T06:04:58+00:00",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "summary": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the p\u2026",
+    "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft"
+  },
   "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDFqNC9Kdl3QdJ3v8gLFVxv9OKWRMFMqyrHuogsQ2r5QfsyalSu3QncWBPVoJDC9KZ4pFJ10KtSl99sfHkMHRIKVt0BjGbWMijAB69yox0RKzGiBEf6QQOcOQoIBEFk1fXdjOiT1EckBXuP9P7YU8qLk4yG1ovAR1uv7lLS1ycI4svNTjUKy1zo0Slhus/s1600/anyrun-cover.jpg",
@@ -22163,6 +22172,15 @@
     "summary": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a ke\u2026",
     "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware"
   },
+  "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg756FCPOe04NWkn2HeBE-gXHkflhFGY7IyugfkgoAlxp68-LUQQrjiE1NDrMpcLzyvswW2drO8kNpCGrijuXEpIghqe0iPu6uztoep9EghsXRqTcPr6U9mR7B6VSC-eQD2CkS_TPO-8gpUCOY8TlIM7nUoikXpFc94V9fpVXEclrSJ10eHSquP6IDnM0FP/s1600/skill.jpg",
+    "published": "2026-12-17T14:49:19+00:00",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "summary": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies thr\u2026",
+    "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment"
+  },
   "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgewxcrVW-hJrpw0hkl5c2F27rB6feo2_iN77ObcXHTCZQakmzUwsh6BZ4pc4s6Myt9AnAHtgPISIFLdK_QJ-wczfGZh-zcA9543OX1x8d1sqCTZiu_HOJwKtqUCcO_vxP4jS4JRGEJQ-OUCZXssE3k2YBIDldrh4lE72B1XJB5sp1fl720uZIrI_XKTR6W/s1600/apereo.png",
@@ -22171,6 +22189,15 @@
     "source": "The Hacker News",
     "summary": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the la\u2026",
     "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets"
+  },
+  "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRrxBEA9hTvYxOucT0dWqiUmJnPm3a-q_xhekcBU6BsK0AKmOcvFpbGHKS3b0obregRpSI6H3hvC3o40223PYbOr2vWhHG1DqSfiMoCJh-o8QS829PWYuR924PAtlkvqeC4ulfsQlXqZ30mkZVZ7D7x1t1Aox3InVVN7IpE48DqGNXgrwUzX51qZS2hjA/s1600/crypto.jpg",
+    "published": "2026-12-17T14:24:20+00:00",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "summary": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week.\n\nIts author says it is mostly the w\u2026",
+    "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical"
   },
   "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html": {
     "categories": [],
@@ -22207,6 +22234,15 @@
     "source": "The Hacker News",
     "summary": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execu\u2026",
     "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups"
+  },
+  "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhftNx9aqTa_S2zEbQtAj6kpYvqkEalb-koI4bxXEaU-rjnBwdu06tpTUH1L50wa3enzGf-Rq6toVbTtslEKBfQ5sYRTHfkRVZXUWyXTibt1pxEGssdJgqlrmAc_vhP099obNlcvPHWhFYFvSFcAwLB8Q4-IgtJcPCjbIERRKaaeL17XhyphenhyphenE8REd3Enn3w0/s1600/apache-traffic.jpg",
+    "published": "2026-12-18T11:13:35+00:00",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "summary": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0 The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks.\n\nTwo of the \u2026",
+    "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0"
   },
   "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html": {
     "categories": [],
@@ -22271,6 +22307,15 @@
     "summary": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs.\n\nThe malicious commits made to \u2026",
     "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs"
   },
+  "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNMW-beVII0kTPHxj2akIKs61ym1efpm7LdG3nnn-2EXtRdM76IAvuwpzR0LQQU1k4dsPzLdZJ_nv4Vu-I6VeEbBibl5ZjFYzdzjYLY90Y8BryPPZJP3erA5NMLKR04VC4ePcPBfFqMtuPno5sY5ld4kh8GRzKFhvgeszob-odDUTf7AMx58xbXjluTVU/s1600/wechat-exploit.png",
+    "published": "2026-12-17T13:51:19+00:00",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "summary": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app.\n\nResea\u2026",
+    "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests"
+  },
   "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiPC6u4vOwsk9BhT2hvoh4709QHIc6_3io-JyRkAC2jgL2SgbXHGyzpOmmYV9e674P6GvMgKS5hY5bG3_j0TQkniuNxtSRUXvAMao0lLf_cYgRsVPU2Es62YgvqTdPO-F03UBXqmROOOHXo1XstJC5rznpR4U2B3Yg6gBGUWnJGakuu_8ExGgSOJczbMMdJ/s1600/chinese-nepal.jpg",
@@ -22279,6 +22324,15 @@
     "source": "The Hacker News",
     "summary": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200 A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target&nbsp; Tibetan organizations with an aim to deliver the Sliver impl\u2026",
     "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200"
+  },
+  "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgadBeBfpJcI_A3-4oKb_nEPO5_l5w3Tn5rm4vo234lwCWjFbo0LD_YEpDFRA-LYgAWQkkW94HaTzZexeZ83uJEFnKyYjXUsX8C-IZAla1CSL6uS_Uv1HJ3DdRTdaPT-My7OHSpOGQ8ObZpt20NgmCARMyY_dsfIX-ruTK0C-BGCzHvBUWKYBtFL7LxFpBw/s1600/ping-drupal.jpg",
+    "published": "2026-12-18T08:56:08+00:00",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "summary": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Know\u2026",
+    "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal"
   },
   "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html": {
     "categories": [],
@@ -22406,6 +22460,15 @@
     "summary": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents.\n\u2026",
     "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication"
   },
+  "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEidM1EXEroggAfv5qoMRqakyPzZAs6SxlWH9R90GIgFJ76QtEuDE_d0N96THDM7BLcrSyidjVPPPLiRNY2BQXStmzeoKrbQD1gh71tNihQRCXDhtqfRDNVAVCllcTRoZwxO33IR1TDr42PbAsgjoY6mQF8fHZAgWTMxAbgOINNW-Z-Je6o8nyV0UeWHMLw/s1600/litellm.jpg",
+    "published": "2026-12-18T12:02:23+00:00",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "summary": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the proj\u2026",
+    "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft"
+  },
   "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjn5ezXkE3BtnQMgVOVj-DvfeH-3aZKDOuCbd9xz_IovEnIeyHNxeORRAErVL8qt2B-XBe_VBVzNSeCG5ykoYYreAO5x__ji_f3zyhEru6OQHgMdkl6ABTeGE4Icc5fB_tqGkqx33n2qfCCAQyCXHL5sKxVIuepNvw8OQHGO5TIFzIlpaNTc3BfyAA5iRk/s1600/NemesIIS.gif",
@@ -22414,6 +22477,24 @@
     "source": "The Hacker News",
     "summary": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Servic\u2026",
     "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request"
+  },
+  "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi25QxuaHQLVzWkPDwq2QjzHclp3M81zXrTNo72C3OTjoXe5CcTK9O5T8SboVKnrdkhLfhO-lIKaHAi-NIwAR0BmfEHP73ABs5n9HD94_3IkTrZav5N_4n1qdX22k43Ayr6oEbQ-27Dg5N7ldAfP_m9SFYEgIeO1f9quceom3QKwd_7V68MkW_IlMtyM-s/s1600/nodejs-rce.jpg",
+    "published": "2026-12-17T19:48:21+00:00",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "summary": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed.\n\nOne privately reported exploit, reproduc\u2026",
+    "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution"
+  },
+  "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcJ8ypOYeo6lACE6nPmlJg-Y4CI51o3FsCUnKNppUcoLOIEvBxjCNkPi6ccGybwRi0tT26lotpHr1QFbqm74wtsYc7UeFfBQFk-08PgGKGthPOk0pBKFnbT0T8AAcfKpG0KBisueErFcu5TwKjZQoZ1cN6y01YYFZGq5OJDlbGlxTSXU7tpNpR4N64-IpP/s1600/servicenow-ai.jpg",
+    "published": "2026-12-18T05:21:43+00:00",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "summary": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected inst\u2026",
+    "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution"
   },
   "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html": {
     "categories": [],
@@ -22495,6 +22576,15 @@
     "source": "The Hacker News",
     "summary": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are \u2026",
     "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI"
+  },
+  "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0m0O_3vZbG-BtOTGRibAnWhkTWs3OlIXkcY3n6rVhVzDGgHYxklvb-bq8fhZ8j2H60yL5nAibG4bKwu2HD1HVGJo6Foscb-O_Dl95wjUoJ6IneTJATQocVpehyphenhyphenuyibC5dC4AWRm3aLnpNQLK-j_n3XEeUXy3jnPma7Xp1DY4fYxyOt9SlOpaffkIB86on/s1600/vmware-flaws.png",
+    "published": "2026-12-18T05:18:19+00:00",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "summary": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that co\u2026",
+    "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts"
   },
   "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html": {
     "categories": [],
@@ -22694,6 +22784,15 @@
     "summary": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) ca\u2026",
     "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws"
   },
+  "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimgBem7SHlGWmeiqhEBWr414io5nzOYpwmHbHd8UP9CiioFv0tKd_D07RUXMSaooicsCCrZ3LMv1EPKldGvW7-cMrEuKKcV8-pHTEVvah5hgbAq2OROt6eRxA6kKc_M2Bf2tF-JCFhM-Fe_2eD7B6gF-UdofVU8_ieeMHGCT224L_wAv2mwXOfs_MggVg/s1600/cp.jpg",
+    "published": "2026-12-18T06:00:54+00:00",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "summary": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks Attackers have used two more flaws in the Acronis Backup plugin for cPanel &amp; WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week.\n\nBoth are hig\u2026",
+    "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks"
+  },
   "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5hSqO-gBKfO7KCmp4i33pQvmhaceN8D3w_jEj9K9QEwkfYmgBBcPf2PXpQgFTT6zwi1voex8hyphenhyphenMbm3mBRFG7BcXTPnrOFlDEvXgx_p80tja-oMxnkJ8Rt4zUJoex5NWCjiF-SQL4OzLHigDMLvK0X0-l_aKUXIdTSYY9hUas4VlKCfWhT_0sG7pledzY/s1600/hugging.jpg",
@@ -22774,6 +22873,15 @@
     "source": "The Hacker News",
     "summary": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products.\n\nThe move follows an attack late last week i\u2026",
     "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack"
+  },
+  "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrXPm3sfB1ieb40ruTcw59ZDlugiSk1GXQxeNAc-QhHnkM9O5G3GqoMyL7rEHjHRJpi29NKZech5uHGSixXYwtjgXorrJ_dtYcLEW-kbj8lP7C4JhkPmNT6dW6r5-KgltyQMWtp-Q7QvuMc-VoHdIQvqZVr8355JJ93a4xEH7TTswUJKyc3_lx2Q4CBhU/s1600/picus-main.jpg",
+    "published": "2026-12-18T11:25:19+00:00",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "summary": "How to Prove Your AI Guardrails Stop Real Attacks Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one.\n\nThe controls around AI applications haven't pro\u2026",
+    "title": "How to Prove Your AI Guardrails Stop Real Attacks"
   },
   "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html": {
     "categories": [],
@@ -23045,6 +23153,15 @@
     "summary": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation \u2026",
     "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor"
   },
+  "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7QWWGqVzgF1nnUysosOC70rkq1t7ofPa8FucF11EyTyp0gZjR0SnWL8nNr4wrVlVG5by0V7kLjEAjudyY9mu-3S9autb4snU0Pc3zljimFyNo6C-gkd3ntz6RoLi8-FlFlHScYQPr6N8L4idMn_5VrQO7KUGstBMxn_WE2tuEih8k-jFXVubRwQzN0ogO/s1600/php-rces.jpg",
+    "published": "2026-12-17T14:55:00+00:00",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "summary": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module s\u2026",
+    "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module"
+  },
   "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCIbQrnxPMbVpUCRJtTx5XC1DQX3pbfh22jXqOiLVomD-1nvl6fwVjv_pxjnHzR635ZDS0LxFa947XyvW67cce8MelPRdpzOAqYYuP23VGgCM6pATplgD0s815FDZoUFEGjbaGHxDkZ_I5_kS-P6BYpohyBhFgyOYdOXDX4dkKGFb2fsx0pKEgYj_6w0jj/s1600/nso-group.jpg",
@@ -23135,6 +23252,15 @@
     "summary": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months befo\u2026",
     "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit"
   },
+  "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcqHX1P09VevLqWKIONCkdJwc3Bf-TqlEAvOkLlFQdi4EFg1ql9nEZcKtoTwSrrMLO5rVRVE2Buu9GX7DzxIW9C7HHpIOyFn3PsUMwX_zKtzAR6KrSQ54M5ov1j-pr8iw0W_Q-q3Pb6Sd7sOCddc7q59se5NLFki-IN0Pn5k4QvgsopVyLFgSK3zPqt-x1/s1600/sonicwall-flaws.png",
+    "published": "2026-12-18T05:21:26+00:00",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "summary": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild.\n\nThe vu\u2026",
+    "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability"
+  },
   "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhIkQ_05yHpWh5q61W-FsDFPB-Zk9uZzLz0EV8uSCAHygUdsdcNq0N9XYh0Ub9gg-ogcR-G5OdHKmf2Hm1HCsq7zSUS4ELZXwnpEep_i2qBfnrk0s_AC0DdYHjLlxab3bYSz34gtKHM0gWB53vPj_KJ6cx2QP6vhD5-mweSHlB5bWycb8m8622bQsa2Ns1d/s1600/citrix-ai-agents.jpg",
@@ -23152,6 +23278,15 @@
     "source": "The Hacker News",
     "summary": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the Un\u2026",
     "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing"
+  },
+  "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinzBV77rVm5FkwzWPCOi231Khmdi__H6VAY5B0My_U4sWQwKKplS_HZf21xohji32tZbQBv04S1m111iKUjeu9yXjnviAJqVnBpCA-o_QB7SHHD59AM0fsJ4AOBOZQ2M3ihQsn6Y0LCC-NYSbIqcsZ_TBRxEKg8sxu03zwc_QtjGZicTZho-E0Ri8FCQDf/s1600/iran-cbc.jpg",
+    "published": "2026-12-18T11:37:38+00:00",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "summary": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru.\n\nIt's assessed \u2026",
+    "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors"
   },
   "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html": {
     "categories": [],
@@ -23206,6 +23341,15 @@
     "source": "The Hacker News",
     "summary": "The Top 5 Predictions for AI Penetration Testing in 2027 For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true\u2026",
     "title": "The Top 5 Predictions for AI Penetration Testing in 2027"
+  },
+  "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7Z6SCqJVoA-f_DEmWLBSgke6Yy0TZB1LtUZKK6sbZCZwkqbt64WWYWZtmt6T3aO6GQ50lATBv_VvNoQv65F0atZ-bea439drBQOPC8kQXst-19TE213F5QtDvffI6U3ZcfL-5mas0wAGoRtzHnYXPN3dEAaFhypIr-aeVsGL_SoUwF34oSy7_5kvOv-HO/s1600/recap-2026.jpg",
+    "published": "2026-12-17T18:55:47+00:00",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "summary": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a n\u2026",
+    "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories"
   },
   "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html": {
     "categories": [],
@@ -29574,6 +29718,17 @@
     "summary": "1Password customer data stolen after employee GitHub account breach 1Password has disclosed a data breach after a an employee's corporate GitHub account was hacked and used to deploy malicious code to the company's backend services to steal customer data. [...]",
     "title": "1Password customer data stolen after employee GitHub account breach"
   },
+  "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-18T08:13:51+00:00",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "summary": "1Password links November security breach to fake job interview 1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
+    "title": "1Password links November security breach to fake job interview"
+  },
   "https://www.bleepingcomputer.com/news/security/2025s-top-phishing-trends-and-what-they-mean-for-your-security-strategy/": {
     "categories": [
       "Security"
@@ -31588,6 +31743,17 @@
     "summary": "Barracuda links cloud breach to ARTEX AI-powered cyberattack Hackers who breached the cloud environment of network and email security company Barracuda earlier this month used a stolen cloud access key and the ARTEX AI penetration testing framework. [...]",
     "title": "Barracuda links cloud breach to ARTEX AI-powered cyberattack"
   },
+  "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-18T11:24:48+00:00",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "summary": "New Barracuda ESG vulnerability exploited in zero-day attacks Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
+    "title": "New Barracuda ESG vulnerability exploited in zero-day attacks"
+  },
   "https://www.bleepingcomputer.com/news/security/barracuda-warns-of-critical-flaws-allowing-root-access-to-devices/": {
     "categories": [
       "Security"
@@ -31941,6 +32107,17 @@
     "source": "BleepingComputer",
     "summary": "Bluekit phishing kit adopts browser-in-the-middle for login theft The Bluekit phishing-as-a-service platform continues to evolve with nearly 70 new hostnames identified over the past week and by adding browser-in-the-middle capabilities for improved data theft. [...]",
     "title": "Bluekit phishing kit adopts browser-in-the-middle for login theft"
+  },
+  "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-17T20:19:23+00:00",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "summary": "Booking.com warns of third-party breach exposing ID verification data Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
+    "title": "Booking.com warns of third-party breach exposing ID verification data"
   },
   "https://www.bleepingcomputer.com/news/security/bragjack-attacks-hijack-ai-browser-agents-through-malicious-extensions/": {
     "categories": [
@@ -36315,6 +36492,17 @@
     "summary": "Deepfake Voice Attacks are Outpacing Defenses: What Security Leaders Should Know Three seconds of audio is all it takes to clone a voice for fraud. Adaptive Security shows how deepfake calls trick employees into sending real money\u2014and why most defenses don't catch them. [...]",
     "title": "Deepfake Voice Attacks are Outpacing Defenses: What Security Leaders Should Know"
   },
+  "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-18T10:20:40+00:00",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "summary": "Deloitte data breach exposed info of nearly 390,000 employees Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
+    "title": "Deloitte data breach exposed info of nearly 390,000 employees"
+  },
   "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/": {
     "categories": [
       "Security"
@@ -39205,6 +39393,19 @@
     "summary": "FTC bans GM from selling drivers' location data for five years The FTC has finalized an order with General Motors, settling charges that it collected and\u00a0sold the location and driving data of millions of drivers without consent. [...]",
     "title": "FTC bans GM from selling drivers' location data for five years"
   },
+  "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/": {
+    "categories": [
+      "Security",
+      "Artificial Intelligence",
+      "Legal"
+    ],
+    "image": "",
+    "published": "2026-12-17T15:29:51+00:00",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "summary": "FTC seeks $1 billion Google settlement over children\u2019s Gemini privacy The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
+    "title": "FTC seeks $1 billion Google settlement over children\u2019s Gemini privacy"
+  },
   "https://www.bleepingcomputer.com/news/security/ftc-settlement-requires-illuminate-to-delete-unnecessary-student-data/": {
     "categories": [
       "Security",
@@ -39340,6 +39541,17 @@
     "source": "BleepingComputer",
     "summary": "Germany arrests alleged core Qilin ransomware member after extradition Germany has arrested a Russian national suspected of being a leading member of the Qilin ransomware group following extradition from Japan earlier this month. [...]",
     "title": "Germany arrests alleged core Qilin ransomware member after extradition"
+  },
+  "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-17T17:32:37+00:00",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "summary": "Germany sends Android device alerts to Keenadu malware victims Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
+    "title": "Germany sends Android device alerts to Keenadu malware victims"
   },
   "https://www.bleepingcomputer.com/news/security/germany-warns-of-signal-account-hijacking-targeting-senior-figures/": {
     "categories": [
@@ -41649,6 +41861,17 @@
     "source": "BleepingComputer",
     "summary": "Hackers exploiting critical F5 BIG-IP flaw in attacks, patch now F5 has reclassified a BIG-IP APM denial-of-service (DoS) vulnerability as a critical-severity remote code execution (RCE) flaw, warning that attackers are exploiting it to deploy webshells on unpatched devices. [...\u2026",
     "title": "Hackers exploiting critical F5 BIG-IP flaw in attacks, patch now"
+  },
+  "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-17T14:27:54+00:00",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "summary": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
+    "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks"
   },
   "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-fortinet-fortisiem-vulnerability-in-attacks/": {
     "categories": [
@@ -46019,6 +46242,17 @@
     "summary": "Nefilim and Hive ransomware affiliate gets 70 months in prison A Ukrainian national was sentenced to 70 months in prison for his role in ransomware attacks targeting hospitals, government entities, and high-revenue businesses worldwide between 2018 and 2021. [...]",
     "title": "Nefilim and Hive ransomware affiliate gets 70 months in prison"
   },
+  "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-17T15:01:11+00:00",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "summary": "NemesIIS exploitation: From reconnaissance to ransomware NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential comprom\u2026",
+    "title": "NemesIIS exploitation: From reconnaissance to ransomware"
+  },
   "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/": {
     "categories": [
       "Security"
@@ -49313,6 +49547,17 @@
     "summary": "Phobos ransomware admin pleads guilty to wire fraud conspiracy A Russian national pleaded guilty to a wire fraud conspiracy charge related to his role in administering the Phobos ransomware operation, which breached hundreds of victims worldwide. [...]",
     "title": "Phobos ransomware admin pleads guilty to wire fraud conspiracy"
   },
+  "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-17T16:38:25+00:00",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "summary": "PHP fixes two critical RCE flaws in Apache mod_php The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
+    "title": "PHP fixes two critical RCE flaws in Apache mod_php"
+  },
   "https://www.bleepingcomputer.com/news/security/php-security-updates-fix-18-flaws-including-critical-rce-bugs/": {
     "categories": [
       "Security"
@@ -50485,6 +50730,17 @@
     "source": "BleepingComputer",
     "summary": "RedHook Android malware now uses Wireless ADB for shell access A new version of the RedHook Android malware abuses the Android Wireless Debugging (Wireless ADB) mechanism in a novel way to gain shell-level privileges without requiring a computer connection. [...]",
     "title": "RedHook Android malware now uses Wireless ADB for shell access"
+  },
+  "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-17T19:24:00+00:00",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "summary": "Redis suffers security breach exposing customer database backups Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+    "title": "Redis suffers security breach exposing customer database backups"
   },
   "https://www.bleepingcomputer.com/news/security/reducing-security-operations-complexity-with-wazuh-cloud/": {
     "categories": [
@@ -51952,6 +52208,17 @@
     "source": "BleepingComputer",
     "summary": "SonicWall warns of actively exploited SMA1000 zero-day flaws SonicWall warned customers that threat actors are chaining two new SMA1000 zero-day vulnerabilities in remote code execution attacks. [...]",
     "title": "SonicWall warns of actively exploited SMA1000 zero-day flaws"
+  },
+  "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-18T09:16:32+00:00",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "summary": "SonicWall warns of critical SMA1000 flaw targeted in attacks SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
+    "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks"
   },
   "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-max-severity-ssrf-flaw-in-sma1000-gateways/": {
     "categories": [
@@ -58294,6 +58561,15 @@
     "summary": "Warlock Gang Breaches SmarterTools Via SmarterMail Bugs The ransomware group breached SmarterTools through a vulnerability in the company's own SmarterMail product.",
     "title": "Warlock Gang Breaches SmarterTools Via SmarterMail Bugs"
   },
+  "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one": {
+    "categories": [],
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltea59a46a771e84a6/6b244e6627dc720e2440b7f1/airforce-aire_images-Getty-2268044162.jpg?width=720&quality=80&disable=upscale",
+    "published": "2026-12-17T21:30:07+00:00",
+    "severity": "HIGH",
+    "source": "darkreading",
+    "summary": "What We Missed: Chinese Code Found in Air Force's Platform One In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.",
+    "title": "What We Missed: Chinese Code Found in Air Force's Platform One"
+  },
   "https://www.darkreading.com/application-security/when-appsec-scanners-become-supply-chain-attack-vector": {
     "categories": [],
     "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blte3ee632c446d5f42/6a6a3d1bf118fd682ddbc4c8/supplychain_IncrediVFX_shutterstock.jpg?width=720&quality=80&disable=upscale",
@@ -60692,6 +60968,15 @@
     "source": "darkreading",
     "summary": "6-Year Ransomware Campaign Targets Turkish Homes &amp; SMBs While enterprises breaches make more headlines, smaller incidents tend to be under-reported, if at all, allowing campaigns to last longer with less disruption.",
     "title": "6-Year Ransomware Campaign Targets Turkish Homes &amp; SMBs"
+  },
+  "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall": {
+    "categories": [],
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltd931eebe6de030e9/6b24145e054c81d7676c5f32/Abbott-Sundry_Photography-Getty.jpg?width=720&quality=80&disable=upscale",
+    "published": "2026-12-17T22:35:32+00:00",
+    "severity": "CRITICAL",
+    "source": "darkreading",
+    "summary": "Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
+    "title": "Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall"
   },
   "https://www.darkreading.com/cyberattacks-data-breaches/advanced-security-phishing-tactics": {
     "categories": [],
