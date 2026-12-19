@@ -22550,6 +22550,15 @@
     "summary": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bure\u2026",
     "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure"
   },
+  "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwoo4Wap-jwbcwy1IStNORHtrjfliSjkLrvdKoOZqfdkJCcMMbxAtjht0QEt5aD-3CUw2cKFgQEBGR6_UJ0ECE_K2mygff9o5wnkkaTnDz9jfM7lhGJ2dwfjHj3xP-L7TEESsFHNb7ighp6pICPDj66UMQeHl5hNmIVOgTJzFyHXQi8HUpidty6rS0w0E/s1600/muse-agen.png",
+    "published": "2026-12-19T06:57:04+00:00",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "summary": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram.\n\u2026",
+    "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA"
+  },
   "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh2twyvoA5J5un4Ux9nHdaa2Bgok-JKxSBV-X19OY1_6Z4rxQVCtUH_lJarI6_j2DOW4o89zORemDpGy_8eT93lVuZjSqWy8bLSJqeSJz-s3ikhgjWbMJMS7qbPj_jmTkWi3pjkA8EVakhpDjrUIy5DebSXm_c3zHtjOQOLDl7HLARwO7_IXfvwKCmNlI0/s1600/bitcoin-taproot.jpg",
@@ -22657,6 +22666,15 @@
     "source": "The Hacker News",
     "summary": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting Ma\u2026",
     "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns"
+  },
+  "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1-f8jWAlpgO2yNXevoT48AZpPpg7bi8Ti4mrMpa2JB_amf2oHKqPnXxrIqvlLFe_5DtLWhTMKGJ5BGCsPyjvFcpax21IpFf5Yk4l3sA3ahcu7uo1AGapPjoVDmg2fpi1bg-_sfui7xqVsyje2rGLZv3MW0JdaXWqbVTUXbY116b_J0uJGfjr8wfd4F6c/s1600/linux-tcp%20%281%29.png",
+    "published": "2026-12-19T07:23:54+00:00",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "summary": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday.\n\nThe result s\u2026",
+    "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP"
   },
   "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html": {
     "categories": [],
@@ -22775,6 +22793,15 @@
     "summary": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis.\n\nThe vulnerability in question is CVE-2026-1\u2026",
     "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts"
   },
+  "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj1wku4uNlSdnjq802iR4T3QdaAru5PmduLCEgUYmxhhNXPIV-NMkn_loBn6_eCiBoBNgHJDEpZBBZTE7q80-bb9FnS2lrmR4OWvqwlbsPby4TwSbrDh03uUB20H7Y0nnktCnF0qSkGb1-DKh6rElIK4lEBAsXfrbYjjPQcgRwvPiQ0S_IYrY84h875t1mG/s1600/colab.jpg",
+    "published": "2026-12-18T17:44:35+00:00",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "summary": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardeni\u2026",
+    "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs"
+  },
   "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhduix_BoU74-W3_CAP_JZj6x8gpCgJE_PasM8nMrlWGeyS3Ocuo5QuJZdIO6LWWbAUP-kZI9rWUzBBwQefs8if9RGkKf1mrTCcKTUg403Nisnr5ro7KkqTHLkG1bqiPqGcrpx5St7lwhJ1Qg37Cd16AAOedrK33dMuwM4oIwHO6C_9ZJfXWdQqXQfmuUPf/s1600/cisa.png",
@@ -22783,6 +22810,15 @@
     "source": "The Hacker News",
     "summary": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) ca\u2026",
     "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6C_sZ2CzzYizrj3pXzfsG56pdn_O9BNXwI8LtgFoCEuSK_lqoWII3akszeDsuZ4xD4L_O_Vr5Btw0xpiSPsEbdUhpPXVdpH640En2yV-0dVMKQpSCxkySJ_9G9WHQPygmhU6Y94oTZgBAqpu2S0NN0Ve1yl2NPD0RI5KMTgfpGTyHwQg8QLFosGDH5uzT/s1600/whm.jpg",
+    "published": "2026-12-19T06:49:06+00:00",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "summary": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager\u2026",
+    "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers"
   },
   "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html": {
     "categories": [],
@@ -23080,6 +23116,15 @@
     "source": "The Hacker News",
     "summary": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReape\u2026",
     "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data"
+  },
+  "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgP4onPvPKbVn75Lyv9xAyoRqoyUyKE6xdLH4Lx0iK6JUzKbQPzZ78oueCtxMJ2yvlyy842D908kIuE0rPmD2SLaE4DLKkDtTWvNLGVSG9Z_zhkX5teQq100RGlgnRjejw8CHCTu77ja7PLtURU3ITWdV8_GxLNxsngiyY4NwxPOkm8F5IaO4c0Ijms2-9e/s1600/click.jpg",
+    "published": "2026-12-18T17:45:31+00:00",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "summary": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor cal\u2026",
+    "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks"
   },
   "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html": {
     "categories": [],
@@ -32581,6 +32626,17 @@
     "summary": "Charter confirms data breach after ShinyHunters extortion threat U.S. telecommunications giant Charter Communications has confirmed it suffered a data breach after the ShinyHunters extortion group threatened to leak stolen data unless a ransom is paid. [...]",
     "title": "Charter confirms data breach after ShinyHunters extortion threat"
   },
+  "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-18T15:00:10+00:00",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "summary": "Chatbots Are Your Frontline and Your Biggest Risk AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and conti\u2026",
+    "title": "Chatbots Are Your Frontline and Your Biggest Risk"
+  },
   "https://www.bleepingcomputer.com/news/security/chatgpt-share-links-abused-to-host-fake-outage-pages-to-deliver-malware/": {
     "categories": [
       "Security"
@@ -39282,6 +39338,17 @@
     "source": "BleepingComputer",
     "summary": "French tax authority data breach affects 678,000 individuals The French Ministry of the Economy and Finance has disclosed a data breach after an attacker accessed the General Directorate of Public Finances (DGFiP) systems and stole data belonging to 678,000 individuals. [...]",
     "title": "French tax authority data breach affects 678,000 individuals"
+  },
+  "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-18T21:11:31+00:00",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "summary": "FreshBooks takes accounting platform offline after security threat Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
+    "title": "FreshBooks takes accounting platform offline after security threat"
   },
   "https://www.bleepingcomputer.com/news/security/from-5-attacks-to-botnet-powered-platforms-inside-the-ddos-as-a-service-market/": {
     "categories": [
@@ -50048,6 +50115,17 @@
     "summary": "Police takes down Cryptomixer cryptocurrency mixing service Law enforcement officers from Switzerland and Germany have taken down the Cryptomixer cryptocurrency-mixing service, believed to have helped cybercriminals launder over \u20ac1.3 billion in Bitcoin\u00a0since its launch in 2016. [\u2026",
     "title": "Police takes down Cryptomixer cryptocurrency mixing service"
   },
+  "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-18T20:12:09+00:00",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "summary": "Polish energy giants hit by cyberattacks disrupting gas station sales Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted\u00a0operations and may have compromised data. [...]",
+    "title": "Polish energy giants hit by cyberattacks disrupting gas station sales"
+  },
   "https://www.bleepingcomputer.com/news/security/polymarket-customers-lose-3-million-in-supply-chain-attack/": {
     "categories": [
       "Security",
@@ -50385,6 +50463,18 @@
     "source": "BleepingComputer",
     "summary": "Quantum Route Redirect PhaaS targets Microsoft 365 users worldwide A new phishing automation platform named Quantum Route Redirect is using around\u00a01,000 domains to steal\u00a0Microsoft 365 users' credentials. [...]",
     "title": "Quantum Route Redirect PhaaS targets Microsoft 365 users worldwide"
+  },
+  "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/": {
+    "categories": [
+      "Security",
+      "Healthcare"
+    ],
+    "image": "",
+    "published": "2026-12-18T22:41:27+00:00",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "summary": "Quest Diagnostics breach exposes health data of 2.45 million patients Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
+    "title": "Quest Diagnostics breach exposes health data of 2.45 million patients"
   },
   "https://www.bleepingcomputer.com/news/security/quest-diagnostics-confirms-data-breach-exposed-patient-records/": {
     "categories": [
@@ -51942,6 +52032,17 @@
     "source": "BleepingComputer",
     "summary": "SickKids data breach exposes employee and job applicant info Toronto's Hospital for Sick Children (SickKids) says a cybersecurity incident exposed the personal information of some current and former employees and job applicants, stemming from a flaw in third-party software. Clini\u2026",
     "title": "SickKids data breach exposes employee and job applicant info"
+  },
+  "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-18T19:54:51+00:00",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "summary": "Side-channel attack could leak 1Password vault data to any site A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
+    "title": "Side-channel attack could leak 1Password vault data to any site"
   },
   "https://www.bleepingcomputer.com/news/security/signal-adds-encypted-local-backup-support-to-ios-desktop-apps/": {
     "categories": [
@@ -60343,6 +60444,15 @@
     "summary": "Optimizely Malware Attacks Highlight Third-Party Vendor Risks At least 178 organizations, including several major brands, unwittingly exposed website visitors to hydra-like malware via a third-party platform.",
     "title": "Optimizely Malware Attacks Highlight Third-Party Vendor Risks"
   },
+  "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk": {
+    "categories": [],
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltccae1f4c0bc1f07b/6b243519400993209595ae8a/key_-_vijaya_5712_-_Getty-154366584.jpg?width=720&quality=80&disable=upscale",
+    "published": "2026-12-18T15:00:00+00:00",
+    "severity": "LOW",
+    "source": "darkreading",
+    "summary": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk If your team can't report time to ownership, you need to build that metric.",
+    "title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk"
+  },
   "https://www.darkreading.com/cyber-risk/passing-baton-dark-reading-new-editor-in-chief": {
     "categories": [],
     "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt1af4e2379ab157d1/6acccef948d88f002c998abc/relay-baton-fstop123-Getty-471909139.jpg?width=720&quality=80&disable=upscale",
@@ -61888,6 +61998,15 @@
     "summary": "Senegalese Data Breaches Expose Lack of 'Security Maturity' Green Blood Group steals personal records and biometric data of the West African nation's nearly 20 million residents.",
     "title": "Senegalese Data Breaches Expose Lack of 'Security Maturity'"
   },
+  "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption": {
+    "categories": [],
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf4b910c61c5a9c1b/6b2594d80de2d71fd94755cc/Orlen-tupungato-Getty.jpg?width=720&quality=80&disable=upscale",
+    "published": "2026-12-18T21:36:22+00:00",
+    "severity": "HIGH",
+    "source": "darkreading",
+    "summary": "Hackers Hit 2 Polish Energy Companies, Cause Disruption Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
+    "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption"
+  },
   "https://www.darkreading.com/cyberattacks-data-breaches/hamas-hackers-middle-eastern-diplomats": {
     "categories": [],
     "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt60aa118a62258b6f/693b2e2634e2d68b87652d80/Hamas_logo-Ralf_Liebhold-Alamy.jpg?width=1280&auto=webp&quality=80&disable=upscale",
@@ -62093,6 +62212,15 @@
     "source": "darkreading",
     "summary": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations.",
     "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny"
+  },
+  "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean": {
+    "categories": [],
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt9a32016114c8b41d/6b21b902eae64ab397eb5cea/building-with-LG-logo-Kittyfly-shutterstock.jpg?width=720&quality=80&disable=upscale",
+    "published": "2026-12-17T22:55:02+00:00",
+    "severity": "LOW",
+    "source": "darkreading",
+    "summary": "LG \uc870\uc0ac\ub85c \uc778\ud574 \ud55c\uad6d\uc758 \uc0b0\uc5c5 \uc0ac\uc774\ubc84 \ubc29\uc5b4 \uccb4\uacc4\uac00 \uba74\ubc00\ud788 \uac80\ud1a0\ub418\uace0 \uc788\ub2e4 \ud55c\uad6d\uc758 LG \uacc4\uc5f4\uc0ac\ub97c \uaca8\ub0e5\ud55c \uc138 \uac74\uc758 \uc0ac\uc774\ubc84 \uacf5\uaca9\uc774 \ubc1c\uc0dd\ud574 15\uac1c \ubc30\ud130\ub9ac \uacf5\uc7a5\uc774 \uac00\ub3d9\uc744 \uc911\ub2e8\ud588\uc73c\uba70, \uc774\uc5d0 \ub530\ub77c \uc815\ubd80\uc640 \uc218\uc0ac \ub2f9\uad6d\uc774 \uc218\uc0ac\uc5d0 \ucc29\uc218\ud588\ub2e4.",
+    "title": "LG \uc870\uc0ac\ub85c \uc778\ud574 \ud55c\uad6d\uc758 \uc0b0\uc5c5 \uc0ac\uc774\ubc84 \ubc29\uc5b4 \uccb4\uacc4\uac00 \uba74\ubc00\ud788 \uac80\ud1a0\ub418\uace0 \uc788\ub2e4"
   },
   "https://www.darkreading.com/cyberattacks-data-breaches/liable-ai-agents-escape-hugging-face-breach-questions": {
     "categories": [],
@@ -64008,6 +64136,15 @@
     "source": "darkreading",
     "summary": "Escape Artists: 'Incorrigible' AI Models Resist Rehabilitation The hacking of Hugging Face by a rogue OpenAI agent is significant, but unsurprising \u2014 and preventing the next AI model escape will be difficult, at best.",
     "title": "Escape Artists: 'Incorrigible' AI Models Resist Rehabilitation"
+  },
+  "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support": {
+    "categories": [],
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt6c7a6b84a07d04bc/6b241ed0a26b6ca9368f4b2c/small-business-computer-SaiArLawKa2-shutterstock.jpg?width=720&quality=80&disable=upscale",
+    "published": "2026-12-18T14:00:00+00:00",
+    "severity": "LOW",
+    "source": "darkreading",
+    "summary": "Amid Increasing Attacks, Small Businesses Need More Government Support The G7 Working Group on Cybersecurity says attacks on small and midsize enterprises (SMEs) put supply chains and the great economy at risk.",
+    "title": "Amid Increasing Attacks, Small Businesses Need More Government Support"
   },
   "https://www.darkreading.com/cybersecurity-operations/india-app-mandate-surveillance-concerns": {
     "categories": [],
@@ -66252,6 +66389,15 @@
     "source": "darkreading",
     "summary": "Anthropic Finds Ingredients for Future AI Worms Anthropic's latest study combined IoT and network tests to explore AI self-replication, which researchers said would be &quot;challenging&quot; to shut down.",
     "title": "Anthropic Finds Ingredients for Future AI Worms"
+  },
+  "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack": {
+    "categories": [],
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf5004f9252f1e292/6b256e54f200c919803a77de/peeking_over_the_edge_of_a_cliff-DNY59-GettyImages-158759380.jpg?width=720&quality=80&disable=upscale",
+    "published": "2026-12-18T18:38:26+00:00",
+    "severity": "MEDIUM",
+    "source": "darkreading",
+    "summary": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog.",
+    "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack"
   },
   "https://www.darkreading.com/perimeter/new-custody-framework-constrains-ai-agents-inside-network": {
     "categories": [],
