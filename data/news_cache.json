@@ -37962,6 +37962,17 @@
     "summary": "Fake enterprise VPN sites used to steal company credentials A threat actor tracked as Storm-2561 is distributing fake\u00a0enterprise VPN clients from Ivanti, Cisco, and Fortinet to steal VPN credentials from unsuspecting users. [...]",
     "title": "Fake enterprise VPN sites used to steal company credentials"
   },
+  "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-19T15:26:32+00:00",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "summary": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthro\u2026",
+    "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware"
+  },
   "https://www.bleepingcomputer.com/news/security/fake-google-security-site-uses-pwa-app-to-steal-credentials-mfa-codes/": {
     "categories": [
       "Security"
@@ -44049,6 +44060,18 @@
     "source": "BleepingComputer",
     "summary": "Kodak confirms data breach claimed by ShinyHunters extortion gang Kodak has confirmed that it's working with external cybersecurity experts to investigate a security breach after hackers gained access to some of the company's data. [...]",
     "title": "Kodak confirms data breach claimed by ShinyHunters extortion gang"
+  },
+  "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/": {
+    "categories": [
+      "Security",
+      "Gaming"
+    ],
+    "image": "",
+    "published": "2026-12-19T15:17:34+00:00",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "summary": "Konami breach impacts up to 2.24 million accounts dating back to 2003 Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
+    "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003"
   },
   "https://www.bleepingcomputer.com/news/security/kongtuke-hackers-now-use-microsoft-teams-for-corporate-breaches/": {
     "categories": [
