@@ -22208,6 +22208,15 @@
     "summary": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the a\u2026",
     "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data"
   },
+  "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgT11upDYYjwq5jq7hNk_ZCwH7PVAbsuaJ2hxw-BktLunoqggm1iPu6I-wFECfvo3As0IcnqnFfhyRTwfZjOE1pVwk62dbwBUmpSRx7Jy6KMF8jqzV8EPUB7tW4pX1rXEkCjIXwjcoL2ESrWjCnPznSd6A5apgCzrVhqpIzokCxwru8q5F3J-DzwXKva4nl/s1600/gpt-6.2.jpg",
+    "published": "2026-12-22T12:01:04+00:00",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "summary": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model.\n\nAn\u2026",
+    "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities"
+  },
   "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg7px50tsNerWBUgmLDiw8AP4DtPWXFoeoYqtSe50GO7I7pmrlV5vC5NXyf63OLq4aXX1O9jjzV5hcTw-ID6L7xAfJRijOQAQfEscd0NUL8ZSaeu_Gl3CLS36kMQz21ju8ewE8DBy0-AyCiOjyTNyToPfiWX4AjtsIwEnnBZcHmQY3nh5EOhYnK3bvlG3U/s1600/claude-ai.png",
@@ -22261,6 +22270,15 @@
     "source": "The Hacker News",
     "summary": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS.\n\nThe iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved S\u2026",
     "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses"
+  },
+  "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivro-GN6bBa8IC_4mRriJpWJGjAzvD_H59VAju2-eOJtjpRiTU9OBS4EdhxbCr0ZFdG4Vp5HdqQDOC9mTZKtjQ45ZPb44E0sgGld-YHkK_xwgY-4OFa-j8E6XQeu5_LybAbNBbeZUOtoEmSO_PtTG35vtGThqpsxUJqakvdN9Ck5VC8UXukWO7f1sun2Oa/s1600/apple-iphone.jpg",
+    "published": "2026-12-22T02:39:40+00:00",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "summary": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks.\n\nThe vulnerability, tracked as CVE-2026-145\u2026",
+    "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks"
   },
   "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html": {
     "categories": [],
@@ -22396,6 +22414,15 @@
     "source": "The Hacker News",
     "summary": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products.\n\n\"As part of our commitment to\u2026",
     "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass"
+  },
+  "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVToHsiF5fqHzUwWqm9qkXI7-5BjpvM8g0Bk1DUHMULhE2s3aXz2ndr0aGc71BuJRKn1mgWqOyasT0le3wG47iOdgDwccCC9Iiq8KX6eklJIRr83IGY2Fe76Ms0d_Y8nTYnq5kOIZPvj5K0qdlzJW8iNKiD4Fzn6h8HeBHPYmaTo5UnuDwHsFhyphenhyphenr0dQD-I/s1600/click-down.jpg",
+    "published": "2026-12-22T02:26:28+00:00",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "summary": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets.\n\n\"As a precautionary measure, w\u2026",
+    "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants"
   },
   "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html": {
     "categories": [],
@@ -23000,6 +23027,15 @@
     "summary": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that ne\u2026",
     "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login"
   },
+  "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPD4tmTaKxjqo0k9Bs1qsvnZ3KwNogv_NjET0N-ArjmlHTxExFoPkqa8SuZMdD1foI0TMaaZMBPxdlrRHRKB8p7Dl0SJNmVR-TLz3ZM4evfg7eSM2_-Kdu-GmtN1MXoDP8Hua4c1TBFsv6EjRz5F1Xw1UfYNf1T1tvdLzpxnG99nxqPYyc-iNCiGg_rII/s1600/ivanti-down.jpg",
+    "published": "2026-12-21T18:53:31+00:00",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "summary": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365 Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said i\u2026",
+    "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365"
+  },
   "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhB0c1n3jza7Gj12G5r3LvSPBre5oa2CVFKTGzkEe7tDQuS7UsL5MNZgBqtm8NO4sOHS2X7QEF-Qm7SxsLS3rnVnHaMKzKS48C5kWrVzbWetJiVyBmlIFJayWiK_VeaZphL7jfJ7UOKjRq3yg3WCiSqNaO8SZpqlAQZx9je-q9eD2BvfVhroKo8i7t3DB3o/s1600/leger.png",
@@ -23053,6 +23089,15 @@
     "source": "The Hacker News",
     "summary": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infe\u2026",
     "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory"
+  },
+  "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0MEfBnWNIrrsV-37K-tak5zNSqgFcjuZDkrhgMDNXdJOuPWqxh3RlvP9KiJPPzam5OK-jobUdFuISO8OUhQfRqG1oZavkslNFBU34AZrAhOWb2_ooyhRmas9GXGUCqR-QHrESris9iFI7FPEDv3659mwgKtz9IuShC1eoldxh7vL32Yrgno4HUWm45Dgc/s1600/ivanti-hacks.jpg",
+    "published": "2026-12-22T02:28:11+00:00",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "summary": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenant\u2026",
+    "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign"
   },
   "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html": {
     "categories": [],
@@ -23216,6 +23261,15 @@
     "summary": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent mo\u2026",
     "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing"
   },
+  "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQZyn-hu0frkBBpl6flDjh0MDOykIeAa2U78HtYsy2HfGh6Ciw8UHhOChwPIQmktVhji8T4MUo3ZkxQYtzlzxE6nztLlVFeB-5Q0Vls3SIc-L1vcLh3iBolL676Z8YjoFDIiUTdrRMzvOfuZ4xBD3CWcBkD8LVaLKmhUKzveaYrie9y_b_3_e-kwLN3wo/s1600/openwrt-hack.jpg",
+    "published": "2026-12-22T08:51:20+00:00",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "summary": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said.\n\nThe flaw\u2026",
+    "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access"
+  },
   "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj48H28WYrEKBb0bxDdo8zArSZx7yHVix4G8d-r8dIOc-fYXVt37XAbpxfuuH3v9rvMV4rq3_Jeg9hrnWfHT_qpgNAN_h30pDSFLOwnlFeOEgOwMmcdb_bd5Jn2v9UO_BKtOlFC7WD3sNLSqxiTn4_FIrTx-up2zNumkcFt0w_apJtQS1SlorHifmHEBFIk/s1600/paloalto-net.jpg",
@@ -23297,6 +23351,15 @@
     "summary": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it.\n\nThe ne\u2026",
     "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More"
   },
+  "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiNp3sEwmBKpzBsJSUoqhg7r7hK_1eISliKrrgHmd0AiduocahpVZgMy-rjRiYpQ0LtRqUjEa6yAUAj0GtJ7zjr3YmPAx5KysB9iZly7tu8B7BGQMLTpRjp-adkHcsMB1O99WQFH1vYLmz83mvHDTpfyyQECxl3hIUkaBeFVSbC9CiP3Vb6RV2R_aByyOg/s1600/rcs.jpg",
+    "published": "2026-12-21T18:09:44+00:00",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "summary": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabri\u2026",
+    "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages"
+  },
   "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjEIDqDM_F-ixzp2nhqoBKHKpT8rg5ZQKWtKlPoswDRnKRHj-TX4RC8sWSjQwSSowonNJ6M_G8hqFAxLxjrA2tQXC8-SJjEM7whzfT5GJSYGganDy7yX_KB6rg4GA6ccn1YFq1G2V-06rebTE3_aZZ0ky64GzP0aTXsW7z44nzTFER5xNGfTEDlMS0eZ8Y/s1600/gvisor.jpg",
@@ -23342,6 +23405,15 @@
     "summary": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months befo\u2026",
     "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit"
   },
+  "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiCMXVPKY25uI2p5ASZTF2LrYI758sOKRWycLs3Y5ziHfkmINKDhCRk4eKkX2kg2GGr-p7odZMPXNYIuS4M4tUJa6OMTvGHDjY9q2OZDQOrUygJgPPcZBfJQOic22VP2VCnsovn16C_-gM2taUvup_hqvsFECWGpzZb7O7uAerMza5qGVAYcDeLAthsAXI/s1600/hackersss.jpg",
+    "published": "2026-12-21T18:33:29+00:00",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "summary": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group\u2026",
+    "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member"
+  },
   "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcqHX1P09VevLqWKIONCkdJwc3Bf-TqlEAvOkLlFQdi4EFg1ql9nEZcKtoTwSrrMLO5rVRVE2Buu9GX7DzxIW9C7HHpIOyFn3PsUMwX_zKtzAR6KrSQ54M5ov1j-pr8iw0W_Q-q3Pb6Sd7sOCddc7q59se5NLFki-IN0Pn5k4QvgsopVyLFgSK3zPqt-x1/s1600/sonicwall-flaws.png",
@@ -23377,6 +23449,15 @@
     "source": "The Hacker News",
     "summary": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru.\n\nIt's assessed \u2026",
     "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors"
+  },
+  "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1bqJZ-7-FIb9gACgdCcFe3bmr7vyI1WWu9IJzrTQ19PsDBJX_jQLuh0nSm9xbLbh7hrwjLkwUFh4mWckQAudlhpq8jvwttj9AsJDQ-DFerNvVVhP0WJkreMGszlPmun92GKRZhiyu4CYY1yIjEDwzerJurVP7wrsrjyvZqdYfw35wu_F_94WfsEXjBHgB/s1600/trle.jpg",
+    "published": "2026-12-21T17:56:57+00:00",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "summary": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint.\n\nThe activity\u2026",
+    "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks"
   },
   "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html": {
     "categories": [],
@@ -23468,6 +23549,15 @@
     "summary": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17 The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release.\n\nThe security release, per the PHP Foundation, is scheduled for Dece\u2026",
     "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17"
   },
+  "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRct8hniNpVqVPJdZAJ9zTLJF66Tjw58rnBDom-IRm5rDQOpN-_kWIwX0HWpfF_nA27jrwAU_uP32hdLvCJvzpm-bNmKNJrxaQTI6s8vpgS8NWnlOi_bqwdtsG2WRitVTERIofP7BzSDVpdv_XXVzKugOT1zAkOGFXOI09tCLafJXP7SL9X5SZy5jq3fM/s1600/monk.jpg",
+    "published": "2026-12-22T12:00:00+00:00",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "summary": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview\u2014a domain-specific large language model devel\u2026",
+    "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym"
+  },
   "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWVvLpsfydgORklRIRCpnn7a-kpcia3-9Gj4gYqiQMeBAfnQLwiweNjPWG7-4KQJIH1AUbbhzeG80umPBHb05hZUgO7c5wjDadlc1SL2zLbP5Ul0jaSuPn25dvzd0i_aWosv-Z2nUT5e2xALVY4gyRab_kPTl9xtDja57yWQOULtjJtDEAot6yf3jW61A/s1600/linux-tcp-flaws.jpg",
@@ -23494,6 +23584,15 @@
     "source": "The Hacker News",
     "summary": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and \u2026",
     "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs"
+  },
+  "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAy5DeQqGUOpGrIfrjJwrxb4OpjmB_Pmg6owL2svsmgjt6Noh7_n2p0memcwgV4WU5P61mxDdw8nrNF2e5xRhO07hnOIMkL13PYHt9kDd5dXRs1lP8bVpWZmwFImc35BobT7KAlQIS5EjlJtVkFibL0wD_qAh7M34Au04XG77MsRxO7m-CyE1K5cmqxlmo/s1600/shine.jpg",
+    "published": "2026-12-22T07:33:08+00:00",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "summary": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group.\n\nThe indictment, originally r\u2026",
+    "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies"
   },
   "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html": {
     "categories": [],
@@ -30530,6 +30629,18 @@
     "summary": "AI platforms can be abused for stealthy malware communication AI assistants like Grok and Microsoft Copilot with web browsing and URL-fetching capabilities can be abused to intermediate command-and-control (C2) activity. [...]",
     "title": "AI platforms can be abused for stealthy malware communication"
   },
+  "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/": {
+    "categories": [
+      "Security",
+      "Artificial Intelligence"
+    ],
+    "image": "",
+    "published": "2026-12-21T19:02:59+00:00",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "summary": "AI-powered ARTEX attacks target US chipmakers, federal agencies An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]",
+    "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies"
+  },
   "https://www.bleepingcomputer.com/news/security/ai-powered-attack-exploited-papercut-flaws-to-hack-395-organizations/": {
     "categories": [
       "Security",
@@ -31253,6 +31364,17 @@
     "summary": "Apple patches CoreGraphics zero-day flaw exploited in attacks Apple released security updates to fix a zero-day vulnerability exploited in \"extremely sophisticated\" targeted attacks on iOS devices. [...]",
     "title": "Apple patches CoreGraphics zero-day flaw exploited in attacks"
   },
+  "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-22T10:05:05+00:00",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "summary": "Apple patches MobileBackup zero-day flaw exploited in attacks Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
+    "title": "Apple patches MobileBackup zero-day flaw exploited in attacks"
+  },
   "https://www.bleepingcomputer.com/news/security/apple-pushes-first-background-security-improvements-update-to-fix-webkit-flaw/": {
     "categories": [
       "Security",
@@ -31319,6 +31441,17 @@
     "source": "BleepingComputer",
     "summary": "Arch Linux disables AUR package adoption to stop malware flood The Arch Linux project has temporarily disabled adoption of Arch User Repository (AUR) packages after a surge in malicious takeovers of existing packages. [...]",
     "title": "Arch Linux disables AUR package adoption to stop malware flood"
+  },
+  "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-22T12:17:34+00:00",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "summary": "Archetyp dark web marketplace admin gets nine years in prison The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
+    "title": "Archetyp dark web marketplace admin gets nine years in prison"
   },
   "https://www.bleepingcomputer.com/news/security/are-copilot-prompt-injection-flaws-vulnerabilities-or-ai-limits/": {
     "categories": [
@@ -35089,6 +35222,17 @@
     "source": "BleepingComputer",
     "summary": "Coinbase data breach exposes customer KYC verification information Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification infor\u2026",
     "title": "Coinbase data breach exposes customer KYC verification information"
+  },
+  "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-21T15:26:55+00:00",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "summary": "Coinbase discloses vendor data breach exposing KYC verification info Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification inf\u2026",
+    "title": "Coinbase discloses vendor data breach exposing KYC verification info"
   },
   "https://www.bleepingcomputer.com/news/security/coldcard-security-audit-phishing-attack-installs-remote-access-tool/": {
     "categories": [
@@ -43727,6 +43871,17 @@
     "summary": "Ivanti patches two more Connect Secure zero-days chained in attacks Ivanti released security updates to patch two more Connect Secure (ICS) remote access gateway flaws that have been chained in zero-day attacks since at least October 1. [...]",
     "title": "Ivanti patches two more Connect Secure zero-days chained in attacks"
   },
+  "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-22T11:11:31+00:00",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "summary": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
+    "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack"
+  },
   "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-connect-secure-zero-day-exploited-in-attacks/": {
     "categories": [
       "Security"
@@ -48930,6 +49085,17 @@
     "source": "BleepingComputer",
     "summary": "OpenAI models used Artifactory zero-days to escape to the internet JFrog has confirmed that OpenAI models exploited zero-day vulnerabilities in self-hosted Artifactory servers to help escape an isolated testing environment and gain access to the internet before attacking Hugging \u2026",
     "title": "OpenAI models used Artifactory zero-days to escape to the internet"
+  },
+  "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-21T21:02:55+00:00",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "summary": "OpenAI pauses experimental AI model after agents plan wedding, go off-task OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group \u2026",
+    "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task"
   },
   "https://www.bleepingcomputer.com/news/security/openai-releases-chatgpt-56-cyber-but-its-only-for-approved-users/": {
     "categories": [
@@ -55003,6 +55169,17 @@
     "summary": "US charges Russian for infecting 80,000 freelancers with malware A California federal grand jury has indicted a Russian national for his role in a phishing campaign that infected thousands of freelancers with TVRAT and DarkVNC malware. [...]",
     "title": "US charges Russian for infecting 80,000 freelancers with malware"
   },
+  "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-22T09:01:11+00:00",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "summary": "US charges ShinyHunters members with operating BreachForums hacker forum The US\u00a0Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
+    "title": "US charges ShinyHunters members with operating BreachForums hacker forum"
+  },
   "https://www.bleepingcomputer.com/news/security/us-charges-suspected-dream-market-admin-arrested-in-germany/": {
     "categories": [
       "Security"
@@ -56912,6 +57089,17 @@
     "source": "BleepingComputer",
     "summary": "Yanluowang ransomware access broker gets 81 months in prison A Russian national was sentenced to nearly 7 years in prison after pleading guilty to acting as an initial access broker (IAB) for Yanluowang ransomware attacks. [...]",
     "title": "Yanluowang ransomware access broker gets 81 months in prison"
+  },
+  "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-21T23:00:16+00:00",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "summary": "Yazio data breach exposes personal data of 26.5 million users Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
+    "title": "Yazio data breach exposes personal data of 26.5 million users"
   },
   "https://www.bleepingcomputer.com/news/security/year-end-approaches-how-to-maximize-your-cyber-spend/": {
     "categories": [
@@ -61225,6 +61413,15 @@
     "summary": "Threat Actor Generates 1M Personalized Fraud Emails in 3 Days Cybercriminals behind malicious email campaigns no longer have to compromise volume for credibility, or vice versa, thanks to AI.",
     "title": "Threat Actor Generates 1M Personalized Fraud Emails in 3 Days"
   },
+  "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews": {
+    "categories": [],
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt84c9d0504551be17/6b299f0b01ac54fcad145e96/fakeinterview-Witthaya_Prasongsin-Getty-2254753754.jpg?width=720&quality=80&disable=upscale",
+    "published": "2026-12-21T21:48:37+00:00",
+    "severity": "MEDIUM",
+    "source": "darkreading",
+    "summary": "1Password Breach Illustrates the Dangers of Fake Interviews A phony &quot;live coding challenge&quot; posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
+    "title": "1Password Breach Illustrates the Dangers of Fake Interviews"
+  },
   "https://www.darkreading.com/cyberattacks-data-breaches/3-cyber-threats-defined-summer-2026": {
     "categories": [],
     "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltcaceb4dbae83cc73/6ab2a824f707d014a4ded803/GettyImages-2212090355.jpg?width=720&quality=80&disable=upscale",
@@ -63428,6 +63625,15 @@
     "source": "darkreading",
     "summary": "What Will Make AI BOMs Real? A brief overview of the forces at play that will get more organizations on board with creating and consuming AI bill of materials (BOMs).",
     "title": "What Will Make AI BOMs Real?"
+  },
+  "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement": {
+    "categories": [],
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt0708e08cf8273efe/6a6b94fd5c63704e75106890/trust-puzzle-yusnizam-getty-1409309926.jpg?width=720&quality=80&disable=upscale",
+    "published": "2026-12-21T23:18:38+00:00",
+    "severity": "HIGH",
+    "source": "darkreading",
+    "summary": "AI Auditors Are Training Up to Find Proof of Governance In Action A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace; it's being followed and enforced.",
+    "title": "AI Auditors Are Training Up to Find Proof of Governance In Action"
   },
   "https://www.darkreading.com/cybersecurity-careers/ai-reshapes-soc-career-ladder": {
     "categories": [],
@@ -66535,6 +66741,15 @@
     "source": "darkreading",
     "summary": "'Landfall' Malware Targeted Samsung Galaxy Users The tool let its operators secretly record conversations, track device locations, capture photos, collect contacts, and perform other surveillance on compromised devices.",
     "title": "'Landfall' Malware Targeted Samsung Galaxy Users"
+  },
+  "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains": {
+    "categories": [],
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blteb9b20cf443283ad/6b29855c7f74f904b97ed25c/pigbutchring-celiaosk-Getty-1419425635.jpg?width=720&quality=80&disable=upscale",
+    "published": "2026-12-21T19:31:58+00:00",
+    "severity": "MEDIUM",
+    "source": "darkreading",
+    "summary": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims.",
+    "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains"
   },
   "https://www.darkreading.com/mobile-security/predator-spyware-sample-vendor-controlled-c2": {
     "categories": [],
