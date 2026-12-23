@@ -22163,6 +22163,15 @@
     "summary": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party \u2026",
     "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories"
   },
+  "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjGvqn6S_IkpV5t-PU3-D4jnqFEr7rWpPTO4Mv-cmlQikqf6Gq2AMEZ1LMuwTBL4dhHlC7bU_I77tG0eBl-NeBdDFmtSgOdvcz8l0_2QKmSOiAFtSkrU3g9DWOWCeZITVbbTkiltmd8Do2nkZiUVel1Jw9F7a7hDc6nOoQixPDYaWp98LdP63euPhNNhVo/s1600/linux-kernel.jpg",
+    "published": "2026-12-23T12:16:48+00:00",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "summary": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined.\n\nAmong them is a 14-year-old flaw in the TUN network driver th\u2026",
+    "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability"
+  },
   "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjsKZXZf1fBFdpwOjOmxFOto4WQ2oR_dMCxfX7A4q2E8F718AOsm-afRDHWZIDVlYKrFBsGtwDsYe7UUtfOHxF5VhaFxkKq4XlRwBIudqUeESVOOIL_y9DVp8wLcUDX-opYZczM_dAMGnHZsqLKVqm2X4WomHof2gks_3Isn557fZYrZCScVDDXjYsphHM/s1600/pypi.png",
@@ -22532,6 +22541,15 @@
     "summary": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected inst\u2026",
     "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution"
   },
+  "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKSCynIuNbXm-43phJhhIp1x-kJKrVoGSNt_cBiygzxv_7lkYzNb973NSjSIv6HBkVp0A03EjYpmtiGQmeyyBoMALYS4nttM1XGqFHudwQACBZfXQEfxN9AIrVfCT5Wv5h-Y8Oa1p4vgDsK8Ee8The2CFaTg97P98VB3xEAxUMPKGmoDyDgAzNbJolW2I/s1600/dnssec.jpg",
+    "published": "2026-12-23T12:56:04+00:00",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "summary": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authent\u2026",
+    "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers"
+  },
   "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPzdvVOdLgMkzNrI24pZZ6afE1wDuq7x4HyWxygGBJtS4GcL6Bb3z1RtvDdrFyfRRLbCUh4SveQeZ6Q8bF06-AS9PrKpLRZtaOe0d3E5xuqkuVhu6dEzxMwHSOkDD4C3L8MjBbqzTqaERg5AFdh7ZZYRZowJGMEvxVuQvG5OQibyW3W0I-ROJ5CCU1btc/s1600/docker-api.jpg",
@@ -22748,6 +22766,15 @@
     "summary": "Google to Let Users Stop AI Training on Their Data Without Losing Search History Google on Monday said it's introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI) mode\u2026",
     "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History"
   },
+  "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYsnUafazldnm0KvACdYa1j1dkDtOmE7EguDRizQUmBKF4P2r0DjapJt5TB7rGNJuAjN-doRBrBfqETVXq-xqOHAX6A1oXjhYut83Veoa3IND-VVjbKM3SF7QJ2uFZVKwL-YjwgsQ6M1mnG11ydemCZUgDh0dPdv1TQRsaDpPEdsrD6yEhFAZStN5a-UM/s1600/www.jpg",
+    "published": "2026-12-22T17:42:41+00:00",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "summary": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its sto\u2026",
+    "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes"
+  },
   "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBx2riH7NtiWVyKpZ6lKD-szk9ArDQyTRrCSPzJP2CpwGj0XXrjDioUzXrLiQr2cY4jLuZ7R8ZREAIn3HMg1BWz9ggCLvGoZO6I5qecA8hSkUTDQ1ldYTM82ZKhXgWFymF21AWRfYA4gzxY1Lqg8N0r5Hi1jxXDqbZOMYXRqBhgVKjUDPtR73j5Z5P7J0W/s1600/payment.jpg",
@@ -22757,6 +22784,15 @@
     "summary": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN).\n\n\"It serves malicious JavaScript from the genuin\u2026",
     "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers"
   },
+  "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxNEFx_R0C6NrZVnE5WfG7yJeik4EietbMimnVF5W5cJpOsq_d8KizsxGVZeXy4U-8mKro52aEfVOE5RFtls_qh9vRQ6GO9CZswY44VOhyQup8Som50k3DnQT9ugaF1H5tCt9p_ZwjCGeVMAX0AQUlaFvmmT5Zp2Y5yf8TlXFux4Pr27qjhdfIQHQgENj5/s1600/python-code.jpg",
+    "published": "2026-12-22T14:53:38+00:00",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "summary": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.&nbsp;\n\nAccording to reports fr\u2026",
+    "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials"
+  },
   "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0Cj8SE-sjfhYYrAFk7M_C2UdvXFNRAUzcHcDTB0fSjUdUiMFQqTO0Itz1ZniRESQV2xq50m-dBawmTR263eNmLyNO6XNL7nsRsofYxBHLgrTXlSMNAjUdNNZ88VgM90J1WdtamWql9JcUA6N_O9QEH_bMDOyfDL6ctlAzsswWGr2jRs9gkkhF8X9OPsDs/s1600/iis2bleed-hack.jpg",
@@ -22765,6 +22801,15 @@
     "source": "The Hacker News",
     "summary": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian.\n\nThe threat intelligence firm said it detected activit\u2026",
     "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers"
+  },
+  "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVun_beq5IZAYU_P78Bku1Us-xrBv17HsAPif8v_BQN1rHLAUcpY-QJVrPYQv5zsHqbPN-bs0IDlSbyheKCHR1vdAHE3bQ-VpdMl6dIoynj-ozMPSsFGXw4J__l55GLTKtwRuFxbXnRukwSYm3OsJ8VeFcg0LN1sG1BYfzCAPXCNXTPkXLuGeu7eTBPZ0/s1600/ivanti-ms.jpg",
+    "published": "2026-12-23T08:06:55+00:00",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "summary": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed \u2026",
+    "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created"
   },
   "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html": {
     "categories": [],
@@ -22792,6 +22837,15 @@
     "source": "The Hacker News",
     "summary": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident.\n\nFiles cop\u2026",
     "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools"
+  },
+  "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtjMgB804LMD9LuSIROkCFxhZGRnpEpfcoT_hcxV4OxoHV3TS3-VT3tzOBpNFTLuXN3Ae9eSnoBsf9FZinijGidlQIr7SvsdO8gGtXW2dZy-Id5pLRfzvODnt-jiRjFMuusfPQUR4fG_ey_H2jdGA2U3ueYpZWqbEhy6J79QMXSsFzTpsvRpJ4c5HcsCpr/s1600/news-iphone.jpg",
+    "published": "2026-12-23T11:41:17+00:00",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "summary": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains.\n\nThis includes the websi\u2026",
+    "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets"
   },
   "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html": {
     "categories": [],
@@ -23144,6 +23198,15 @@
     "summary": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microso\u2026",
     "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access"
   },
+  "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghmN49fukzWREvUnvYyMl2mIPJu_3KO8z61cKYbhelW8_l4NX3aoeg-Q60WKj0I_BDVbY0NBewfi3HY7LfT6EVNp2tKn1tsONBPzEdg_LgY6SH03jWns_m_6NwZ89O-zFd9EMzWUHKVpDw4Y2VQa3kCKo5RnTjjWSvwkY6wsorN2IyYI7CC6eyUCXFlLlM/s1600/ms365-deamon.jpg",
+    "published": "2026-12-22T17:31:20+00:00",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "summary": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts eve\u2026",
+    "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA"
+  },
   "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgIy3g4zppZ3WIYfHDNKS02uZ2poooY4pYG7z4FRq3GuPJTgwJor7OaS7M25JocxJElM_tx3PXstNtdF_q9toRWkooSr8nGnAAEbPitu7IBvG138-LO6ZzrU_0G3Qv3oeO_p9vCN_FduAfHkWM7WEXt2sLdwbC3Owb-7GOKD46flamu6v7lyd4steeE2b7e/s1600/4SHELL.jpg",
@@ -23351,6 +23414,15 @@
     "summary": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it.\n\nThe ne\u2026",
     "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More"
   },
+  "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwu9JBtJ4Zy24fZbnYtgzJjOPoUXvEjB72KAFKGaYOm2EtXFyxYXH2QJ39-_4wSjsFICl7NrRAJz0oXR8qBYc233EeXTOZmXL_lSxMEEl45LBqfCMMgcjXtX49OpUekrjff-_CNsD7Zq9gGhU2GdszlCVwSWYr-OwXlE9vRYDxRtBDU-P1mUsWbnLPpOQ/s1600/redis-hack.jpg",
+    "published": "2026-12-23T12:09:21+00:00",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "summary": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday.\n\nIt has restricted the access it found, is still s\u2026",
+    "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach"
+  },
   "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiNp3sEwmBKpzBsJSUoqhg7r7hK_1eISliKrrgHmd0AiduocahpVZgMy-rjRiYpQ0LtRqUjEa6yAUAj0GtJ7zjr3YmPAx5KysB9iZly7tu8B7BGQMLTpRjp-adkHcsMB1O99WQFH1vYLmz83mvHDTpfyyQECxl3hIUkaBeFVSbC9CiP3Vb6RV2R_aByyOg/s1600/rcs.jpg",
@@ -23386,6 +23458,15 @@
     "source": "The Hacker News",
     "summary": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus.\n\nThe activity,\u2026",
     "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign"
+  },
+  "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9BYLKcoVpejTNfxdyqTT0AvgH-HdJC_5lS5ovRqLran5O-mUfHlcgdN47BL6fZ1wAGQKzg8ldHT2nmlQqpOQqlTxGGV4_PSlNa3At9Yhya2ZAQXUmF32snkseGbI02pJaA8z_3m7tVHbbkqnBy7QEUz3y6Nv8SX6omlPekafj8LdKeCuoV7fvOY-3Pps/s1600/scylladb.jpg",
+    "published": "2026-12-23T10:00:46+00:00",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "summary": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSe\u2026",
+    "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins"
   },
   "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html": {
     "categories": [],
@@ -23612,6 +23693,15 @@
     "summary": "\u26a1 Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper\u2026",
     "title": "\u26a1 Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More"
   },
+  "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi41Fie7giF0gQcCBsD6SHEX8JINQtaXBKyC_u3eSP5RnhttKzW4PXKJy21t3cFTjAaG-y9iXNksx6AM9fSodHXGYQPiWwVc14c63HxPfzRtOkNkivuDz-OQIMmpsND7_De2dTb5IYeyPfbIrCpmP_21EU-KZkawQsBiyf9A2Nm8-qmHe2caFs8ufwUtOc/s1600/whatsapp-post-quantum.jpg",
+    "published": "2026-12-23T08:21:46+00:00",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "summary": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday.\n\nThe upgrade pairs the existi\u2026",
+    "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats"
+  },
   "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgaYvApiNWZUFStiFnXfcnsLF_HMnfdj37RWGpN2GebqGyQS7zdMYAXCvs1Zgf3nP6Qz1i3JsW_1cCdormMFtLGC9r_oECQgC8KEi_dBeqHIuyuK6WL6AoYAUuxYvRpMKtHJxO67o-cFVooCgMK7Aowzhp0MBuNW9xIN0ghH3jsVT6mvWh5IZv_bM0KjpVm/s1600/whatsapp-scam.png",
@@ -23638,6 +23728,15 @@
     "source": "The Hacker News",
     "summary": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027 AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven\u2019t seen in thirty years in the industry. While this is a big area of concern, it i\u2026",
     "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027"
+  },
+  "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEilWZ4CEAbwqWIDP9-nDiH-Bf7uYMVEDbdOIpWHH1GfcC6VasTpMEPuhhynQDUnYhr143eBoAVOx1fLm1ihUieqkQn8uycULOcIyDWNIcTSubJmuF05iiDadtn-uK7Ys7-syOD-eNxMUqPEAx6d9iPK1skxl70X6Ly5cei09Af_Fh2wXWzJP-RZakpPZcs/s1600/spe.jpg",
+    "published": "2026-12-23T11:43:04+00:00",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "summary": "Why Helpdesk Verification Has to Work Both Ways A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could they open Quick \u2026",
+    "title": "Why Helpdesk Verification Has to Work Both Ways"
   },
   "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html": {
     "categories": [],
@@ -25364,6 +25463,18 @@
     "source": "BleepingComputer",
     "summary": "EU court adviser says banks must immediately refund phishing victims Athanasios Rantos, the Advocate General of the Court of Justice of the EU (CJEU), has issued a formal opinion suggesting that banks must immediately refund account holders affected by unauthorized transactions, \u2026",
     "title": "EU court adviser says banks must immediately refund phishing victims"
+  },
+  "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/": {
+    "categories": [
+      "Legal",
+      "Artificial Intelligence"
+    ],
+    "image": "",
+    "published": "2026-12-22T18:50:58+00:00",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "summary": "German police investigate teen behind AI-built Prime Market drug platform German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
+    "title": "German police investigate teen behind AI-built Prime Market drug platform"
   },
   "https://www.bleepingcomputer.com/news/legal/gm-agrees-to-1275m-california-settlement-over-sale-of-drivers-data/": {
     "categories": [
@@ -39782,6 +39893,17 @@
     "summary": "Funnel Builder WordPress plugin bug exploited to steal credit cards A critical vulnerability in the Funnel Builder plugin for WordPress is being actively exploited to inject malicious JavaScript snippets into WooCommerce checkout pages. [...]",
     "title": "Funnel Builder WordPress plugin bug exploited to steal credit cards"
   },
+  "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-23T13:54:39+00:00",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "summary": "Game marketplace itch.io discloses data breach affecting early users Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
+    "title": "Game marketplace itch.io discloses data breach affecting early users"
+  },
   "https://www.bleepingcomputer.com/news/security/gemini-ai-agents-repeatedly-bypassed-safeguards-to-attack-real-website/": {
     "categories": [
       "Security"
@@ -41369,6 +41491,18 @@
     "source": "BleepingComputer",
     "summary": "Hackers breach Microsoft 365 tenants via ConnectWise supply-chain attack ConnectWise has shut down customer access to its Cloud Backup service (formerly SkyKick Cloud Backup) after hackers accessed application identities and compromised Microsoft 365 tenants. [...]",
     "title": "Hackers breach Microsoft 365 tenants via ConnectWise supply-chain attack"
+  },
+  "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/": {
+    "categories": [
+      "Security",
+      "Cloud"
+    ],
+    "image": "",
+    "published": "2026-12-22T21:25:12+00:00",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "summary": "Hackers breach Microsoft Cloud Partner environments at Dicker Data Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
+    "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data"
   },
   "https://www.bleepingcomputer.com/news/security/hackers-breach-pentagon-human-resources-management-system-steal-data-of-nearly-3-million-people/": {
     "categories": [
@@ -43654,6 +43788,17 @@
     "summary": "Insurance giant MetLife discloses breach of groups benefits portals MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
     "title": "Insurance giant MetLife discloses breach of groups benefits portals"
   },
+  "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-22T22:32:06+00:00",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "summary": "Insurance giant Sompo warns of breach exposing 27.6 million records Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
+    "title": "Insurance giant Sompo warns of breach exposing 27.6 million records"
+  },
   "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/": {
     "categories": [
       "Security"
@@ -45182,6 +45327,18 @@
     "source": "BleepingComputer",
     "summary": "Man pleads guilty to hacking nearly 600 women\u2019s Snapchat accounts An Illinois man pleaded guilty to hacking nearly 600 women's Snapchat accounts to steal nude photos that he kept, sold, or traded online, including accounts he compromised at the request of a former university trac\u2026",
     "title": "Man pleads guilty to hacking nearly 600 women\u2019s Snapchat accounts"
+  },
+  "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/": {
+    "categories": [
+      "Security",
+      "CryptoCurrency"
+    ],
+    "image": "",
+    "published": "2026-12-23T08:30:49+00:00",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "summary": "Man pleads guilty to laundering crypto stolen in $190 million heist A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history\u2026",
+    "title": "Man pleads guilty to laundering crypto stolen in $190 million heist"
   },
   "https://www.bleepingcomputer.com/news/security/man-sent-to-prison-for-selling-data-of-7-millions-elderly-americans/": {
     "categories": [
@@ -52057,6 +52214,17 @@
     "summary": "ServiceNow discloses security incident exposing customer data ServiceNow is warning about a security incident after attackers exploited an unauthenticated access flaw through a vulnerable API endpoint, allowing them to query data from customer instances. [...]",
     "title": "ServiceNow discloses security incident exposing customer data"
   },
+  "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-23T09:34:17+00:00",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "summary": "ServiceNow warns of AI Platform zero-day exploited in attacks ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+    "title": "ServiceNow warns of AI Platform zero-day exploited in attacks"
+  },
   "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-three-max-severity-security-vulnerabilities/": {
     "categories": [
       "Security"
@@ -55519,6 +55687,17 @@
     "summary": "USB worm spreads crypto-stealing malware via Windows shortcut files Threat actors targeting cryptocurrency wallets have been distributing clipboard-stealing malware with self-spreading capabilities and using the Tor network to conceal communication. [...]",
     "title": "USB worm spreads crypto-stealing malware via Windows shortcut files"
   },
+  "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-22T15:36:47+00:00",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "summary": "USPS confirms cyberattack after 'The Cabal' claims data theft The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
+    "title": "USPS confirms cyberattack after 'The Cabal' claims data theft"
+  },
   "https://www.bleepingcomputer.com/news/security/vague-task-total-access-when-ai-delegation-becomes-a-security-risk/": {
     "categories": [
       "Security"
@@ -55641,6 +55820,18 @@
     "source": "BleepingComputer",
     "summary": "Vercel confirms breach as hackers claim to be selling stolen data Cloud development platform Vercel has disclosed a security incident after threat actors claimed to have breached its systems and are attempting to sell stolen data. [...]",
     "title": "Vercel confirms breach as hackers claim to be selling stolen data"
+  },
+  "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/": {
+    "categories": [
+      "Security",
+      "Artificial Intelligence"
+    ],
+    "image": "",
+    "published": "2026-12-22T16:32:08+00:00",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "summary": "Vercel removes 9,100 malicious AI skills stealing Windows credentials Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblo\u2026",
+    "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials"
   },
   "https://www.bleepingcomputer.com/news/security/vercel-rolls-out-new-protection-against-stolen-session-cookie-attacks/": {
     "categories": [
@@ -55819,6 +56010,17 @@
     "source": "BleepingComputer",
     "summary": "Volvo Group North America customer data exposed in Conduent hack Volvo Group North America disclosed that it\u00a0suffered an indirect data breach stemming from the compromise of IT systems at American business services giant Conduent, of which Volvo is a customer. [...]",
     "title": "Volvo Group North America customer data exposed in Conduent hack"
+  },
+  "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-23T10:40:05+00:00",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "summary": "Financial services giant Voya discloses data breach affecting advisors American\u00a0financial services company\u00a0Voya Financial disclosed a data breach after attackers breached its online portals and stole the\u00a0personal information of thousands of\u00a0financial advisors. [...]",
+    "title": "Financial services giant Voya discloses data breach affecting advisors"
   },
   "https://www.bleepingcomputer.com/news/security/vs-code-zero-day-lets-hackers-steal-github-tokens-in-one-click/": {
     "categories": [
@@ -61529,6 +61731,15 @@
     "summary": "What the AI Warning Letter Completely Missed The recent AI warning letter is right about the &quot;window,&quot; but it omits naming who is coming through it or, critically, who will close it.",
     "title": "What the AI Warning Letter Completely Missed"
   },
+  "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted": {
+    "categories": [],
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt4f98794fe3a1b909/6b2ae46b01ac5459c81462af/handcuffs_on_keyboard_Rani_Nurlaela_Desandi_Gatty.jpg?width=720&quality=80&disable=upscale",
+    "published": "2026-12-22T22:27:55+00:00",
+    "severity": "MEDIUM",
+    "source": "darkreading",
+    "summary": "Alleged ShinyHunters Members, BreachForums Founders Indicted Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.",
+    "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted"
+  },
   "https://www.darkreading.com/cyberattacks-data-breaches/android-malware-hijacks-update-system-car-head-units": {
     "categories": [],
     "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltc461573f3500ab14/6a8f24afbec2b8b5acf318e4/carheadunit-AndreyPopov-Getty-2241387705.jpg?width=720&quality=80&disable=upscale",
@@ -66510,6 +66721,15 @@
     "summary": "Identity Security 2026: Four Predictions &amp; Recommendations Agentic AI adoption and identity security risks, IGA expands in mid-market, SOC-identity team collaboration, and identity platform consolidation\u2014this 2026 predictions post previews identity trends.",
     "title": "Identity Security 2026: Four Predictions &amp; Recommendations"
   },
+  "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations": {
+    "categories": [],
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt062a1d97205571d8/6b2aee5fbe7fd4333875091f/fortune_cookie_easyBuy4You_Getty.jpg?width=720&quality=80&disable=upscale",
+    "published": "2026-12-22T21:30:16+00:00",
+    "severity": "LOW",
+    "source": "darkreading",
+    "summary": "Identity Security 2027: Four Predictions and Recommendations Agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and identity platform consolidation \u2014 my identity security predictions for the New Year.",
+    "title": "Identity Security 2027: Four Predictions and Recommendations"
+  },
   "https://www.darkreading.com/identity-access-management-security/microsoft-disrupts-eviltokens-device-code-phishing-service": {
     "categories": [],
     "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt3163f248ce2f1013/6ab2d46dc8295fafe642a234/skull_coins-breakermaximus-GettyImages-2092767456.jpg?width=720&quality=80&disable=upscale",
@@ -66795,6 +67015,15 @@
     "source": "darkreading",
     "summary": "Will AI Save Consumers From Smartphone-Based Phishing Attacks? Sophisticated phishing attacks are bypassing on-device protections with troubling frequency, making it more critical than ever for users to protect themselves from potential threats, new research from Omdia shows.",
     "title": "Will AI Save Consumers From Smartphone-Based Phishing Attacks?"
+  },
+  "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages": {
+    "categories": [],
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt307b0f1522225c8b/6b2acf7ce781fd7089127289/hand_swiping_at_smartphone-Ivan-balvan-GettyImages-1282649171.jpg?width=720&quality=80&disable=upscale",
+    "published": "2026-12-22T19:22:06+00:00",
+    "severity": "HIGH",
+    "source": "darkreading",
+    "summary": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.",
+    "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages"
   },
   "https://www.darkreading.com/perimeter/6-ghz-wi-fi-flaws-disrupt-critical-systems": {
     "categories": [],
