@@ -22235,6 +22235,15 @@
     "summary": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break c\u2026",
     "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography"
   },
+  "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjuZv_Vw8WsU21XLRTAXnt8GLdDb3j9ln9Qs5GCPPuLR2wQWbeRxhoyMh9rBhqYz65Md_gPVHucgVeeCgk-zmyV2f3aWXd6cd2XbALPIe5xa-CTbdMsBfVwjAebkU_x4l451Xwm03CeONGPzUY24OkNqdkDg2zpxyCLm-6e-v1h_NC9WdolKsmvAiDN3l-A/s1600/oss-scanner.jpg",
+    "published": "2026-12-23T19:36:16+00:00",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "summary": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was \u2026",
+    "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner"
+  },
   "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjM_0wvLhQvwoXi6OAlaPQ2ZAQ8yab8KxfcdC_4ZDasZ0GZoQxhbxXF1UGDZihcvavgB7n6PwDMUSs89a3ILRaGmMFPI-RuG_gEqNIOKsWtQTNjdR7tF9Lc5lXyMxuG_HBzDb5cffN1DADnDpUQlget24nPeQhNrwDRzQl9z1QFnJX0QB1wIwUUT8pbyAs/s1600/Anthropic.png",
@@ -22306,6 +22315,24 @@
     "source": "The Hacker News",
     "summary": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned \u2026",
     "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway"
+  },
+  "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDiZsi-6HASuhGFt5o8BnlcRpMvfdrK6PAMpHXtPIne4u4J8WcWL_LpT9OtywMPqYwCd1vQEzxsr9bxJLBNbRhFct_UWmaFiBJCflqLheNLK2fqMROoHXpEZ4h_I7ejHZSaJ7mGCJ8LCSGRfWWmNpwTtHmz8RsTB8mrTn3KS4rSgTeng5bxkNA54paWj7O/s1600/zips.jpg",
+    "published": "2026-12-23T15:29:06+00:00",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "summary": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise fiv\u2026",
+    "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware"
+  },
+  "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYVVMKV3BW5gdqSApL-NrHTGZ2vYMWhWORGAk02NGkVl5Ia8HYcDY5jA-AbCh5kAwd2mJ8tm1U9bUZW25L1OF7p9cNf-lQH4uoGnUJ3AJvM4PvSfHDfEEQjH-Gr58KEWP5OSgWyHcNZL8iYryieXb_jfc0ziqGX_mjleL-geco5YXZuc0FC3HekgaNSjxK/s1600/trellix.jpg",
+    "published": "2026-12-24T09:24:16+00:00",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "summary": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned.\n\nThe three critical-severity security fl\u2026",
+    "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw"
   },
   "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html": {
     "categories": [],
@@ -22522,6 +22549,15 @@
     "source": "The Hacker News",
     "summary": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Servic\u2026",
     "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request"
+  },
+  "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDAp3AjT6ltxu-JJd8fd0IeufuUEvDNng8oMM14ZygGock-WHHopgyFB_YQww1C_8wKDfr1XGsF6dqTWbplTSus_Cf2QzFegwAF7M5s6NddyuvSmig8M7jXZOuzJ9AslnqJRbkIzqoLD-RBAXCInUSh4250_A5PdU12LxgaRksieFkLUSDBsSSfS6snTU/s1600/mongodb.jpg",
+    "published": "2026-12-23T16:09:00+00:00",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "summary": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged acco\u2026",
+    "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords"
   },
   "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html": {
     "categories": [],
@@ -22766,6 +22802,15 @@
     "summary": "Google to Let Users Stop AI Training on Their Data Without Losing Search History Google on Monday said it's introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI) mode\u2026",
     "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History"
   },
+  "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEO8WRdCTZoeeenkxoAL7mi1mp_PdB4O58c0nYj-mCTm8omixTOP1rGVo_ttvQ_Fd_djlc-OowxNIu5uhRS20xHE52M_Gvf1iPmj83EOmg-8HyZhyMtqk9E0Mz_V7BLbqWTQ3j67q2TcRE6gGZ6yM3UWvzkoBD8imhgFnrijyJoEXFyH0N5QoldPArb_k/s1600/grafana.jpg",
+    "published": "2026-12-23T15:43:25+00:00",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "summary": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana p\u2026",
+    "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code"
+  },
   "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYsnUafazldnm0KvACdYa1j1dkDtOmE7EguDRizQUmBKF4P2r0DjapJt5TB7rGNJuAjN-doRBrBfqETVXq-xqOHAX6A1oXjhYut83Veoa3IND-VVjbKM3SF7QJ2uFZVKwL-YjwgsQ6M1mnG11ydemCZUgDh0dPdv1TQRsaDpPEdsrD6yEhFAZStN5a-UM/s1600/www.jpg",
@@ -22928,6 +22973,15 @@
     "summary": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks Attackers have used two more flaws in the Acronis Backup plugin for cPanel &amp; WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week.\n\nBoth are hig\u2026",
     "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks"
   },
+  "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiccndprJOyMDa3BrHE-Cs9_U9-k6j-BcCb8noZVao6gX0kzdOhBfi4TFTQYALxXlmSY9UxH5-QM1jvuPyQGWsYhi9pHJcrWRbXKRrI3F-facr8NsEbAwkvBj_Mhke88I11NOXjsZ5VI3u3LhntpLiuD-GSvvmG3AcKoTP9ZoSErIR6zWaEJKqG26KF3BRo/s1600/dv.jpg",
+    "published": "2026-12-24T05:48:28+00:00",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "summary": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabi\u2026",
+    "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files"
+  },
   "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5hSqO-gBKfO7KCmp4i33pQvmhaceN8D3w_jEj9K9QEwkfYmgBBcPf2PXpQgFTT6zwi1voex8hyphenhyphenMbm3mBRFG7BcXTPnrOFlDEvXgx_p80tja-oMxnkJ8Rt4zUJoex5NWCjiF-SQL4OzLHigDMLvK0X0-l_aKUXIdTSYY9hUas4VlKCfWhT_0sG7pledzY/s1600/hugging.jpg",
@@ -22936,6 +22990,15 @@
     "source": "The Hacker News",
     "summary": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser\u2026",
     "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures"
+  },
+  "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhaYXd2E1EcP8_1r5lOWK0Ju6qGo_Q7Be2_BqYeI96O0JtIdzmKlLxWD0qcIZdzTfaB9Oc7-E7RpQa8IlRbylpmKrmXz_w7nbczXdacm45U7gwJtKKO14vWCPeryNsPwC3LmYJUvDSj0RhJ_ol1WCcOQt7PjSwl_HNv8jpdufvjiGJNv-8nP1exU_NVrFZz/s1600/payment-skimmer.jpg",
+    "published": "2026-12-24T14:09:37+00:00",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "summary": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that \u2026",
+    "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals"
   },
   "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html": {
     "categories": [],
@@ -23171,6 +23234,15 @@
     "summary": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild.\n\nThe vulnerability, CVE-2026\u2026",
     "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability"
   },
+  "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjixtVS-S8PMc0nVQ04Htqshse1AlakB-hd0dax2NEHLVX5CsB-_l0Be57NO_PdTdC12VvJym4NyjjNBAkoJjUHI-2nmewYOOVKDwi7s2RLDRQeeTgeonzbR3HEZKEXHM2Xu6yQgxRGh7J_OtR2GdCG8GCIud-3nnX1zas4sYtiCeuqwCDnUwZ4er4obSk/s1600/windows-smb.jpg",
+    "published": "2026-12-24T06:32:03+00:00",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "summary": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday.\n\nAn\u2026",
+    "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server"
+  },
   "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifT3d-Y-lmy7dMavB86fbHuzU1fc318P_v6MsNciI1ExHBZLUSNyvL2YOF4DP6NXDzCYxT73hqij37enWzKnUkRV-6B39M1VVtgxbEvX1Yn8gD7PjaP39X4LH_S3xffHL2dLKeugB4Gl1TCoIBi1d1kb9RCifzn9VUH1AU3p18Ym4yKC_OD9Ckb9onF06j/s1600/mitel-script.jpg",
@@ -23296,6 +23368,15 @@
     "source": "The Hacker News",
     "summary": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity com\u2026",
     "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets"
+  },
+  "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEitUHAP-RV31klMw9DjbaH9o8qwzd8zfbJe6uiwAxebyeSGdstCfu4cfsuBoLiWqt-LtoHGlgeeeop_kT3W2Zk8iZoTbOXEijTKFAOixA6Hak6KXTTacaGXqHMcMGZCAuTqXk3R8p-jJZLUjVCzSOPYUPiK0CeQo7FbMqB2SYs1PJlngTKsTk2pEpGqICE/s1600/whatup.jpg",
+    "published": "2026-12-23T16:50:51+00:00",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "summary": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia.\n\n\"\u2026",
+    "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords"
   },
   "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html": {
     "categories": [],
@@ -23449,6 +23530,15 @@
     "source": "The Hacker News",
     "summary": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Secu\u2026",
     "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks"
+  },
+  "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgf3vssbBX93M_FaTd-YThGeLxMkWKkykTg22m0Km31x26Sa13DPsc9kFyfjnJCyUXXUHyg5ifloutC3BeHZLe0wzezxh_vA48Mgg4mfaYgy_VOK_0IM_ses76_wc2fCnZ816z3n4Z_Emw_K09wIRoPtZFnqxwcgEQOfbXY0kjnzX0JxloX9j9cDjIZCetW/s1600/hug-ai.jpg",
+    "published": "2026-12-24T09:24:19+00:00",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "summary": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infr\u2026",
+    "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure"
   },
   "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html": {
     "categories": [],
@@ -23620,6 +23710,15 @@
     "source": "The Hacker News",
     "summary": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a \u2026",
     "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories"
+  },
+  "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgedg8ykBoqnn0qPRnIXEJmTrq3u_WXwrjYSUB7-65yawtiIkvBOTkbojHlQ_91Li0yX14ktlxyOGTFLEQHCAg8tXVQluHDcgigRg-KsZYFmia3uNwyBCaHHGkf8AwZtk7FP8XXlN6XDN2A4dLJs6ciWjkF-OUpKAjL-Ca33UqSt1D5jNiQ4cuv2A7CPuDc/s1600/thday.png",
+    "published": "2026-12-24T14:06:20+00:00",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "summary": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work.\n\nThe people suspected of hijacking a newsroom's confidential tip\u2026",
+    "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories"
   },
   "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html": {
     "categories": [],
@@ -31838,6 +31937,18 @@
     "summary": "Australia warns of global campaign targeting vulnerable CMS platforms The Australian Cyber Security Centre (ACSC) issued an alert about a global exploitation campaign targeting vulnerable content management systems (CMS) and plugins. [...]",
     "title": "Australia warns of global campaign targeting vulnerable CMS platforms"
   },
+  "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/": {
+    "categories": [
+      "Security",
+      "Government"
+    ],
+    "image": "",
+    "published": "2026-12-23T20:19:22+00:00",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "summary": "Australian agencies pause online services over holidays to thwart hackers Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
+    "title": "Australian agencies pause online services over holidays to thwart hackers"
+  },
   "https://www.bleepingcomputer.com/news/security/australian-energy-provider-origin-says-data-breach-exposes-client-data/": {
     "categories": [
       "Security"
@@ -32800,6 +32911,17 @@
     "source": "BleepingComputer",
     "summary": "Carnival Cruise confirms data breach affecting nearly 6 million people Carnival Corporation, the world's largest cruise line operator, has confirmed a data breach affecting nearly 6 million people claimed by the ShinyHunters extortion gang in April 2026. [...]",
     "title": "Carnival Cruise confirms data breach affecting nearly 6 million people"
+  },
+  "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-23T20:56:29+00:00",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "summary": "Casio says Yotpo breach exposed 1.35 million customer records Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+    "title": "Casio says Yotpo breach exposed 1.35 million customer records"
   },
   "https://www.bleepingcomputer.com/news/security/catch-threats-before-they-escalate-with-real-time-identity-telemetry/": {
     "categories": [
@@ -36030,6 +36152,17 @@
     "summary": "Critical Microsoft Vulnerabilities Doubled: From Exposure to Escalation Microsoft's total vulnerability count stayed steady in 2025, but critical flaws surged year over year. BeyondTrust breaks down why attackers are increasingly focused on privilege escalation and identity abuse\u2026",
     "title": "Critical Microsoft Vulnerabilities Doubled: From Exposure to Escalation"
   },
+  "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-24T09:49:51+00:00",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "summary": "MongoDB warns of critical flaw enabling admin password resets MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
+    "title": "MongoDB warns of critical flaw enabling admin password resets"
+  },
   "https://www.bleepingcomputer.com/news/security/critical-n8n-flaws-disclosed-along-with-public-exploits/": {
     "categories": [
       "Security"
@@ -36993,6 +37126,17 @@
     "source": "BleepingComputer",
     "summary": "Die Linke German political party confirms data stolen by Qilin ransomware The Qilin ransomware group has claimed responsibility for an attack against Die Linke ('The Left'), forcing an IT systems outage at the political party, and threatening sensitive data leak. [...]",
     "title": "Die Linke German political party confirms data stolen by Qilin ransomware"
+  },
+  "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-23T17:40:49+00:00",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "summary": "DigiCert, Barnes & Noble sites compromised to steal credit cards Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
+    "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards"
   },
   "https://www.bleepingcomputer.com/news/security/digicert-data-breach-exposes-customer-information-identity-documents/": {
     "categories": [
@@ -43532,6 +43676,17 @@
     "summary": "InfraTrust report warns of exploited flaws in critical network infrastructure Attackers are actively exploiting vulnerabilities across critical network infrastructure, and PHP flaws known as \"PHP2Shell\" put the web management interfaces of firewalls, VPNs, application delivery co\u2026",
     "title": "InfraTrust report warns of exploited flaws in critical network infrastructure"
   },
+  "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-23T15:00:10+00:00",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "summary": "InfraTrust warns of exploited network device flaws, AI-powered attacks Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [.\u2026",
+    "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks"
+  },
   "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-supply-chain-flaws-in-network-appliances/": {
     "categories": [
       "Security"
@@ -44371,6 +44526,17 @@
     "source": "BleepingComputer",
     "summary": "Kerberoasting in 2025: How to protect your service accounts Kerberoasting attacks let hackers steal service account passwords and escalate to domain admin, often without triggering alerts. Specops Software shares how auditing AD passwords, enforcing long unique credentials, and u\u2026",
     "title": "Kerberoasting in 2025: How to protect your service accounts"
+  },
+  "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-24T14:00:43+00:00",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "summary": "KFC Japan warns of data breach affecting up to 17.45 million customers KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+    "title": "KFC Japan warns of data breach affecting up to 17.45 million customers"
   },
   "https://www.bleepingcomputer.com/news/security/kimwolf-android-botnet-abuses-residential-proxies-to-infect-internal-devices/": {
     "categories": [
@@ -46084,6 +46250,18 @@
     "source": "BleepingComputer",
     "summary": "Microsoft: SesameOp malware abuses OpenAI Assistants API in attacks Microsoft security researchers have discovered a new backdoor malware that uses the OpenAI Assistants API as a covert command-and-control channel. [...]",
     "title": "Microsoft: SesameOp malware abuses OpenAI Assistants API in attacks"
+  },
+  "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/": {
+    "categories": [
+      "Security",
+      "Microsoft"
+    ],
+    "image": "",
+    "published": "2026-12-24T10:50:25+00:00",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "summary": "Microsoft shares mitigations for unpatched Windows SMB flaw Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
+    "title": "Microsoft shares mitigations for unpatched Windows SMB flaw"
   },
   "https://www.bleepingcomputer.com/news/security/microsoft-some-windows-pcs-fail-to-shut-down-after-january-update/": {
     "categories": [
@@ -49827,6 +50005,18 @@
     "source": "BleepingComputer",
     "summary": "Panera Bread breach impacts 5.1 million accounts, not 14 million customers The data breach notification service Have I Been Pwned says that a data breach at the U.S. food chain Panera Bread affected 5.1 million accounts, not 14 million customers as previously reported. [...]",
     "title": "Panera Bread breach impacts 5.1 million accounts, not 14 million customers"
+  },
+  "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/": {
+    "categories": [
+      "Security",
+      "Artificial Intelligence"
+    ],
+    "image": "",
+    "published": "2026-12-24T13:02:50+00:00",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "summary": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+    "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks"
   },
   "https://www.bleepingcomputer.com/news/security/papercut-releases-second-emergency-patch-for-exploited-flaws/": {
     "categories": [
@@ -56056,6 +56246,17 @@
     "summary": "W3 Total Cache WordPress plugin vulnerable to PHP command injection A critical flaw in the W3 Total Cache (W3TC) WordPress plugin can be exploited to run PHP commands on the server by posting a comment that contains a malicious payload. [...]",
     "title": "W3 Total Cache WordPress plugin vulnerable to PHP command injection"
   },
+  "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-23T18:33:14+00:00",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "summary": "W3C resets all account passwords after hackers breach its systems The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
+    "title": "W3C resets all account passwords after hackers breach its systems"
+  },
   "https://www.bleepingcomputer.com/news/security/warlock-ransomware-breach-sharepoint-in-water-telecom-operator-attacks/": {
     "categories": [
       "Security"
@@ -59108,6 +59309,15 @@
     "summary": "Supply Chain Attacks Targeting GitHub Actions Increased in 2025 At this week's Black Hat Europe conference, two researchers urged developers to adopt a shared responsibility model for open source software and not leave it all up to GitHub to handle.",
     "title": "Supply Chain Attacks Targeting GitHub Actions Increased in 2025"
   },
+  "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza": {
+    "categories": [],
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt3ea4bf53df491872/6b2c0084758653914faf9566/WordPress_home_page-inbj-GettyImages-458239301.jpg?width=720&quality=80&disable=upscale",
+    "published": "2026-12-23T17:05:31+00:00",
+    "severity": "MEDIUM",
+    "source": "darkreading",
+    "summary": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza A single campaign combines credential-stealing malware, ClickFix attacks, and payment skimming to profit off compromised WordPress admins, visitors, and shoppers.",
+    "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza"
+  },
   "https://www.darkreading.com/application-security/trivy-supply-chain-attack-targets-ci-cd-secrets": {
     "categories": [],
     "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt56a20b542c082472/69c1a720f5bbfd6de1b8a688/supplychain_ImageFlow_shutterstock.jpg?width=1280&auto=webp&quality=80&disable=upscale",
@@ -59889,6 +60099,15 @@
     "source": "darkreading",
     "summary": "AI Coding Agents Leak Thousands of Secrets to GitHub A command in Claude Code inadvertently saves files with credentials and other sensitive data to public Git repositories, creating security gaps for organizations.",
     "title": "AI Coding Agents Leak Thousands of Secrets to GitHub"
+  },
+  "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk": {
+    "categories": [],
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt5e71d7a5bb01a524/673ca1e63b1c941581463a36/Breach_(1800)_Anthony_Brown_Alamy.jpg?width=720&quality=80&disable=upscale",
+    "published": "2026-12-24T14:00:33+00:00",
+    "severity": "MEDIUM",
+    "source": "darkreading",
+    "summary": "As AI Finds More Flaws, Insurers Debate the Breach Risk The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.",
+    "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk"
   },
   "https://www.darkreading.com/cyber-risk/ai-gateways-keys-kingdom": {
     "categories": [],
@@ -61955,6 +62174,15 @@
     "source": "darkreading",
     "summary": "'BusySnake' Infostealer Slithers into Critical Infrastructure Networks A threat group researchers call &quot;Armored Likho&quot; has gained access to government agencies and electrical power entities in Russia, Brazil, and Kazakhstan.",
     "title": "'BusySnake' Infostealer Slithers into Critical Infrastructure Networks"
+  },
+  "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks": {
+    "categories": [],
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf7e71129115b184d/6b2c2996f60ce60f38b66482/graduation-Rattankun-GettyImages-1127339203.jpg?width=720&quality=80&disable=upscale",
+    "published": "2026-12-23T20:00:16+00:00",
+    "severity": "LOW",
+    "source": "darkreading",
+    "summary": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.",
+    "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks"
   },
   "https://www.darkreading.com/cyberattacks-data-breaches/china-armory-castle-vmware-vcenter-zero-day": {
     "categories": [],
@@ -64211,6 +64439,15 @@
     "summary": "How Organizations Can Use Blunders to Level Up Their Security Programs Organizations repeatedly expose ports, reuse passwords, and skip patches, creating security gaps that attackers exploit for breaches. An industry veteran outlines ways to fix these common mistakes.",
     "title": "How Organizations Can Use Blunders to Level Up Their Security Programs"
   },
+  "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting": {
+    "categories": [],
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltc7b6e3fa835daba6/6b2c208f41cbf41d5ea3816e/boring-easy-freshsplash-getty-1496098052.jpg?width=720&quality=80&disable=upscale",
+    "published": "2026-12-24T14:30:00+00:00",
+    "severity": "LOW",
+    "source": "darkreading",
+    "summary": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting Security culture works best when the dull, essential routines become the easiest thing for people to do.",
+    "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting"
+  },
   "https://www.darkreading.com/cybersecurity-operations/bug-bounty-programs-rise-as-key-strategic-security-solutions": {
     "categories": [],
     "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blte167a3b3b53f76b7/690a4f0b0ef6e359c9434bcf/omdia-Elvia-finalle.jpg?width=1280&auto=webp&quality=80&disable=upscale",
@@ -66242,6 +66479,15 @@
     "summary": "[Virtual Event] Cybersecurity Outlook 2027",
     "title": "[Virtual Event] Cybersecurity Outlook 2027"
   },
+  "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats": {
+    "categories": [],
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf4ca3346c846f160/6b2be1bd31b85fa9d10a1bdf/Know_Your_Attack_EL.jpg?width=720&quality=80&disable=upscale",
+    "published": "2027-02-09T16:00:00+00:00",
+    "severity": "LOW",
+    "source": "darkreading",
+    "summary": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
+    "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats"
+  },
   "https://www.darkreading.com/events/virtual-event-what-every-enterprise-know-securing-cloud-2026": {
     "categories": [],
     "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltaff0d27801ea21af/6a92220704334b0b8d8445e9/DR-Cloud-AI-VE-2026.jpg?width=720&quality=80&disable=upscale",
@@ -66641,6 +66887,15 @@
     "source": "darkreading",
     "summary": "Enterprises Aren't Confident They Can Secure Non-Human Identities (NHIs) More than half of organizations surveyed aren't sure they can secure non-human identities (NHIs), underscoring the lag between the rollout of these identities and the tools to protect them.",
     "title": "Enterprises Aren't Confident They Can Secure Non-Human Identities (NHIs)"
+  },
+  "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control": {
+    "categories": [],
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltd945eed336ba764e/682dca17e1e69c4d0b21f2b8/permissions-Cybrain-AdobeStock.png?width=720&quality=80&disable=upscale",
+    "published": "2026-12-23T22:51:14+00:00",
+    "severity": "HIGH",
+    "source": "darkreading",
+    "summary": "F5 Bets Agent Intent will Become a Critical Security Control While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.",
+    "title": "F5 Bets Agent Intent will Become a Critical Security Control"
   },
   "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures": {
     "categories": [],
