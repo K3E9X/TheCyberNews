@@ -22181,6 +22181,15 @@
     "summary": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a ke\u2026",
     "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware"
   },
+  "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4_uLFVbjp6P29XsMAVt0_R4fy1GGIyRG9a9A2hFbsKmWBT2NnxnsK8z_hpKmHVKEHUpy09oy04-sEbEl1Tp1ZhZ4GBCow-MRTiLsZUMuv4N__gfyuV7LkE1CzkHgOhvJqAtM64n65GGNxcxbVIlNJPhT-bv3OrrUGJ9U1x04ZqehnwFjHUPrhv9AJARY/s1600/adminer.jpg",
+    "published": "2026-12-25T15:53:47+00:00",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "summary": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page.\n\nThe attack goes through the \u2026",
+    "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version"
+  },
   "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg756FCPOe04NWkn2HeBE-gXHkflhFGY7IyugfkgoAlxp68-LUQQrjiE1NDrMpcLzyvswW2drO8kNpCGrijuXEpIghqe0iPu6uztoep9EghsXRqTcPr6U9mR7B6VSC-eQD2CkS_TPO-8gpUCOY8TlIM7nUoikXpFc94V9fpVXEclrSJ10eHSquP6IDnM0FP/s1600/skill.jpg",
@@ -22315,6 +22324,15 @@
     "source": "The Hacker News",
     "summary": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned \u2026",
     "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway"
+  },
+  "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAXWFfXP2r9CM4SreXKkXvFunBN8DqblHrS3vnr_PTPAE1XTVu5KhNBmNuF1-s2szW22ejXm9BJ7GqNiNld_6kiXiX_IwKOJiOndlRzxOx1vAQ4aeCTkBbDR5ErJRd8MOxsj2iNEZ5G0omMfc1jN5RC3xJCFVfPmDe0zlW_NFQf43O1AxNeiG4iPR87IZt/s1600/wordpress-exploit.jpg",
+    "published": "2026-12-25T18:28:52+00:00",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "summary": "Attacker Abuses University\u2019s Firewall in WordPress Campaign That Scanned Over 351,000 Sites Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure \u2026",
+    "title": "Attacker Abuses University\u2019s Firewall in WordPress Campaign That Scanned Over 351,000 Sites"
   },
   "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html": {
     "categories": [],
@@ -22910,6 +22928,15 @@
     "summary": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild.\n\nThe vulnerabilities, which we\u2026",
     "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks"
   },
+  "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinwm3y8LfpqK5yBdVrADlCuclNW6CMaQg_ThVBlHm4eMBPbGTuIcS7RPZGAVA3dGkWgGnYVsfC-u8YnBgorEJaY8enRkAuddQ88W0bdneXefLTA_bXqtevEIM2ira0MwjSK89ksAFxOWJpRSzKWQ2fTJAWuVm7Tav0n2HTSNuX7eW0ZMyoREYJhjqZ8Wk/s1600/COINBASE.jpg",
+    "published": "2026-12-25T17:19:21+00:00",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "summary": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said.\n\nIt called the loss \"a small amount\" of corporate cash and said the bug ha\u2026",
+    "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds"
+  },
   "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEje9dG3vBGZAxqVueqx_a6oZ76LViPwb8Qg7CsqpG8TGLTKqAXSeaV3AV9FOPnkFErBW_bnZhyqidHQfrxl11XaWCmBO1a_f1B0CyQ0CVi_tcOvkKMvN-J4Hvh5TuBYl2G28jJ_2ud4LDWuhYFMwcTEchWah0tID9kPrLNVAuWEBvBI5RgNDQutrqtfq4E/s1600/Barracuda.jpg",
@@ -23125,6 +23152,15 @@
     "source": "The Hacker News",
     "summary": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should.\n\nBut an AI agent testing the retail site challenged whether checkout woul\u2026",
     "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack"
+  },
+  "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha71F6gEIq3KLJzbk5w4PMcjDpVN5Dx6Lf_dwRSQZfAg-78sWmGbcYJdefTaZXK70mWMKnATdcLr0WIwnetOghUVFI3lL1WRd7lrTomhy59uT5__oADJLWPXEv5mbVo7wyMzHBIDYGACCKrZlp3WLGZyz_aFJCdD3sgv02YSgYPxIS1nOdsJaGvbTPTr5H/s1600/1000132574.png",
+    "published": "2026-12-25T22:10:54+00:00",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "summary": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime.\u2026",
+    "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects"
   },
   "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html": {
     "categories": [],
@@ -23404,6 +23440,15 @@
     "source": "The Hacker News",
     "summary": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia.\n\n\"\u2026",
     "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords"
+  },
+  "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEheMNP5LewRTk4Xo0fvRFyiThkCXcvLZelq8rsqFeC6dgBneXbYqmjkgaC1IS0dnIJ0xYAP542TZjkxNkMNzKqd10OwYySQUhAhJf66QYeCQLFHiNgJaCmBEN0p1ip8l6iAneSmauYCeePZiW954DGn-uNe_fZDNyTOOUQfa4yPRCestTfv9y9UMEBSnLJw/s1600/nexi.jpg",
+    "published": "2026-12-26T08:47:44+00:00",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "summary": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of custome\u2026",
+    "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs"
   },
   "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html": {
     "categories": [],
@@ -23836,6 +23881,15 @@
     "source": "The Hacker News",
     "summary": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yest\u2026",
     "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login"
+  },
+  "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTelDWq9y4przbxE0Hw7powLII86BiEoAtNCkhy7eNEZ3VjeVB3tXHrSL98glQ3miIvvv8jyXM6mU9EMTrMmpKYBZLXXkrDjKeySOlBIC-dtabKtXGJVNdLoBgWfMTJKPT0sp99WICESP1d87anpzH8P33eRgzVA77yz_-T-L597YBLGX94T1kk8j2_w4J/s1600/1000132634.png",
+    "published": "2026-12-26T06:46:11+00:00",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "summary": "WebRTC Skimmer May Have Stolen 32,000+ Supr\u00e9 Customers\u2019 Credit Card Data Australian fashion retailer Supr\u00e9 has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light.\n\nA\u2026",
+    "title": "WebRTC Skimmer May Have Stolen 32,000+ Supr\u00e9 Customers\u2019 Credit Card Data"
   },
   "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html": {
     "categories": [],
@@ -40810,6 +40864,17 @@
     "source": "BleepingComputer",
     "summary": "Google exposes BadAudio malware used in APT24 espionage campaigns China-linked APT24 hackers have been using a previously undocumented malware called BadAudio in a\u00a0three-year espionage campaign that recently switched to more sophisticated attack methods. [...]",
     "title": "Google exposes BadAudio malware used in APT24 espionage campaigns"
+  },
+  "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-25T15:21:32+00:00",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "summary": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+    "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux"
   },
   "https://www.bleepingcomputer.com/news/security/google-fined-403-million-over-location-data-privacy-violations/": {
     "categories": [
