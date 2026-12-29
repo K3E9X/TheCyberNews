@@ -22181,6 +22181,15 @@
     "summary": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a ke\u2026",
     "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware"
   },
+  "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj9mvw6WcdzeNbYb_77FodHlv_ZEZy9fmHjhb2dYkaQQll49EZ-JAUO55BgRl3_q331NaVKzBE8UCxUAWshvXVzQNz_2z0CFHo92-QjW8OojwC3SD6UvVWZLm2fjztN6i5GdZTTbDqMj9FTlvNxvMeI1H3V14Q-u5quNmIRsM4U6pB1cGvd6ExVjE8qGEs/s1600/ctm360.jpg",
+    "published": "2026-12-29T12:15:11+00:00",
+    "severity": "LOW",
+    "source": "The Hacker News",
+    "summary": "A Defensive Framework to Mitigate Agentic Attacks The intrusion attack no longer needs a person\n\nAttackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and t\u2026",
+    "title": "A Defensive Framework to Mitigate Agentic Attacks"
+  },
   "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4_uLFVbjp6P29XsMAVt0_R4fy1GGIyRG9a9A2hFbsKmWBT2NnxnsK8z_hpKmHVKEHUpy09oy04-sEbEl1Tp1ZhZ4GBCow-MRTiLsZUMuv4N__gfyuV7LkE1CzkHgOhvJqAtM64n65GGNxcxbVIlNJPhT-bv3OrrUGJ9U1x04ZqehnwFjHUPrhv9AJARY/s1600/adminer.jpg",
@@ -22433,6 +22442,15 @@
     "summary": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API \u2026",
     "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation"
   },
+  "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjafgdqS3kdSM0LAuH29oY9hTpRX0JepDZHH612pRoqTiFCl5-MJvv7Z3LdiWEJj1AfjhLzplpfTc2cp45X8Afh3QRYH_8531vRKMZJnICr7ZRSbah-MQUMlMZksWVQQ7pDvyt0JTKpqnxk30YnKiaDHrk8QtjfD3bwag0oLppLcpchRvqOSFYzcDNAe1ZP/s1600/SONICWALL-cve.jpg",
+    "published": "2026-12-29T12:03:05+00:00",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "summary": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series\u2026",
+    "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws"
+  },
   "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjczKcOw_f18-h0YDeAKCTW4W4qU7zNAIQ0Fm4dX3P6bzMqGRecHaHdkksO3ddGK2HQNh6RojZqYYOGR4WqUKtzN4xPKhGwZaSbBMs0qZQaUj96ksGa6_SVsV9vDpYq73F6ry7DA-sHSKQTYwVoqNyeQsOXVJJECfc6WOxPESuuSmPWN9OAiJx37JvkuoUT/s1600/cisa-ex.jpg",
@@ -22468,6 +22486,15 @@
     "source": "The Hacker News",
     "summary": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products.\n\n\"As part of our commitment to\u2026",
     "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass"
+  },
+  "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjzItkgrQdMSEi8Js9QP3v69889qLWwy-3pTdSvsnZcwPSPsSzQs11EUaBsDT0v-Ogdx_nSbYSarPjNqQxf7ZyEA5usfZeiNCPaCKSMh_9M7Om4gc3Be8_R5wWJo2MON8lcyTHcJxW9fNxtUmoafNyXY6GjxSLvUiKQb1qYRuOQ6275M-TO5rkuCBlRko/s1600/citrix-hacks.jpg",
+    "published": "2026-12-29T03:48:40+00:00",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "summary": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Mon\u2026",
+    "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation"
   },
   "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html": {
     "categories": [],
@@ -22946,6 +22973,15 @@
     "summary": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident.\n\nFiles cop\u2026",
     "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools"
   },
+  "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg8tTLIBMATrBOc_eBCmr0LFH8q8rBmmXfNJDMssmbq55SMiWBGXrHH1Tlh447GdzD5_KDRSGwnQ7Y9ti6Ah7i4rcQqn5ABHJfKC_-2_CSjFRqUyYEH2Hr8OmUPewh5RP2aaOzbp5f23wfgN_t8dKg_-MloIwEmsdiJ3mudw7uxoMrLYhYLXGFugYThFOM/s1600/ansible.png",
+    "published": "2026-12-29T03:17:05+00:00",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "summary": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users\u2019 GitHub OAuth Tokens Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, securit\u2026",
+    "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users\u2019 GitHub OAuth Tokens"
+  },
   "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtjMgB804LMD9LuSIROkCFxhZGRnpEpfcoT_hcxV4OxoHV3TS3-VT3tzOBpNFTLuXN3Ae9eSnoBsf9FZinijGidlQIr7SvsdO8gGtXW2dZy-Id5pLRfzvODnt-jiRjFMuusfPQUR4fG_ey_H2jdGA2U3ueYpZWqbEhy6J79QMXSsFzTpsvRpJ4c5HcsCpr/s1600/news-iphone.jpg",
@@ -22999,6 +23035,15 @@
     "source": "The Hacker News",
     "summary": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deplo\u2026",
     "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWd0uL7sGy1-VZQHmPolv98vhTACJphpWo-LFw5O7iSR9pFzRuII_-EdHZ6FqUIP39U5DFSpYNal1v5kr6OGT29aT94KTkkCBPMDvsDWiObj4PnCExOWYdn0o85fxgfqZiQZsbwztY7j5AbWbyhH-UTUycpLfNdo4jc9X6e2dGREp0_BOKa35JFnvqJ84j/s1600/byte.jpg",
+    "published": "2026-12-29T07:50:25+00:00",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "summary": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild.\n\nThe vulnerability, tracked as CVE-2\u2026",
+    "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages"
   },
   "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html": {
     "categories": [],
@@ -23126,6 +23171,15 @@
     "summary": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week.\n\nThe ki\u2026",
     "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud"
   },
+  "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPxaUQOIcWFYmMpbAc9xiLug0R7W2zdc10q95I2mjt-6q-r8BS-a_wxUzQU_YbdioReNLph2vwgdR8-G6r1uVz_uXktMS1n1K2cBDvYvy-nar4zqy1ZrTkckk-zsrkSWu5F9vFsp3RKpkQX75PYISRitWvtWUC4i7wad2gJ7KEYweeHNuD3v5cyLxotZqU/s1600/halo2shell.jpg",
+    "published": "2026-12-29T04:18:04+00:00",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "summary": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform.\n\n\"Exploitatio\u2026",
+    "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers"
+  },
   "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha06vA6BBasZDCiERvA9os1_nkluJoICzjsEsB7EQMTJZf-jTEhC2h7IA-fozQxon21Jpn5tn4vWpJ6P7Tvm7kRqqZNEFiJTtW_tHDDE6W2ngTaqKKmyKPhVSUAqudsiGSBX2ju5yGmG1apLdtLLXQw4gZOshkN4WgKRCcgwZXprKHH5OXjvqjWa7B5cc/s1600/halo.jpg",
@@ -23252,6 +23306,24 @@
     "summary": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365 Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said i\u2026",
     "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365"
   },
+  "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxdcNf5raE8fE6NEBNbUtPdpUXfeihYJwFnwnFrtWiyjtJC5LBveaBrhPFjw2y2q3wj3miQBQ6UIxCNCtuMleaFDm8kVQY-q_YOp7gRg8Iu0jBvUiODR9qDXMfFyXJVU0WOjWx4wb54b5V7xb3Xi3B7XJ5qRlgNLuNFkyD7XddJnry-WbXSaYljp4hg4A/s1600/green.png",
+    "published": "2026-12-29T04:07:44+00:00",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "summary": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach.\n\nA test build releas\u2026",
+    "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One"
+  },
+  "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgck5k4l7XFQjJ7HTdL4C9dAvyDRSfeH67PHrOR_TVBEs5LmxDJjxdeGqKXkZA0i1Ln5VYJxpfEyTJY7I_UmwerfCBqGjU5Aijh3-nLMkDtvpt4nLbeldm3JvuJKtLzE91WesYU3RVn_EXlmHZjEu3Ml0vf3q4ZJ4HKh7SjkwS22mMNDZQQN_tGxwfVWPa_/s1600/php-code.jpg",
+    "published": "2026-12-29T12:31:15+00:00",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "summary": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution.\n\nThe vulnerabil\u2026",
+    "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code"
+  },
   "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGcwDxb6QWsP2-HgWeC8ocda224r38JJNJEy54e9qhWOEcyFyWUQlziY_JnwbSKFMhD-_SZmuhGf4pZRk_z1EGboeFdGptVLb4mbaH-NA-Tslp_jDSrKqy_G3W2N2kwqkWZ6avjdw5KRjMGyi4ZUFEmX2VMfDE1sMaiXizQB8gvQ0m35zgHAFHSntHugJw/s1600/chrome-passwords.jpg",
@@ -23287,6 +23359,15 @@
     "source": "The Hacker News",
     "summary": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service re\u2026",
     "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw"
+  },
+  "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjh4BX9q6Jz3hyxZIjIFXE-MRS7Q6RVLKRZcXECjjdgqyTbzWxtxlRWHXUYRoXCrxuyjeWHYDdzX26BQSa75vnjXBUrpTp0BfsN_PQu14r0v4DG-xEpDutPMglLcSMd_CQfnN9UDPSYp84KHLZQG_sqNGn__czMc6tEUSoPhuyHigNYVkL3v-AzksQi2vI/s1600/mailcow.jpg",
+    "published": "2026-12-29T03:01:25+00:00",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "summary": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving report\u2026",
+    "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server"
   },
   "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html": {
     "categories": [],
@@ -23386,6 +23467,15 @@
     "source": "The Hacker News",
     "summary": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microso\u2026",
     "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access"
+  },
+  "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqR9xOVgMIxkqZHcG99QOTHYQ3VQDz2B0sVRa2M6uSFTWmzGpn6X7craZC0bCwAWT142EmDEIUY09jAVJKFhD63Pepv3OP5eHZjXlZ61xqRaMwGrjSdhVoEPvlveL84KcPWnuGhxpLIRHcM1yFgkjmgORAjnuBV5XxBQmtfgDyYml0KRryXnp0mYqjyok/s1600/linux-firew.jpg",
+    "published": "2026-12-29T12:46:39+00:00",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "summary": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research f\u2026",
+    "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules"
   },
   "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html": {
     "categories": [],
@@ -23558,6 +23648,15 @@
     "summary": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild.\n\nThe vulnerability, tracked as CVE-2026-0342 (CVSS score:\u2026",
     "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls"
   },
+  "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEim9AOV9Ds3vDeSAyQIhf64QMoqvnfmgLPKzymlgFXQ73u8RIQNOmz6T-ZMS9z_T1dc6oBy5Byd3kg6dE5dblN6yuBnFkfyK97U614YzJXZFWHKJkoNLzBcE19mPCBzQifIdyXY-m7aRtofe5mQW8KfWCd2QCXyV_DAj4bIYCwNYg4JCftER2XMioL-9Lw/s1600/papercut-exploits.jpg",
+    "published": "2026-12-29T03:36:54+00:00",
+    "severity": "HIGH",
+    "source": "The Hacker News",
+    "summary": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the c\u2026",
+    "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution"
+  },
   "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html": {
     "categories": [],
     "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjz_wp6YBKMmPFAlc5eY-ARBE8WqhQZfFZbLPD79F-ICwpld3yoKvdQLNRiQViVNnacc-spyF9dgHw5S2iTuONAyDifHff5Svq6KYrcGpdov-dX3-HhafdHhg46LpVhwERN7eMPXHXqFVEBvC2mLuCUV0IwsAAyC8BvaoB0OYBK1AbE466nA032X4tlkb5O/s1600/papercut-hacks.jpg",
@@ -23629,6 +23728,15 @@
     "source": "The Hacker News",
     "summary": "Rebuild the planet For the last twelve months, I\u2019ve worried that I was overestimating how fast this would change. Every time I looked back, I\u2019d underestimated it.\n\nI hope I\u2019m not making that mistake again right now.\n\nEvery single person and company I\u2019ve talked to with frontier ac\u2026",
     "title": "Rebuild the planet"
+  },
+  "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4SrsNjP4rCrZnMpkiEKSU89zcOqaGUKUCj6zd1vZxVHmqiUkyKnfyMrLgdOh-s6CQusq6TXvpfwmIvAU4naHRLzmyrDIbxeUVDmEPp0SE6AbDJVASDLT5qhF9mMi7bwEg5ocEX0UAcHw27YwtRGAR2J6b43hesCeEO9PYQn1MvIyfavHgLXvtXPiWjIJO/s1600/c-recap.png",
+    "published": "2026-12-28T17:00:39+00:00",
+    "severity": "CRITICAL",
+    "source": "The Hacker News",
+    "summary": "\u26a1 Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More Cover up the first half of a few stories this week and try to guess how the attackers got in.\n\nSomeone's been digging through the board's emails for bank details. Would you have guesse\u2026",
+    "title": "\u26a1 Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More"
   },
   "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html": {
     "categories": [],
@@ -23980,6 +24088,15 @@
     "source": "The Hacker News",
     "summary": "\u26a1 Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper\u2026",
     "title": "\u26a1 Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More"
+  },
+  "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html": {
+    "categories": [],
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgCuWfWrDWgwR8xEkVlwuPvFvj-Sgp3k-aBtlIMpRWgSjPa3MXxbNjDH-6amkQ-tahBhb-WYK4QBPlauEATQ8OhdsNt0aGLonLG4tnBJcqZ8gYgn25kGF1CvFBOjuMo35ila0axuwK-cGmG7zxaQkeBfoiFPS4WuVjPExnHuy-0yi9S7LIyJXg7AY9KoeU/s1600/vega.png",
+    "published": "2026-12-29T03:18:00+00:00",
+    "severity": "MEDIUM",
+    "source": "The Hacker News",
+    "summary": "What Happens When Security Teams Give AI a Goal Instead of a Task At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside,\u2026",
+    "title": "What Happens When Security Teams Give AI a Goal Instead of a Task"
   },
   "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html": {
     "categories": [],
@@ -26634,6 +26751,18 @@
     "source": "BleepingComputer",
     "summary": "Microsoft Defender can now automatically isolate hacked endpoints Microsoft is testing a new Defender for Endpoint capability that will automatically isolate compromised endpoints to thwart attackers' attempts to move laterally across the network. [...]",
     "title": "Microsoft Defender can now automatically isolate hacked endpoints"
+  },
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/": {
+    "categories": [
+      "Microsoft",
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-29T10:56:50+00:00",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "summary": "Microsoft Defender fails to block malicious sites on iPhones Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
+    "title": "Microsoft Defender fails to block malicious sites on iPhones"
   },
   "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-portal-outage-blocks-access-to-security-alerts/": {
     "categories": [
@@ -31612,6 +31741,18 @@
     "summary": "Anthropic removes Claude app system scanner after privacy backlash Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
     "title": "Anthropic removes Claude app system scanner after privacy backlash"
   },
+  "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/": {
+    "categories": [
+      "Security",
+      "Artificial Intelligence"
+    ],
+    "image": "",
+    "published": "2026-12-29T14:43:10+00:00",
+    "severity": "LOW",
+    "source": "BleepingComputer",
+    "summary": "Hidden Claude Code data collector used on less than 10% of users Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
+    "title": "Hidden Claude Code data collector used on less than 10% of users"
+  },
   "https://www.bleepingcomputer.com/news/security/anthropic-takes-risky-ai-tests-offline-after-models-breach-govt-sites/": {
     "categories": [
       "Security",
@@ -32763,6 +32904,18 @@
     "summary": "Black Basta boss makes it onto Interpol's 'Red Notice' list The identity of the\u00a0Black Basta ransomware gang leader has been confirmed by law enforcement in Ukraine and Germany, and the individual has been added to the wanted list of Europol and Interpol. [...]",
     "title": "Black Basta boss makes it onto Interpol's 'Red Notice' list"
   },
+  "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/": {
+    "categories": [
+      "Security",
+      "Education"
+    ],
+    "image": "",
+    "published": "2026-12-28T21:37:41+00:00",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "summary": "Blackboard confirms security breach behind global LMS outage Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
+    "title": "Blackboard confirms security breach behind global LMS outage"
+  },
   "https://www.bleepingcomputer.com/news/security/blackfield-ransomware-asks-nidec-corporation-for-2-million-ransom/": {
     "categories": [
       "Security"
@@ -33736,6 +33889,17 @@
     "source": "BleepingComputer",
     "summary": "CISA confirms PHP2Shell vulnerabilities now exploited in attacks The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added the PHP2Shell  vulnerabilities to its catalog of actively exploited security flaws and ordered federal agencies to patch their systems by Th\u2026",
     "title": "CISA confirms PHP2Shell vulnerabilities now exploited in attacks"
+  },
+  "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-29T09:16:32+00:00",
+    "severity": "HIGH",
+    "source": "BleepingComputer",
+    "summary": "CISA confirms SonicWall auth bypass now exploited in attacks The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their sy\u2026",
+    "title": "CISA confirms SonicWall auth bypass now exploited in attacks"
   },
   "https://www.bleepingcomputer.com/news/security/cisa-critical-vmware-vcenter-rce-flaw-now-exploited-by-ransomware-gangs/": {
     "categories": [
@@ -35254,6 +35418,17 @@
     "source": "BleepingComputer",
     "summary": "Citrix urges admins to patch new NetScaler flaws as soon as possible Citrix has warned customers to immediately secure their systems against two vulnerabilities affecting NetScaler Gateway secure remote access solutions and NetScaler ADC networking appliances. [...]",
     "title": "Citrix urges admins to patch new NetScaler flaws as soon as possible"
+  },
+  "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-29T08:14:58+00:00",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "summary": "Citrix discloses breach, urges customers to rotate credentials Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole\u00a0sensitive data, including credentials and API keys. [...]",
+    "title": "Citrix discloses breach, urges customers to rotate credentials"
   },
   "https://www.bleepingcomputer.com/news/security/citrix-warns-admins-to-patch-new-netscaler-rce-flaw-immediately/": {
     "categories": [
@@ -40944,6 +41119,18 @@
     "summary": "Google: Cloud attacks exploit flaws more than weak credentials Hackers are increasingly exploiting newly disclosed vulnerabilities in third-party software to gain initial access to cloud environments, with the window for attacks shrinking from weeks to just days. [...]",
     "title": "Google: Cloud attacks exploit flaws more than weak credentials"
   },
+  "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/": {
+    "categories": [
+      "Security",
+      "Artificial Intelligence"
+    ],
+    "image": "",
+    "published": "2026-12-29T15:00:16+00:00",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "summary": "Google confirms hackers stole Gemini 4 AI model code in breach Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
+    "title": "Google confirms hackers stole Gemini 4 AI model code in breach"
+  },
   "https://www.bleepingcomputer.com/news/security/google-disrupts-ipidea-residential-proxy-networks-fueled-by-malware/": {
     "categories": [
       "Security",
@@ -43077,6 +43264,17 @@
     "summary": "Hackers use RMM tools to breach freighters and steal cargo shipments Threat actors are targeting freight brokers and trucking carriers with malicious links and\u00a0emails to deploy remote monitoring and management tools (RMMs) that enable them to hijack cargo\u00a0and steal physical goods\u2026",
     "title": "Hackers use RMM tools to breach freighters and steal cargo shipments"
   },
+  "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-28T19:59:35+00:00",
+    "severity": "CRITICAL",
+    "source": "BleepingComputer",
+    "summary": "HaloPSA urges self-hosted users to go offline amid zero-day attacks Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
+    "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks"
+  },
   "https://www.bleepingcomputer.com/news/security/harvard-university-data-breach-exposed-info-of-851-000-accounts/": {
     "categories": [
       "Security"
@@ -44560,6 +44758,18 @@
     "source": "BleepingComputer",
     "summary": "Japan Airlines suffers third-party data breach exposing passenger info Japan Airlines (JAL) has announced that a data breach at Amadeus's Passenger Service System exposed the data of about 92,000 customers. [...]",
     "title": "Japan Airlines suffers third-party data breach exposing passenger info"
+  },
+  "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/": {
+    "categories": [
+      "Security",
+      "Government"
+    ],
+    "image": "",
+    "published": "2026-12-28T22:51:08+00:00",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "summary": "Japan suspends some online services after My Number Portal breach Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
+    "title": "Japan suspends some online services after My Number Portal breach"
   },
   "https://www.bleepingcomputer.com/news/security/japan-takes-fugaku-supercomputer-offlline-after-cyberattack/": {
     "categories": [
@@ -51744,6 +51954,17 @@
     "source": "BleepingComputer",
     "summary": "Red Hat npm packages compromised to steal developer credentials More than 30 npm packages under Red Hat's '@redhat-cloud-services' namespace were compromised in a supply-chain attack that distributed a new variant of the Shai-Hulud credential-stealing malware, dubbed \"Miasma.\" [.\u2026",
     "title": "Red Hat npm packages compromised to steal developer credentials"
+  },
+  "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/": {
+    "categories": [
+      "Security"
+    ],
+    "image": "",
+    "published": "2026-12-29T12:28:42+00:00",
+    "severity": "MEDIUM",
+    "source": "BleepingComputer",
+    "summary": "Red Hat takes Ansible Galaxy offline following security breach Red Hat has taken its Ansible Galaxy community hub offline while it investigates\u00a0a security breach that cybersecurity firm Lava reported over the weekend. [...]",
+    "title": "Red Hat takes Ansible Galaxy offline following security breach"
   },
   "https://www.bleepingcomputer.com/news/security/reddit-to-lock-content-behind-logins-to-fight-scrapers/": {
     "categories": [
@@ -61550,6 +61771,15 @@
     "summary": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk If your team can't report time to ownership, you need to build that metric.",
     "title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk"
   },
+  "https://www.darkreading.com/cyber-risk/panic-prepare-nothing-paradox-crisis-prevention": {
+    "categories": [],
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltbd237808971a2f10/6b2b05e0f60ce69d01b6615e/lifesaver_dominoes_Pla2na_getty.jpg?width=720&quality=80&disable=upscale",
+    "published": "2026-12-29T14:00:00+00:00",
+    "severity": "LOW",
+    "source": "darkreading",
+    "summary": "Panic, Prepare &amp; Nothing Happens: The Paradox of Crisis Prevention Y2K\u2019s real lesson was not that nothing failed, but that early action kept failure contained. The post-quantum transition now calls for that same discipline.",
+    "title": "Panic, Prepare &amp; Nothing Happens: The Paradox of Crisis Prevention"
+  },
   "https://www.darkreading.com/cyber-risk/passing-baton-dark-reading-new-editor-in-chief": {
     "categories": [],
     "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt1af4e2379ab157d1/6acccef948d88f002c998abc/relay-baton-fstop123-Getty-471909139.jpg?width=720&quality=80&disable=upscale",
@@ -64530,6 +64760,15 @@
     "source": "darkreading",
     "summary": "Agentic AI Is Untamable: Ask the Right Security Questions Forget about attackers. Agentic artificial intelligence is creating enough risks for organizations and demands a security reframe.",
     "title": "Agentic AI Is Untamable: Ask the Right Security Questions"
+  },
+  "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now": {
+    "categories": [],
+    "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt4c7f8bd3b9d5e81d/6b2c1f1bf60ce6cf63b66476/aitrend-Techa_Tungateja-Getty-2284440452.jpg?width=720&quality=80&disable=upscale",
+    "published": "2026-12-29T14:30:00+00:00",
+    "severity": "LOW",
+    "source": "darkreading",
+    "summary": "3 AI Adoption Risks That Can Be Corrected \u2014 If You Act Now Rapid deployment of AI has expanded enterprise attack surfaces with insecure MCP servers, over-privileged agents, and other issues that threat actors are all too eager to weaponize.",
+    "title": "3 AI Adoption Risks That Can Be Corrected \u2014 If You Act Now"
   },
   "https://www.darkreading.com/cybersecurity-operations/ai-agents-insider-threats-inside-microsoft-unified-security-stack": {
     "categories": [],
